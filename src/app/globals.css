@@ -1,0 +1,749 @@
+
+@import "tailwindcss";
+
+/* GLOBAL THEME */
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: #eeede9;
+  color: #10243b;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+/* TIPTAP EDITOR */
+
+.ProseMirror {
+  min-height: 500px;
+  outline: none;
+  line-height: 1.85;
+  font-size: 16px;
+}
+
+.ProseMirror h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 1.5rem 0 1rem;
+}
+
+.ProseMirror h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 1.5rem 0 0.8rem;
+}
+
+.ProseMirror h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 1.2rem 0 0.6rem;
+}
+
+.ProseMirror p {
+  margin-bottom: 1rem;
+}
+
+.ProseMirror ul,
+.ProseMirror ol {
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+.ProseMirror blockquote {
+  border-left: 4px solid #c49a5a;
+  padding-left: 1rem;
+  margin: 1.5rem 0;
+  color: #64748b;
+}
+
+.ProseMirror img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 1.5rem 0;
+}
+
+.ProseMirror table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5rem 0;
+  table-layout: fixed;
+}
+
+.ProseMirror th,
+.ProseMirror td {
+  border: 1px solid #dbe1e8;
+  padding: 10px;
+  text-align: left;
+}
+
+.ProseMirror th {
+  background: #f1f4f7;
+  font-weight: 700;
+}
+
+.ProseMirror .selectedCell {
+  background: #e8eef5;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  color: #a0aab8;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+/* A4 DOCUMENT */
+
+
+.a4-page {
+  width: 794px;
+  min-height: 1123px;
+  background: #ffffff;
+  padding: 75px 0;
+  position: relative;
+  box-sizing: border-box;
+  box-shadow: 0 4px 25px rgba(16, 36, 59, 0.10);
+  color: #17283d;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.a4-document-header {
+  width: 100%;
+  padding: 0 82px;
+  box-sizing: border-box;
+}
+
+.a4-title-block {
+  width: 100%;
+  padding: 0 70px;
+  box-sizing: border-box;
+}
+
+/* ARTICLE TITLE */
+
+.a4-title-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: #10243b;
+  background: transparent;
+}
+
+.a4-title-input::placeholder {
+  color: #b8b8b8;
+}
+
+/* EDITOR CONTENT */
+
+.a4-editor {
+  width: 100%;
+  min-height: 650px;
+  padding: 0 82px;
+  box-sizing: border-box;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  line-height: 1.9;
+  color: #27364a;
+}
+
+.a4-editor .tiptap {
+  width: 100%;
+  min-height: 650px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.a4-editor .tiptap p {
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+.a4-editor .tiptap h1 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-top: 35px;
+  margin-bottom: 20px;
+  color: #10243b;
+}
+
+.a4-editor .tiptap h2 {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 16px;
+  color: #10243b;
+}
+
+.a4-editor .tiptap h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 24px;
+  margin-bottom: 12px;
+  color: #10243b;
+}
+
+.a4-editor .tiptap ul,
+.a4-editor .tiptap ol {
+  padding-left: 28px;
+  margin-bottom: 20px;
+}
+
+.a4-editor .tiptap li {
+  margin-bottom: 8px;
+}
+
+.a4-editor .tiptap blockquote {
+  border-left: 4px solid #c49a5a;
+  padding-left: 18px;
+  margin: 24px 0;
+  color: #64748b;
+}
+
+.a4-editor .tiptap img {
+  max-width: 100%;
+  height: auto;
+  margin: 20px 0;
+}
+
+.a4-editor .tiptap p.is-editor-empty:first-child::before {
+  color: #b5b5b5;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .a4-page {
+    width: 100%;
+    min-height: 1000px;
+    padding: 40px 25px;
+  }
+
+  .a4-title-input {
+    font-size: 27px;
+  }
+
+  .a4-editor {
+    font-size: 15px;
+  }
+}
+
+/* PRINT */
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .a4-page {
+    box-shadow: none;
+  }
+}
+
+/* FIX: A4 EDITOR WIDTH */
+
+.a4-page {
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.a4-editor {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+}
+
+.a4-editor .tiptap {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.a4-editor .tiptap * {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.a4-editor .tiptap table {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.a4-editor .tiptap img {
+  max-width: 100%;
+  height: auto;
+}
+.a4-editor .tiptap {
+  padding-left: 70px;
+  padding-right: 70px;
+  box-sizing: border-box;
+}
+/* FIX: A4 EDITOR CONTENT ALIGNMENT */
+
+.a4-page .a4-editor {
+  display: block;
+  width: 100%;
+  padding: 0 60px !important;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.a4-page .a4-editor .tiptap {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  outline: none;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.a4-page .a4-editor .tiptap p {
+  margin: 0 0 18px;
+  text-align: justify;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+.a4-page .a4-editor .tiptap img {
+  max-width: 100%;
+  height: auto;
+}
+/* FINAL EDITOR PADDING FIX */
+
+.a4-page .a4-editor {
+  padding: 0 !important;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.a4-page .a4-editor .tiptap {
+  padding: 0 30px !important;
+  margin: 0 !important;
+  width: 100%;
+  min-height: 650px;
+  box-sizing: border-box;
+  outline: none;
+  overflow-wrap: anywhere;
+}
+
+.a4-page .a4-editor .tiptap p {
+  padding: 0;
+  margin-bottom: 18px;
+  text-align: justify;
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   WORD STYLE INTERACTIVE RULER
+===================================== */
+
+.a4-editor-shell {
+  width: 630px;
+  max-width: calc(100% - 164px);
+  margin: 0 auto;
+  position: relative;
+}
+
+/* RULER */
+
+.a4-ruler {
+  width: 100%;
+  height: 38px;
+  position: relative;
+  background: #f8f7f3;
+  border: 1px solid #d9d4ca;
+  border-bottom: 2px solid #c9c2b5;
+  box-sizing: border-box;
+  user-select: none;
+  touch-action: none;
+  margin-bottom: 12px;
+}
+
+.a4-ruler.is-dragging {
+  cursor: col-resize;
+}
+
+/* RULER SCALE */
+
+.a4-ruler-scale {
+  position: absolute;
+  inset: 0;
+}
+
+.a4-ruler-tick {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  background: #8d9298;
+}
+
+.a4-ruler-tick span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateX(-50%);
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  color: #555d68;
+  user-select: none;
+}
+
+/* DRAG MARKERS */
+
+.a4-ruler-marker {
+  position: absolute;
+  width: 16px;
+  height: 14px;
+  z-index: 5;
+  transform: translateX(-50%);
+  cursor: col-resize;
+  touch-action: none;
+}
+
+/* First line: downward triangle */
+
+.first-line-marker {
+  top: 15px;
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 10px solid #10243b;
+}
+
+/* Left / hanging indent: upward triangle */
+
+.left-indent-marker {
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-bottom: 10px solid #b58a4a;
+}
+
+/* Right indent */
+
+.right-indent-marker {
+  top: 15px;
+  width: 0;
+  height: 0;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 10px solid #10243b;
+}
+
+/* EDITOR ALIGNMENT */
+
+.a4-editor-shell .a4-editor {
+  width: 100%;
+  padding: 0 !important;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.a4-editor-shell .a4-editor .tiptap {
+  width: 100%;
+  min-height: 650px;
+  padding: 0 !important;
+  margin: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.a4-editor-shell .a4-editor .tiptap p {
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+  .a4-editor-shell {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+.a4-editor .tiptap img.ProseMirror-selectednode {
+  outline: 2px solid #B58A4A;
+  outline-offset: 4px;
+  cursor: pointer;
+}
+
+.a4-editor .tiptap img {
+  max-width: 100%;
+  height: auto;
+}
+.a4-editor .tiptap p[data-image-caption="true"] {
+  font-family: Georgia, serif;
+  font-size: 11px;
+  color: #777;
+  font-style: italic;
+  text-align: center;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+/* INSOLVENCY JOURNAL editor */
+
+.journal-page {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #d9d4ca;
+  box-shadow: 0 10px 30px rgb(16 36 59 / 8%);
+  padding: 60px 70px 100px;
+}
+
+.journal-page-footer {
+  position: absolute;
+  right: 70px;
+  bottom: 55px;
+  left: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #10243b;
+  opacity: 0.65;
+}
+
+.journal-editor {
+  min-height: 900px;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #10243b;
+}
+
+.journal-editor p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  color: #a5a5a5;
+  pointer-events: none;
+}
+
+.journal-editor h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 1.5rem 0 1rem;
+}
+
+.journal-editor h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 1.25rem 0 0.75rem;
+}
+
+.journal-editor h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 1rem 0 0.5rem;
+}
+
+.journal-editor p {
+  margin: 0 0 1rem;
+}
+
+.journal-editor ul,
+.journal-editor ol {
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
+}
+
+.journal-editor ul {
+  list-style: disc;
+}
+
+.journal-editor ol {
+  list-style: decimal;
+}
+
+.journal-editor li {
+  margin-bottom: 0.35rem;
+}
+
+.journal-editor blockquote {
+  margin: 1.25rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #b58a4a;
+  background: #f8f7f3;
+  color: #10243b;
+}
+
+.journal-editor hr {
+  margin: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid #d9d4ca;
+}
+
+.journal-editor a {
+  color: #99743c;
+  text-decoration: underline;
+}
+
+.journal-editor mark {
+  padding: 0.1em 0.2em;
+  border-radius: 3px;
+}
+
+.journal-editor img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+
+.journal-editor figure {
+  margin: 1.5rem 0;
+}
+
+.journal-editor figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.journal-editor table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  table-layout: fixed;
+}
+
+.journal-editor th,
+.journal-editor td {
+  border: 1px solid #d9d4ca;
+  padding: 0.6rem 0.75rem;
+  vertical-align: top;
+}
+
+.journal-editor th {
+  background: #f8f7f3;
+  font-weight: 600;
+}
+
+.journal-editor .selectedCell::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(181 138 74 / 12%);
+  pointer-events: none;
+}
+
+.journal-editor .column-resize-handle {
+  position: absolute;
+  right: -2px;
+  top: 0;
+  bottom: -2px;
+  width: 4px;
+  background: #b58a4a;
+  pointer-events: none;
+}
+
+.journal-editor.resize-cursor {
+  cursor: col-resize;
+}
+
+.article-body {
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #10243b;
+}
+
+.article-body h1,
+.article-body h2,
+.article-body h3 {
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.article-body h1 {
+  font-size: 1.75rem;
+  margin: 2rem 0 1rem;
+}
+
+.article-body h2 {
+  font-size: 1.4rem;
+  margin: 1.75rem 0 0.75rem;
+}
+
+.article-body h3 {
+  font-size: 1.15rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.article-body p {
+  margin-bottom: 1rem;
+}
+
+.article-body ul,
+.article-body ol {
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
+}
+
+.article-body ul {
+  list-style: disc;
+}
+
+.article-body ol {
+  list-style: decimal;
+}
+
+.article-body blockquote {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #b58a4a;
+  background: #f8f7f3;
+}
+
+.article-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+}
+
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.article-body th,
+.article-body td {
+  border: 1px solid #d9d4ca;
+  padding: 0.6rem 0.75rem;
+}

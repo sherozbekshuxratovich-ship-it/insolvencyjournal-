@@ -1,0 +1,327 @@
+"use client";
+
+import { useCallback, useEffect, useMemo, useState } from "react";
+import { EditorContent, useEditor } from "@tiptap/react";
+import { exportArticle } from "../../../../lib/export-article";
+import { extensions } from "../../../../lib/editor/extensions";
+import { loadDraft, saveDraft } from "../../../../lib/draft-storage";
+import { TextToolbar } from "../../../../components/editor/TextToolbar";
+import { MediaToolbar } from "../../../../components/editor/MediaToolbar";
+import { Ruler } from "../../../../components/editor/Ruler";
+import { MetaPanel } from "../../../../components/editor/MetaPanel";
+import { Preview } from "../../../../components/editor/Preview";
+
+import {
+  createEmptyMeta,
+  countReadingMinutes,
+  getTodayIso,
+  type ArticleMeta,
+} from "../../../../lib/article-types";
+
+type SaveStatus =
+  | "idle"
+  | "saving"
+  | "saved"
+  | "error"
+  | "published";
+
+const A4_WIDTH = 794;
+export default function NewArticlePage() {
+  const [meta, setMeta] = useState<ArticleMeta>(createEmptyMeta);
+  const [documentHtml, setDocumentHtml] = useState("");
+  const [view, setView] = useState<"editor" | "preview">("editor");
+  const [saveStatus, setSaveStatus] = useState<SaveStatus>("idle");
+  const [message, setMessage] = useState("");
+  const [saving, setSaving] = useState(false);
+
+  const editor = useEditor({
+    immediatelyRender: false,
+
+    extensions,
+
+    content: "",
+
+    editorProps: {
+      attributes: {
+        class: "journal-editor focus:outline-none",
+        spellcheck: "true",
+      },
+    },
+  });
+
+  const updateMeta = useCallback(
+    (patch: Partial<ArticleMeta>) => {
+      setMeta((current) => ({
+        ...current,
+        ...patch,
+      }));
+    },
+    []
+  );
+    useEffect(() => {
+    setMeta((current) =>
+      current.publishedAt
+        ? current
+        : { ...current, publishedAt: getTodayIso() }
+    );
+  }, []);
+    const handleSaveDraft = () => {
+    const { removedImages } = saveDraft(meta, documentHtml);
+
+    setSaveStatus("saved");
+    setMessage(
+      removedImages > 0
+        ? `Qoralama saqlandi. ${removedImages} ta rasm saqlanmadi, ularni qayta qo‘shing yoki ZIP eksport qiling.`
+        : "Qoralama saqlandi."
+    );
+  };
+
+  useEffect(() => {
+    if (!editor) {
+      return;
+    }
+
+    const draft = loadDraft();
+
+    if (!draft) {
+      return;
+    }
+
+    setMeta(draft.meta);
+    editor.commands.setContent(draft.html);
+    setDocumentHtml(editor.getHTML());
+    setSaveStatus("saved");
+    setMessage("Oxirgi qoralama tiklandi.");
+  }, [editor]);
+    const handleExport = async () => {
+    if (saving) {
+      return;
+    }
+
+    if (meta.title.trim().length < 3) {
+      setSaveStatus("error");
+      setMessage("Eksport uchun maqola sarlavhasini kiriting.");
+      return;
+    }
+
+    setSaving(true);
+    setMessage("");
+
+    try {
+      const slug = await exportArticle(meta, documentHtml);
+
+      setSaveStatus("saved");
+      setMessage(`Tayyor: ${slug}.zip yuklab olindi.`);
+    } catch (problem) {
+      setSaveStatus("error");
+
+      setMessage(
+        problem instanceof Error
+          ? problem.message
+          : "Eksport qilishda xatolik yuz berdi."
+      );
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  useEffect(() => {
+    if (!editor) {
+      return;
+    }
+    const update = () => {
+      setDocumentHtml(editor.getHTML());
+    };
+
+    update();
+
+    editor.on("update", update);
+
+    return () => {
+      editor.off("update", update);
+    };
+  }, [editor]);
+
+  const readingMinutes = useMemo(() => {
+    return countReadingMinutes(documentHtml);
+  }, [documentHtml]);
+
+  const saveArticle = async (status: "draft" | "published") => {
+    if (saving) {
+      return;
+    }
+
+    setSaving(true);
+    setMessage("");
+    setSaveStatus("saving");
+
+    try {
+      const response = await fetch(
+        "/api/admin/articles",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+
+          body: JSON.stringify({
+            ...meta,
+            content: documentHtml,
+            status,
+          }),
+        }
+      );
+
+      if (!response.ok) {
+        throw new Error(
+          "Maqola saqlanmadi. Server javobi noto‘g‘ri."
+        );
+      }
+
+      setSaveStatus(
+        status === "published" ? "published" : "saved"
+      );
+
+      setMessage(
+        status === "published"
+          ? "Maqola nashr uchun saqlandi."
+          : "Qoralama saqlandi."
+      );
+    } catch (problem) {
+      setSaveStatus("error");
+
+      setMessage(
+        problem instanceof Error
+          ? problem.message
+          : "Saqlashda kutilmagan xatolik yuz berdi."
+      );
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  if (!editor) {
+    return (
+      <main className="flex min-h-screen items-center justify-center bg-[#F5F4F0] p-6">
+        <p className="text-sm text-[#10243B]/60">
+          Muharrir yuklanmoqda...
+        </p>
+      </main>
+    );
+  }
+
+  return (
+    <main className="min-h-screen bg-[#F5F4F0] pb-16">
+      <header className="sticky top-0 z-40 border-b border-[#D9D4CA] bg-white/95 backdrop-blur">
+        <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
+          <div>
+            <h1 className="text-lg font-semibold text-[#10243B]">
+              Yangi maqola
+            </h1>
+
+            <p className="text-xs text-[#10243B]/55">
+              A4 muharrir · {readingMinutes} daqiqa o‘qish
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setView("editor")}
+              className={[
+                "rounded-md px-3 py-2 text-sm transition",
+                view === "editor"
+                  ? "bg-[#10243B] text-white"
+                  : "text-[#10243B] hover:bg-[#EEEDE9]",
+              ].join(" ")}
+            >
+              Tahrirlash
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setView("preview")}
+              className={[
+                "rounded-md px-3 py-2 text-sm transition",
+                view === "preview"
+                  ? "bg-[#10243B] text-white"
+                  : "text-[#10243B] hover:bg-[#EEEDE9]",
+              ].join(" ")}
+            >
+              Oldindan ko‘rish
+            </button>
+
+                        <button
+              type="button"
+              onClick={handleSaveDraft}
+              className="rounded-md border border-[#DDD9D0] px-4 py-2 text-sm hover:bg-[#F8F7F3]"
+            >
+              Qoralamani saqlash
+            </button>
+
+                        <button
+              type="button"
+              disabled={saving}
+              onClick={() => {
+                void handleExport();
+              }}
+              className="rounded-md bg-[#10243B] px-4 py-2 text-sm text-white hover:bg-[#182F4B] disabled:opacity-50"
+            >
+              {saving ? "Tayyorlanmoqda..." : "Eksport (ZIP)"}
+            </button>
+          </div>
+        </div>
+
+        {message && (
+          <div
+            role="status"
+            className={[
+              "mx-auto max-w-[1440px] px-4 pb-3 sm:px-6",
+              saveStatus === "error"
+                ? "text-red-600"
+                : "text-green-700",
+            ].join(" ")}
+          >
+            {message}
+          </div>
+        )}
+      </header>
+
+      {view === "preview" ? (
+        <div className="mx-auto max-w-[1440px] px-0 py-0 sm:px-6 sm:py-6">
+          <Preview
+            meta={meta}
+            html={documentHtml}
+            readingMinutes={readingMinutes}
+          />
+        </div>
+      ) : (
+        <div className="mx-auto max-w-[1440px] px-4 py-6 sm:px-6">
+          <MetaPanel
+            meta={meta}
+            onChange={updateMeta}
+            readingMinutes={readingMinutes}
+          />
+
+          <div className="mt-6 rounded-xl border border-[#DDD9D0] bg-white p-4 shadow-sm sm:p-6">
+            <TextToolbar editor={editor} />
+
+            <div className="mt-4 border-t border-[#EEEDE9] pt-4">
+              <MediaToolbar editor={editor} />
+            </div>
+
+            <div className="mt-4 border-t border-[#EEEDE9] pt-4">
+              <Ruler editor={editor} />
+            </div>
+
+                        <div className="mt-6 flex justify-center overflow-x-auto pb-4">
+              <div style={{ width: A4_WIDTH, flexShrink: 0 }}>
+                <EditorContent editor={editor} />
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+    </main>
+  );
+}
