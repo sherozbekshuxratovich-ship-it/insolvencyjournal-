@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LogoutButton } from "./LogoutButton";
 
 import { getAllArticles } from "@/lib/articles";
 import { formatDate } from "@/lib/format";
@@ -130,9 +131,7 @@ export default function AdminPage() {
               >
                 ↗ Saytni ko‘rish
               </Link>
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#10243B] font-bold text-white">
-                A
-              </div>
+              <LogoutButton />
             </div>
           </header>
 

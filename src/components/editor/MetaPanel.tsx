@@ -218,7 +218,7 @@ export function MetaPanel({
         </h3>
 
         <p className="mt-1 text-xs text-[#10243B]/50">
-          PNG, JPG yoki WEBP. Eng katta hajm: 5 MB.
+          PNG, JPG yoki WEBP. Eng katta hajm: 4 MB.
         </p>
 
         <div className="mt-3 flex flex-wrap items-start gap-4">

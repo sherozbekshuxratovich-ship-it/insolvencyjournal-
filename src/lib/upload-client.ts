@@ -1,4 +1,4 @@
-const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
+const MAX_IMAGE_BYTES = 4 * 1024 * 1024;
 
 const ALLOWED_TYPES: Record<string, string> = {
   "image/png": "png",
@@ -24,7 +24,7 @@ export async function uploadImage(
   }
 
   if (file.size > MAX_IMAGE_BYTES) {
-    throw new Error("Rasm hajmi 5 MB dan oshmasligi kerak.");
+    throw new Error("Rasm hajmi 4 MB dan oshmasligi kerak.");
   }
 
   onProgress?.(50);

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { EditorContent, useEditor } from "@tiptap/react";
 import type { Article } from "@/lib/articles";
 import { exportArticle } from "../../../../lib/export-article";
+import { publishArticle } from "../../../../lib/publish-article";
 import { extensions } from "../../../../lib/editor/extensions";
 import { loadDraft, saveDraft } from "../../../../lib/draft-storage";
 import { TextToolbar } from "../../../../components/editor/TextToolbar";
@@ -173,8 +174,14 @@ export default function NewArticlePage({
     return countReadingMinutes(documentHtml);
   }, [documentHtml]);
 
-  const saveArticle = async (status: "draft" | "published") => {
+  const handlePublish = async () => {
     if (saving) {
+      return;
+    }
+
+    if (meta.title.trim().length < 3) {
+      setSaveStatus("error");
+      setMessage("Nashr uchun maqola sarlavhasini kiriting.");
       return;
     }
 
@@ -183,44 +190,23 @@ export default function NewArticlePage({
     setSaveStatus("saving");
 
     try {
-      const response = await fetch(
-        "/api/admin/articles",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-
-          body: JSON.stringify({
-            ...meta,
-            content: documentHtml,
-            status,
-          }),
-        }
+      await publishArticle(
+        { ...meta, status: "published" },
+        documentHtml,
+        initialArticle?.slug,
+        setMessage
       );
 
-      if (!response.ok) {
-        throw new Error(
-          "Maqola saqlanmadi. Server javobi noto‘g‘ri."
-        );
-      }
-
-      setSaveStatus(
-        status === "published" ? "published" : "saved"
-      );
-
+      setSaveStatus("published");
       setMessage(
-        status === "published"
-          ? "Maqola nashr uchun saqlandi."
-          : "Qoralama saqlandi."
+        "Maqola GitHub'ga saqlandi. Sayt 1–2 daqiqada yangilanadi."
       );
     } catch (problem) {
       setSaveStatus("error");
-
       setMessage(
         problem instanceof Error
           ? problem.message
-          : "Saqlashda kutilmagan xatolik yuz berdi."
+          : "Nashr qilishda kutilmagan xatolik yuz berdi."
       );
     } finally {
       setSaving(false);
@@ -294,9 +280,20 @@ export default function NewArticlePage({
               onClick={() => {
                 void handleExport();
               }}
-              className="rounded-md bg-[#10243B] px-4 py-2 text-sm text-white hover:bg-[#182F4B] disabled:opacity-50"
+              className="rounded-md border border-[#DDD9D0] px-4 py-2 text-sm hover:bg-[#F8F7F3] disabled:opacity-50"
             >
               {saving ? "Tayyorlanmoqda..." : "Eksport (ZIP)"}
+            </button>
+
+            <button
+              type="button"
+              disabled={saving}
+              onClick={() => {
+                void handlePublish();
+              }}
+              className="rounded-md bg-[#C49A5A] px-4 py-2 text-sm font-semibold text-[#10243B] hover:bg-[#B58A4A] disabled:opacity-50"
+            >
+              {saving ? "Yuborilmoqda..." : "Nashr qilish"}
             </button>
           </div>
         </div>

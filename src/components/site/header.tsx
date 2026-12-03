@@ -6,7 +6,6 @@ import { useState } from "react";
 import {
   Scale,
   Search,
-  User,
   Menu,
   X,
   Home,
@@ -35,7 +34,6 @@ const LANGUAGES = ["UZ", "RU", "EN"];
 export function Header() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [profileOpen, setProfileOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50">
@@ -91,32 +89,6 @@ export function Header() {
               ))}
             </select>
 
-            <div className="relative">
-              <button
-                onClick={() => setProfileOpen(!profileOpen)}
-                className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#e5eaf0] text-[#0b1930] hover:bg-[#f8fafc]"
-                aria-label="Profil"
-              >
-                <User size={20} />
-              </button>
-
-              {profileOpen && (
-                <div className="absolute right-0 top-full mt-2 w-48 rounded-lg border border-[#e5eaf0] bg-white py-2 shadow-lg">
-                  <Link
-                    href="/admin"
-                    className="block px-4 py-2.5 text-sm text-[#0b1930] hover:bg-[#f8fafc]"
-                  >
-                    Admin panel
-                  </Link>
-                  <a
-                    href="#"
-                    className="block px-4 py-2.5 text-sm text-[#0b1930] hover:bg-[#f8fafc]"
-                  >
-                    Kirish
-                  </a>
-                </div>
-              )}
-            </div>
           </div>
         </div>
       </div>
