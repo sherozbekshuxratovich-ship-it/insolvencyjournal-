@@ -43,17 +43,14 @@ export function getAllArticles(): Article[] {
 export function getArticleBySlug(slug: string): Article | null {
   return getAllArticles().find((article) => article.slug === slug) ?? null;
 }
+export const DEDICATED_CATEGORIES = ["Yangiliklar", "Ekspert tahlili"] as const;
 
-export function formatDate(value: string): string {
-  const date = new Date(`${value}T12:00:00`);
+export function getArticlesByCategory(category: string) {
+  return getAllArticles().filter((a) => a.category === category);
+}
 
-  if (Number.isNaN(date.getTime())) {
-    return "";
-  }
-
-  return new Intl.DateTimeFormat("uz-UZ", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(date);
+export function getGeneralArticles() {
+  return getAllArticles().filter(
+    (a) => !(DEDICATED_CATEGORIES as readonly string[]).includes(a.category)
+  );
 }

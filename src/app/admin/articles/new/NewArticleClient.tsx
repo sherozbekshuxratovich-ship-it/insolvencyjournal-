@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { EditorContent, useEditor } from "@tiptap/react";
+import type { Article } from "@/lib/articles";
 import { exportArticle } from "../../../../lib/export-article";
 import { extensions } from "../../../../lib/editor/extensions";
 import { loadDraft, saveDraft } from "../../../../lib/draft-storage";
@@ -12,10 +13,12 @@ import { MetaPanel } from "../../../../components/editor/MetaPanel";
 import { Preview } from "../../../../components/editor/Preview";
 
 import {
+  CATEGORIES,
   createEmptyMeta,
   countReadingMinutes,
   getTodayIso,
   type ArticleMeta,
+  type Category,
 } from "../../../../lib/article-types";
 
 type SaveStatus =
@@ -26,9 +29,37 @@ type SaveStatus =
   | "published";
 
 const A4_WIDTH = 794;
-export default function NewArticlePage() {
-  const [meta, setMeta] = useState<ArticleMeta>(createEmptyMeta);
-  const [documentHtml, setDocumentHtml] = useState("");
+
+function metaFromArticle(article: Article): ArticleMeta {
+  const category = (CATEGORIES as readonly string[]).includes(article.category)
+    ? (article.category as Category)
+    : "Qonunchilik";
+
+  return {
+    title: article.title,
+    subtitle: article.subtitle,
+    category,
+    authorName: article.authorName,
+    authorPosition: article.authorPosition,
+    publishedAt: article.publishedAt,
+    coverUrl: article.coverUrl,
+    status: "published",
+  };
+}
+
+export default function NewArticlePage({
+  initialArticle,
+}: {
+  initialArticle?: Article;
+}) {
+  const isEdit = Boolean(initialArticle);
+
+  const [meta, setMeta] = useState<ArticleMeta>(() =>
+    initialArticle ? metaFromArticle(initialArticle) : createEmptyMeta()
+  );
+  const [documentHtml, setDocumentHtml] = useState(
+    initialArticle?.content ?? ""
+  );
   const [view, setView] = useState<"editor" | "preview">("editor");
   const [saveStatus, setSaveStatus] = useState<SaveStatus>("idle");
   const [message, setMessage] = useState("");
@@ -36,11 +67,8 @@ export default function NewArticlePage() {
 
   const editor = useEditor({
     immediatelyRender: false,
-
     extensions,
-
-    content: "",
-
+    content: initialArticle?.content ?? "",
     editorProps: {
       attributes: {
         class: "journal-editor focus:outline-none",
@@ -58,14 +86,16 @@ export default function NewArticlePage() {
     },
     []
   );
-    useEffect(() => {
+
+  useEffect(() => {
     setMeta((current) =>
       current.publishedAt
         ? current
         : { ...current, publishedAt: getTodayIso() }
     );
   }, []);
-    const handleSaveDraft = () => {
+
+  const handleSaveDraft = () => {
     const { removedImages } = saveDraft(meta, documentHtml);
 
     setSaveStatus("saved");
@@ -77,7 +107,7 @@ export default function NewArticlePage() {
   };
 
   useEffect(() => {
-    if (!editor) {
+    if (!editor || initialArticle) {
       return;
     }
 
@@ -92,12 +122,9 @@ export default function NewArticlePage() {
     setDocumentHtml(editor.getHTML());
     setSaveStatus("saved");
     setMessage("Oxirgi qoralama tiklandi.");
-  }, [editor]);
-    const handleExport = async () => {
-    if (saving) {
-      return;
-    }
+  }, [editor, initialArticle]);
 
+  const handleExport = async () => {
     if (meta.title.trim().length < 3) {
       setSaveStatus("error");
       setMessage("Eksport uchun maqola sarlavhasini kiriting.");
@@ -216,7 +243,7 @@ export default function NewArticlePage() {
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
           <div>
             <h1 className="text-lg font-semibold text-[#10243B]">
-              Yangi maqola
+              {isEdit ? "Maqolani tahrirlash" : "Yangi maqola"}
             </h1>
 
             <p className="text-xs text-[#10243B]/55">
@@ -251,13 +278,15 @@ export default function NewArticlePage() {
               Oldindan ko‘rish
             </button>
 
-                        <button
-              type="button"
-              onClick={handleSaveDraft}
-              className="rounded-md border border-[#DDD9D0] px-4 py-2 text-sm hover:bg-[#F8F7F3]"
-            >
-              Qoralamani saqlash
-            </button>
+                        {!isEdit && (
+  <button
+    type="button"
+    onClick={handleSaveDraft}
+    className="rounded-md border border-[#DDD9D0] px-4 py-2 text-sm hover:bg-[#F8F7F3]"
+  >
+    Qoralamani saqlash
+  </button>
+)}
 
                         <button
               type="button"
