@@ -1,14 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { formatDate, getAllArticles } from "@/lib/articles";
+import { formatDate } from "@/lib/format";
+import { getGeneralArticles } from "@/lib/articles";
 
 export const metadata = {
   title: "Maqolalar · Insolvency Journal",
 };
 
 export default function ArticlesPage() {
-  const articles = getAllArticles();
+  const articles = getGeneralArticles();
 
   return (
     <div className="mx-auto max-w-5xl px-5 py-12 md:py-16">

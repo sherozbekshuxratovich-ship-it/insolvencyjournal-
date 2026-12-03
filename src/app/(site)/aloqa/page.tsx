@@ -1,0 +1,39 @@
+import { Mail, Phone, Globe } from "lucide-react";
+import { ContactForm } from "@/components/site/contact-form";
+
+export const metadata = { title: "Aloqa | Insolvency Journal" };
+
+export default function AloqaPage() {
+  return (
+    <div className="mx-auto max-w-[1000px] px-4 py-10 md:px-8">
+      <h1 className="text-3xl font-bold text-[#0b1930]">Aloqa</h1>
+      <p className="mt-2 text-sm text-[#52627a]">
+        Fikr-mulohaza, taklif yoki savollaringizni yuboring.
+      </p>
+
+      <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.5fr]">
+        <div className="space-y-4 rounded-2xl border border-[#e5eaf0] bg-white p-6 text-sm text-[#52627a]">
+          <a
+            href="mailto:insolvencyjournal.uz@gmail.com"
+            className="flex items-center gap-3 hover:text-[#ff6b00]"
+          >
+            <Mail size={18} /> insolvencyjournal.uz@gmail.com
+          </a>
+          <a
+            href="tel:+998975029007"
+            className="flex items-center gap-3 hover:text-[#ff6b00]"
+          >
+            <Phone size={18} /> +998 97 502 90 07
+          </a>
+          <div className="flex items-center gap-3">
+            <Globe size={18} /> insolvencyjournal.uz
+          </div>
+        </div>
+
+        <div className="rounded-2xl border border-[#e5eaf0] bg-white p-6">
+          <ContactForm />
+        </div>
+      </div>
+    </div>
+  );
+}

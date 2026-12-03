@@ -1,41 +1,7 @@
+import Link from "next/link";
 
-const stats = [
-  { label: "Jami maqolalar", value: "128", change: "+12", icon: "▤" },
-  { label: "Nashr qilingan", value: "96", change: "+8", icon: "✓" },
-  { label: "Qoralamalar", value: "24", change: "4 ta yangi", icon: "✎" },
-  { label: "Ko‘rishlar", value: "18.5K", change: "+18.2%", icon: "◉" },
-];
-
-const recentArticles = [
-  {
-    title: "To‘lovga qobiliyatsizlik to‘g‘risidagi qonunchilik",
-    category: "Qonunchilik",
-    date: "25.11.2026",
-    status: "Nashr qilingan",
-    color: "bg-emerald-50 text-emerald-700",
-  },
-  {
-    title: "Sud boshqaruvchisining huquq va majburiyatlari",
-    category: "Sud amaliyoti",
-    date: "24.11.2026",
-    status: "Nashr qilingan",
-    color: "bg-emerald-50 text-emerald-700",
-  },
-  {
-    title: "Korxonalarni moliyaviy sog‘lomlashtirish",
-    category: "Tahlil",
-    date: "23.11.2026",
-    status: "Qoralama",
-    color: "bg-amber-50 text-amber-700",
-  },
-  {
-    title: "To‘lovga qobiliyatsizlik jarayonining bosqichlari",
-    category: "Ta’lim",
-    date: "22.11.2026",
-    status: "Ko‘rib chiqilmoqda",
-    color: "bg-blue-50 text-blue-700",
-  },
-];
+import { getAllArticles } from "@/lib/articles";
+import { formatDate } from "@/lib/format";
 
 const menu = [
   { icon: "▦", label: "Dashboard", active: true },
@@ -47,10 +13,45 @@ const menu = [
 ];
 
 export default function AdminPage() {
+  const articles = getAllArticles();
+  const recentArticles = articles.slice(0, 8);
+
+  const draftCount = articles.filter(
+    (a) => (a as { status?: string }).status === "draft"
+  ).length;
+  const publishedCount = articles.length - draftCount;
+  const categoryCount = new Set(articles.map((a) => a.category)).size;
+  const latest = articles[0];
+
+  const stats = [
+    {
+      label: "Jami maqolalar",
+      value: String(articles.length),
+      change: latest ? `Oxirgisi: ${formatDate(latest.publishedAt)}` : "—",
+      icon: "▤",
+    },
+    {
+      label: "Nashr qilingan",
+      value: String(publishedCount),
+      change: "Saytda ko‘rinadi",
+      icon: "✓",
+    },
+    {
+      label: "Qoralamalar",
+      value: String(draftCount),
+      change: "Serverda saqlanganlar",
+      icon: "✎",
+    },
+    {
+      label: "Kategoriyalar",
+      value: String(categoryCount),
+      change: "Ishlatilmoqda",
+      icon: "▧",
+    },
+  ];
   return (
     <main className="min-h-screen bg-[#F5F6F8] text-[#172B45]">
       <div className="flex min-h-screen">
-
         {/* SIDEBAR */}
         <aside className="hidden w-[255px] shrink-0 flex-col bg-[#10243B] text-white md:flex">
           <div className="border-b border-white/10 px-6 py-7">
@@ -69,7 +70,7 @@ export default function AdminPage() {
 
             <nav className="space-y-1">
               {menu.map((item) => (
-                <a
+                <Link
                   href={item.label === "Dashboard" ? "/admin" : "#"}
                   key={item.label}
                   className={`flex items-center gap-3 rounded-lg px-4 py-3 text-sm transition ${
@@ -80,7 +81,7 @@ export default function AdminPage() {
                 >
                   <span className="text-lg">{item.icon}</span>
                   {item.label}
-                </a>
+                </Link>
               ))}
             </nav>
 
@@ -88,10 +89,13 @@ export default function AdminPage() {
               SOZLAMALAR
             </div>
 
-            <a href="#" className="flex items-center gap-3 rounded-lg px-4 py-3 text-sm text-slate-300 hover:bg-white/10">
+            <Link
+              href="#"
+              className="flex items-center gap-3 rounded-lg px-4 py-3 text-sm text-slate-300 hover:bg-white/10"
+            >
               <span className="text-lg">⚙</span>
               Umumiy sozlamalar
-            </a>
+            </Link>
           </div>
 
           <div className="mt-auto border-t border-white/10 p-5">
@@ -109,7 +113,6 @@ export default function AdminPage() {
 
         {/* MAIN */}
         <section className="min-w-0 flex-1">
-
           {/* TOPBAR */}
           <header className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 bg-white px-5 py-5 md:px-9">
             <div>
@@ -120,13 +123,13 @@ export default function AdminPage() {
             </div>
 
             <div className="flex items-center gap-3">
-              <a
+              <Link
                 href="/"
                 target="_blank"
                 className="rounded-lg border border-slate-200 px-4 py-2.5 text-xs font-semibold hover:bg-slate-50"
               >
                 ↗ Saytni ko‘rish
-              </a>
+              </Link>
               <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#10243B] font-bold text-white">
                 A
               </div>
@@ -135,7 +138,6 @@ export default function AdminPage() {
 
           {/* CONTENT */}
           <div className="mx-auto max-w-[1450px] p-5 md:p-9">
-
             {/* WELCOME */}
             <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
               <div>
@@ -147,20 +149,25 @@ export default function AdminPage() {
                 </p>
               </div>
 
-              <a
+              <Link
                 href="/admin/articles/new"
                 className="rounded-lg bg-[#10243B] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#243F5F]"
               >
                 + Yangi maqola
-              </a>
+              </Link>
             </div>
 
             {/* STATS */}
             <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
               {stats.map((stat) => (
-                <div key={stat.label} className="rounded-xl border border-slate-200 bg-white p-6">
+                <div
+                  key={stat.label}
+                  className="rounded-xl border border-slate-200 bg-white p-6"
+                >
                   <div className="flex items-center justify-between">
-                    <span className="text-sm text-slate-500">{stat.label}</span>
+                    <span className="text-sm text-slate-500">
+                      {stat.label}
+                    </span>
                     <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#F2EEE6] text-xl text-[#A98248]">
                       {stat.icon}
                     </span>
@@ -177,7 +184,6 @@ export default function AdminPage() {
 
             {/* MAIN GRID */}
             <div className="mt-8 grid gap-6 xl:grid-cols-[1.6fr_0.8fr]">
-
               {/* ARTICLES TABLE */}
               <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 p-6">
@@ -187,9 +193,13 @@ export default function AdminPage() {
                       Platformadagi oxirgi materiallar
                     </p>
                   </div>
-                  <a href="/admin/articles" className="text-xs font-bold text-[#A98248]">
+
+                  <Link
+                    href="/articles"
+                    className="text-xs font-bold text-[#A98248]"
+                  >
                     Barchasi →
-                  </a>
+                  </Link>
                 </div>
 
                 <div className="overflow-x-auto">
@@ -198,27 +208,36 @@ export default function AdminPage() {
                       <tr>
                         <th className="px-6 py-4 font-semibold">MAQOLA</th>
                         <th className="px-4 py-4 font-semibold">SANA</th>
-                        <th className="px-4 py-4 font-semibold">HOLATI</th>
+                        <th className="px-4 py-4 font-semibold">AMAL</th>
                       </tr>
                     </thead>
                     <tbody>
                       {recentArticles.map((article) => (
-                        <tr key={article.title} className="border-t border-slate-100">
+                        <tr
+                          key={article.slug}
+                          className="border-t border-slate-100"
+                        >
                           <td className="px-6 py-5">
-                            <div className="max-w-[280px] font-semibold leading-5">
+                            <Link
+                              href={`/admin/articles/${article.slug}`}
+                              className="max-w-[280px] font-semibold leading-5 hover:text-[#A98248]"
+                            >
                               {article.title}
-                            </div>
+                            </Link>
                             <div className="mt-2 text-xs text-slate-400">
                               {article.category}
                             </div>
                           </td>
                           <td className="whitespace-nowrap px-4 py-5 text-xs text-slate-500">
-                            {article.date}
+                            {formatDate(article.publishedAt)}
                           </td>
                           <td className="px-4 py-5">
-                            <span className={`whitespace-nowrap rounded-full px-3 py-1.5 text-[10px] font-bold ${article.color}`}>
-                              {article.status}
-                            </span>
+                            <Link
+                              href={`/admin/articles/${article.slug}`}
+                              className="rounded-md border border-[#DDD9D0] px-3 py-1.5 text-xs font-semibold hover:bg-[#F8F7F3]"
+                            >
+                              Tahrirlash
+                            </Link>
                           </td>
                         </tr>
                       ))}
@@ -238,21 +257,21 @@ export default function AdminPage() {
                   <div className="mt-6 space-y-3">
                     {[
                       ["＋", "Maqola yaratish", "/admin/articles/new"],
-                      ["▤", "Maqolalarni boshqarish", "/admin/articles"],
-                      ["▧", "Kategoriyalar", "/admin/categories"],
-                      ["▣", "Media kutubxonasi", "/admin/media"],
+                      ["▤", "Maqolalarni ko‘rish", "/articles"],
                     ].map(([icon, label, href]) => (
-                      <a
+                      <Link
                         href={href}
                         key={label}
                         className="flex items-center justify-between rounded-lg border border-slate-200 p-4 text-sm font-semibold transition hover:border-[#C49A5A] hover:bg-[#FAF8F3]"
                       >
                         <span className="flex items-center gap-3">
-                          <span className="text-lg text-[#A98248]">{icon}</span>
+                          <span className="text-lg text-[#A98248]">
+                            {icon}
+                          </span>
                           {label}
                         </span>
                         <span>→</span>
-                      </a>
+                      </Link>
                     ))}
                   </div>
                 </div>
@@ -267,9 +286,13 @@ export default function AdminPage() {
                   <p className="mt-3 text-sm leading-6 text-slate-300">
                     Mustaqil huquqiy va iqtisodiy axborot platformasi.
                   </p>
-                  <a href="/" target="_blank" className="mt-6 inline-block text-xs font-bold text-[#D5B37C]">
+                  <Link
+                    href="/"
+                    target="_blank"
+                    className="mt-6 inline-block text-xs font-bold text-[#D5B37C]"
+                  >
                     OMMAVIY SAYTGA O‘TISH →
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

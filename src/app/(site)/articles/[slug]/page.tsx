@@ -2,11 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import {
-  formatDate,
-  getAllArticles,
-  getArticleBySlug,
-} from "@/lib/articles";
+import { getArticleBySlug, getAllArticles } from "@/lib/articles";
+import { formatDate } from "@/lib/format";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
