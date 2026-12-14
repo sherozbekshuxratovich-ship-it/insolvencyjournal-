@@ -152,7 +152,13 @@
     "join2": "Biz mutaxassislar, tadqiqotchilar, huquqshunoslar, iqtisodchilar, sud boshqaruvchilari va ushbu sohaga qiziquvchi barcha o‘quvchilarni hamkorlikka taklif etamiz.",
     "joinClosing": "Insolvency Journal — sohani anglash, tahlil qilish va rivojlantirish uchun."
   },
-    "AnalyticsPage": {
+  "NewsPage": {
+    "title": "Yangiliklar",
+    "subtitle": "Bankrotlik va to‘lovga qobiliyatsizlik sohasidagi so‘nggi yangiliklar",
+    "empty": "Hozircha yangiliklar yo‘q.",
+    "minutes": "{minutes} daqiqa"
+  },
+  "AnalyticsPage": {
     "title": "Tahlil va statistika",
     "subtitle": "Ma’lumotlar {year} holatiga ko‘ra yangilangan.",
     "cardNote": { "date": "{date} holatiga ko‘ra" },

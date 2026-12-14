@@ -152,7 +152,13 @@
     "join2": "We invite specialists, researchers, lawyers, economists, insolvency trustees and all readers interested in this field to cooperate with us.",
     "joinClosing": "Insolvency Journal — to understand, analyze and develop the field."
   },
-   "AnalyticsPage": {
+  "NewsPage": {
+    "title": "News",
+    "subtitle": "Latest news on bankruptcy and insolvency",
+    "empty": "No news yet.",
+    "minutes": "{minutes} min read"
+  },
+  "AnalyticsPage": {
     "title": "Analysis and statistics",
     "subtitle": "Data updated as of {year}.",
     "cardNote": { "date": "As of {date}" },
