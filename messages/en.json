@@ -1,0 +1,169 @@
+{
+  "Nav": {
+    "home": "Home",
+    "news": "News",
+    "articles": "Articles",
+    "legislation": "Legislation",
+    "courtPractice": "Court practice",
+    "analysis": "Analysis and statistics",
+    "education": "Education",
+    "about": "About us"
+  },
+  "Header": {
+    "menu": "Menu",
+    "search": "Search...",
+    "language": "Language",
+    "tagline": "A professional journal on insolvency, restructuring and bankruptcy"
+  },
+  "Footer": {
+    "tagline": "A professional journal on insolvency, restructuring and bankruptcy.",
+    "sections": "Sections",
+    "contact": "Contact",
+    "feedback": "Leave feedback",
+    "rights": "© 2026 Insolvency Journal. All rights reserved."
+  },
+  "Hero": {
+    "empty": "No materials yet.",
+    "readingTime": "{minutes} min read",
+    "slide": "Slide {number}",
+    "previous": "Previous",
+    "next": "Next",
+    "latest": "Latest news",
+    "all": "All"
+  },
+  "Home": {
+    "latestArticles": "Latest articles",
+    "all": "All",
+    "noArticles": "No articles yet.",
+    "minutes": "{minutes} min",
+    "mainStats": "Key statistics",
+    "statsCaption": "{year}, Uzbekistan",
+    "stats": {
+      "bankruptcy": "Bankruptcy cases",
+      "restructuring": "Restructuring",
+      "investor": "Investor participation"
+    },
+    "quick": {
+      "legislation": { "title": "Legislation", "desc": "120+ documents" },
+      "courtPractice": { "title": "Court practice", "desc": "85+ cases" },
+      "analysis": { "title": "Analysis and statistics", "desc": "Data and analysis" },
+      "education": { "title": "Education", "desc": "Courses and materials" },
+      "articles": { "title": "Articles", "desc": "Expert opinions" },
+      "resources": { "title": "Resources", "desc": "Templates and guides" }
+    }
+  },
+  "ArticlesPage": {
+    "eyebrow": "JOURNAL MATERIALS",
+    "title": "Articles",
+    "description": "Legislation, court practice and practical analysis in insolvency, bankruptcy, financial recovery and business rescue.",
+    "empty": "No articles yet.",
+    "readingTime": "{minutes} min read"
+  },
+  "LegislationPage": {
+    "metaTitle": "Legislation",
+    "metaDescription": "Regulatory legal acts in the field of insolvency.",
+    "typesTitle": "Types",
+    "searchPlaceholder": "Search by document title, number or keyword",
+    "notFound": "No documents found.",
+    "mainFile": "Main file",
+    "types": {
+      "all": "All",
+      "law": "Law",
+      "presidential": "Presidential act",
+      "cabinet": "Cabinet resolution",
+      "ministry": "Ministry act",
+      "agency": "Agency act",
+      "departmental": "Departmental act"
+    }
+  },
+  "CourtPracticePage": {
+    "title": "Court practice",
+    "subtitle": "Court decisions and case analysis.",
+    "empty": "No data yet."
+  },
+  "EducationPage": {
+    "title": "Education",
+    "subtitle": "Announcements and guides for insolvency trustee candidates.",
+    "loading": "Loading...",
+    "empty": "No data yet.",
+    "read": "Read",
+    "download": "Download",
+    "link": "Link",
+    "tabs": {
+      "all": "All",
+      "announcements": "Announcements",
+      "guides": "Guides"
+    },
+    "types": {
+      "announcement": "Announcement",
+      "guide": "Guide"
+    }
+  },
+  "AboutPage": {
+    "title": "About us",
+    "headline": "Insolvency Journal — an information and analysis hub for the insolvency field",
+    "tagline": "Economic stability, legal solutions and professional knowledge on one platform.",
+    "intro1": "Insolvency Journal is an information and analytical platform specializing in insolvency, bankruptcy, rehabilitation, restructuring and the financial recovery of enterprises.",
+    "intro2": "The platform's main goal is to present legislative news, practical experience, economic processes and international trends in this field to the general public and specialists in a clear, objective and systematic way.",
+    "intro3": "We cover insolvency not only as an economic problem, but as an important legal institution that helps restore businesses, balance the interests of creditors and debtors, and improve economic relations.",
+    "goalTitle": "Our goal",
+    "goal1": "To build a reliable source of information on insolvency, develop the exchange of professional knowledge, and promote reforms and best practices in the field.",
+    "goal2": "We aim to comment on legislative changes, analyze current economic issues, and highlight professional approaches to problems that arise in practice.",
+    "directionsTitle": "Our areas of work",
+    "directions": {
+      "legislation": {
+        "title": "Legislation and legal analysis",
+        "text": "News on laws, decrees, resolutions and other regulatory acts on insolvency, and their practical significance."
+      },
+      "courtPractice": {
+        "title": "Court practice",
+        "text": "Cases heard in economic courts, court acts, legal positions and analysis of current case law."
+      },
+      "trustees": {
+        "title": "Work of insolvency trustees",
+        "text": "The professional activity, qualifications, rights and duties of insolvency trustees, certification processes and professional development."
+      },
+      "economics": {
+        "title": "Economics and financial analysis",
+        "text": "Companies' financial condition, indebtedness, creditor relations, causes of insolvency and financial recovery mechanisms."
+      },
+      "international": {
+        "title": "International experience",
+        "text": "The development of insolvency law abroad, international standards, modern approaches and best practices."
+      },
+      "articles": {
+        "title": "Analytical articles and expert opinions",
+        "text": "Scientific and practical articles, analysis and opinions from industry specialists, lawyers, economists and practitioners."
+      }
+    },
+    "missionTitle": "Our mission",
+    "mission1": "To develop an open information environment in the insolvency field, popularize legal and economic knowledge, and contribute to building a professional community.",
+    "mission2": "We believe that behind every economic problem lies a need for analysis, knowledge and the right legal approach.",
+    "principlesTitle": "Editorial principles",
+    "principles": {
+      "objectivity": { "title": "Objectivity", "text": "covering information as neutrally and in as balanced a way as possible." },
+      "reliability": { "title": "Reliability", "text": "basing materials on official sources and verifiable data." },
+      "professionalism": { "title": "Professionalism", "text": "analyzing complex legal and economic issues in depth." },
+      "openness": { "title": "Openness", "text": "creating opportunities for specialists and authors to share knowledge." },
+      "relevance": { "title": "Relevance", "text": "reporting news and important changes in the field in a timely way." }
+    },
+    "joinTitle": "Grow with us",
+    "join1": "Insolvency Journal is more than a news platform. It is an information space that brings together knowledge, professional experience and analytical views on insolvency.",
+    "join2": "We invite specialists, researchers, lawyers, economists, insolvency trustees and all readers interested in this field to cooperate with us.",
+    "joinClosing": "Insolvency Journal — to understand, analyze and develop the field."
+  },
+   "AnalyticsPage": {
+    "title": "Analysis and statistics",
+    "subtitle": "Data updated as of {year}.",
+    "cardNote": { "date": "As of {date}" },
+    "source": "Source: Insolvency Affairs Agency portal (portal.insolvency.uz), as of December 12, 2026",
+    "expertAnalyses": "Expert analyses",
+    "empty": "No expert analyses yet.",
+    "columns": {
+      "year": "Year",
+      "cases": "Ongoing cases",
+      "rehabilitated": "Rehabilitated",
+      "liquidated": "Liquidated"
+    }
+  }
+}

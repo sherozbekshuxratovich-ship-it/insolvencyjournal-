@@ -1,19 +1,22 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useTranslations } from "next-intl";
 import { Download, ExternalLink, FileText, Search } from "lucide-react";
 
 import type { LegalDoc } from "@/lib/legislation";
 
+const ALL = "Barchasi";
+
 const TYPES = [
-  "Barchasi",
-  "Qonun",
-  "Prezident hujjati",
-  "VM qarori",
-  "Vazirlik hujjati",
-  "Agentlik hujjati",
-  "Idoraviy hujjat",
-];
+  { value: ALL, key: "all" },
+  { value: "Qonun", key: "law" },
+  { value: "Prezident hujjati", key: "presidential" },
+  { value: "VM qarori", key: "cabinet" },
+  { value: "Vazirlik hujjati", key: "ministry" },
+  { value: "Agentlik hujjati", key: "agency" },
+  { value: "Idoraviy hujjat", key: "departmental" },
+] as const;
 
 function formatDocDate(iso: string) {
   const [year, month, day] = iso.split("-");
@@ -21,13 +24,19 @@ function formatDocDate(iso: string) {
 }
 
 export function LegislationClient({ docs }: { docs: LegalDoc[] }) {
-  const [type, setType] = useState("Barchasi");
+  const t = useTranslations("LegislationPage");
+  const [type, setType] = useState<string>(ALL);
   const [query, setQuery] = useState("");
+
+  const typeLabel = (value: string) => {
+    const found = TYPES.find((item) => item.value === value);
+    return found ? t(`types.${found.key}`) : value;
+  };
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return docs.filter((d) => {
-      const typeOk = type === "Barchasi" || d.type === type;
+      const typeOk = type === ALL || d.type === type;
       const textOk = !q || `${d.title} ${d.number}`.toLowerCase().includes(q);
       return typeOk && textOk;
     });
@@ -37,20 +46,20 @@ export function LegislationClient({ docs }: { docs: LegalDoc[] }) {
     <div className="grid gap-6 lg:grid-cols-[260px_1fr]">
       <aside className="h-fit rounded-2xl border bg-white p-3">
         <p className="px-3 py-2 text-xs font-bold uppercase tracking-widest text-indigo-900">
-          Turlari
+          {t("typesTitle")}
         </p>
-        {TYPES.map((t) => (
+        {TYPES.map((item) => (
           <button
-            key={t}
+            key={item.value}
             type="button"
-            onClick={() => setType(t)}
+            onClick={() => setType(item.value)}
             className={`block w-full rounded-lg px-3 py-2.5 text-left text-sm ${
-              type === t
+              type === item.value
                 ? "bg-indigo-50 font-semibold text-indigo-900"
                 : "text-slate-600 hover:bg-slate-50"
             }`}
           >
-            {t}
+            {t(`types.${item.key}`)}
           </button>
         ))}
       </aside>
@@ -61,13 +70,13 @@ export function LegislationClient({ docs }: { docs: LegalDoc[] }) {
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Hujjat nomi, raqami yoki kalit so'z bo'yicha qidirish"
+            placeholder={t("searchPlaceholder")}
             className="w-full bg-transparent text-sm outline-none"
           />
         </div>
 
         {filtered.length === 0 && (
-          <p className="py-10 text-center text-slate-500">Hujjat topilmadi.</p>
+          <p className="py-10 text-center text-slate-500">{t("notFound")}</p>
         )}
 
         {filtered.map((d) => (
@@ -78,7 +87,7 @@ export function LegislationClient({ docs }: { docs: LegalDoc[] }) {
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
                 <span className="rounded-full bg-indigo-50 px-3 py-1 font-semibold text-indigo-900">
-                  {d.type}
+                  {typeLabel(d.type)}
                 </span>
                 <span>{d.number}</span>
                 <span>· {formatDocDate(d.date)}</span>
@@ -95,7 +104,7 @@ export function LegislationClient({ docs }: { docs: LegalDoc[] }) {
                   <span className="flex items-center gap-2">
                     <FileText className="h-4 w-4" />
                     <span className="text-xs font-bold uppercase text-slate-500">
-                      Asosiy fayl
+                      {t("mainFile")}
                     </span>
                     <span className="font-medium text-indigo-900">
                       {d.file.split("/").pop()}

@@ -1,37 +1,54 @@
 import Image from "next/image";
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
-import { getArticleBySlug, getAllArticles } from "@/lib/articles";
+import { Link } from "@/i18n/navigation";
+import { routing } from "@/i18n/routing";
+import {
+  getArticleBySlug,
+  getAllArticles,
+  localizeArticle,
+} from "@/lib/articles";
 import { formatDate } from "@/lib/format";
 
 interface PageProps {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }
 
 export function generateStaticParams() {
-  return getAllArticles().map((article) => ({ slug: article.slug }));
+  const articles = getAllArticles();
+
+  return routing.locales.flatMap((locale) =>
+    articles.map((article) => ({ locale, slug: article.slug }))
+  );
 }
 
 export async function generateMetadata({ params }: PageProps) {
-  const { slug } = await params;
-  const article = getArticleBySlug(slug);
+  const { locale, slug } = await params;
+  const t = await getTranslations({ locale, namespace: "ArticlePage" });
+  const found = getArticleBySlug(slug);
+  const article = found ? localizeArticle(found, locale) : null;
 
   return {
     title: article
       ? `${article.title} · Insolvency Journal`
-      : "Maqola topilmadi",
+      : t("notFound"),
     description: article?.subtitle,
   };
 }
 
 export default async function ArticlePage({ params }: PageProps) {
-  const { slug } = await params;
-  const article = getArticleBySlug(slug);
+  const { locale, slug } = await params;
+  setRequestLocale(locale);
 
-  if (!article) {
+  const t = await getTranslations({ locale, namespace: "ArticlePage" });
+  const found = getArticleBySlug(slug);
+
+  if (!found) {
     notFound();
   }
+
+  const article = localizeArticle(found, locale);
 
   return (
     <article className="bg-white">
@@ -40,9 +57,9 @@ export default async function ArticlePage({ params }: PageProps) {
         <div className="mx-auto max-w-4xl px-5 py-14 md:py-20">
           <Link
             href="/articles"
-            className="text-xs font-semibold tracking-[3px] text-[#c49a5a] hover:underline"
+            className="text-xs font-semibold uppercase tracking-[3px] text-[#c49a5a] hover:underline"
           >
-            ← MAQOLALAR
+            ← {t("backToList")}
           </Link>
 
           <span className="mt-6 block text-[11px] font-bold uppercase tracking-wider text-[#c49a5a]">
@@ -64,9 +81,9 @@ export default async function ArticlePage({ params }: PageProps) {
               {article.authorName}
             </span>
             <span>•</span>
-            <span>{formatDate(article.publishedAt)}</span>
+            <span>{formatDate(article.publishedAt, locale)}</span>
             <span>•</span>
-            <span>{article.readingMinutes} daqiqa o‘qish</span>
+            <span>{t("readingTime", { minutes: article.readingMinutes })}</span>
           </div>
         </div>
       </header>
@@ -92,8 +109,8 @@ export default async function ArticlePage({ params }: PageProps) {
         />
 
         <div className="mt-12 border-t border-[#d9d4ca] pt-6">
-          <div className="text-xs font-semibold tracking-[3px] text-[#99743c]">
-            MUALLIF
+          <div className="text-xs font-semibold uppercase tracking-[3px] text-[#99743c]">
+            {t("author")}
           </div>
 
           <div className="mt-4 flex items-center gap-4">
@@ -116,7 +133,7 @@ export default async function ArticlePage({ params }: PageProps) {
           href="/articles"
           className="mt-10 inline-block text-sm font-semibold text-[#99743c] hover:underline"
         >
-          ← Barcha maqolalar
+          ← {t("allArticles")}
         </Link>
       </div>
     </article>

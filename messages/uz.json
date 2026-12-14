@@ -1,0 +1,169 @@
+{
+  "Nav": {
+    "home": "Bosh sahifa",
+    "news": "Yangiliklar",
+    "articles": "Maqolalar",
+    "legislation": "Qonunchilik",
+    "courtPractice": "Sud amaliyoti",
+    "analysis": "Tahlil va statistika",
+    "education": "Ta’lim",
+    "about": "Biz haqimizda"
+  },
+  "Header": {
+    "menu": "Menyu",
+    "search": "Qidirish...",
+    "language": "Til",
+    "tagline": "To‘lovga qobiliyatsizlik, restrukturizatsiya va bankrotlik bo‘yicha professional jurnal"
+  },
+  "Footer": {
+    "tagline": "To‘lovga qobiliyatsizlik, restrukturizatsiya va bankrotlik bo‘yicha professional jurnal.",
+    "sections": "Bo‘limlar",
+    "contact": "Aloqa",
+    "feedback": "Fikr bildirish",
+    "rights": "© 2026 Insolvency Journal. Barcha huquqlar himoyalangan."
+  },
+  "Hero": {
+    "empty": "Hozircha materiallar yo‘q.",
+    "readingTime": "{minutes} daqiqa o‘qish",
+    "slide": "Slayd {number}",
+    "previous": "Oldingi",
+    "next": "Keyingi",
+    "latest": "So‘nggi yangiliklar",
+    "all": "Barchasi"
+  },
+  "Home": {
+    "latestArticles": "So‘nggi maqolalar",
+    "all": "Barchasi",
+    "noArticles": "Hozircha maqolalar yo‘q.",
+    "minutes": "{minutes} daqiqa",
+    "mainStats": "Asosiy statistika",
+    "statsCaption": "{year}-yil, O‘zbekiston",
+    "stats": {
+      "bankruptcy": "Bankrotlik ishlari",
+      "restructuring": "Restrukturizatsiya",
+      "investor": "Investor ishtiroki"
+    },
+    "quick": {
+      "legislation": { "title": "Qonunchilik", "desc": "120+ hujjat" },
+      "courtPractice": { "title": "Sud amaliyoti", "desc": "85+ ish" },
+      "analysis": { "title": "Tahlil va statistika", "desc": "Ma’lumotlar va tahlil" },
+      "education": { "title": "Ta’lim", "desc": "Kurslar va materiallar" },
+      "articles": { "title": "Maqolalar", "desc": "Ekspert fikrlari" },
+      "resources": { "title": "Resurslar", "desc": "Namunalar va qo‘llanmalar" }
+    }
+  },
+  "ArticlesPage": {
+    "eyebrow": "JURNAL MATERIALLARI",
+    "title": "Maqolalar",
+    "description": "To‘lovga qobiliyatsizlik, bankrotlik, moliyaviy sog‘lomlashtirish va korxonalarni saqlab qolish sohasidagi qonunchilik, sud amaliyoti va amaliy tahlil.",
+    "empty": "Hozircha maqolalar yo‘q.",
+    "readingTime": "{minutes} daqiqa o‘qish"
+  },
+  "LegislationPage": {
+    "metaTitle": "Qonunchilik",
+    "metaDescription": "To‘lovga qobiliyatsizlik sohasidagi normativ-huquqiy hujjatlar.",
+    "typesTitle": "Turlari",
+    "searchPlaceholder": "Hujjat nomi, raqami yoki kalit so'z bo'yicha qidirish",
+    "notFound": "Hujjat topilmadi.",
+    "mainFile": "Asosiy fayl",
+    "types": {
+      "all": "Barchasi",
+      "law": "Qonun",
+      "presidential": "Prezident hujjati",
+      "cabinet": "VM qarori",
+      "ministry": "Vazirlik hujjati",
+      "agency": "Agentlik hujjati",
+      "departmental": "Idoraviy hujjat"
+    }
+  },
+  "CourtPracticePage": {
+    "title": "Sud amaliyoti",
+    "subtitle": "Sud qarorlari va ishlar tahlili.",
+    "empty": "Hozircha ma’lumot yo‘q."
+  },
+  "EducationPage": {
+    "title": "Ta’lim",
+    "subtitle": "Sud boshqaruvchiligiga nomzodlar uchun e’lonlar va qo‘llanmalar.",
+    "loading": "Yuklanmoqda...",
+    "empty": "Hozircha ma’lumot yo‘q.",
+    "read": "O‘qish",
+    "download": "Yuklab olish",
+    "link": "Havola",
+    "tabs": {
+      "all": "Barchasi",
+      "announcements": "E’lonlar",
+      "guides": "Qo‘llanmalar"
+    },
+    "types": {
+      "announcement": "E’lon",
+      "guide": "Qo‘llanma"
+    }
+  },
+  "AboutPage": {
+    "title": "Biz haqimizda",
+    "headline": "Insolvency Journal — to‘lovga qobiliyatsizlik sohasining axborot va tahlil maydoni",
+    "tagline": "Iqtisodiy barqarorlik, huquqiy yechimlar va professional bilimlar bir platformada.",
+    "intro1": "Insolvency Journal — to‘lovga qobiliyatsizlik, bankrotlik, sanatsiya, restrukturizatsiya va korxonalarni moliyaviy sog‘lomlashtirish yo‘nalishlariga ixtisoslashgan axborot-tahliliy platforma.",
+    "intro2": "Platformaning asosiy maqsadi — mazkur sohadagi qonunchilik yangiliklari, amaliy tajriba, iqtisodiy jarayonlar va xalqaro tendensiyalarni keng jamoatchilik hamda soha mutaxassislariga tushunarli, xolis va tizimli tarzda yetkazish.",
+    "intro3": "Biz to‘lovga qobiliyatsizlikni faqat iqtisodiy muammo sifatida emas, balki biznesni qayta tiklash, kreditorlar va qarzdorlar manfaatlari muvozanatini ta’minlash hamda iqtisodiy munosabatlarni sog‘lomlashtirishga xizmat qiluvchi muhim huquqiy institut sifatida yoritamiz.",
+    "goalTitle": "Bizning maqsadimiz",
+    "goal1": "To‘lovga qobiliyatsizlik sohasida ishonchli axborot manbaini shakllantirish, professional bilimlar almashinuvini rivojlantirish va sohadagi islohotlar hamda ilg‘or tajribalarni keng targ‘ib qilish.",
+    "goal2": "Biz qonunchilikdagi o‘zgarishlarni sharhlash, dolzarb iqtisodiy masalalarni tahlil qilish va amaliyotda yuzaga kelayotgan muammolarga professional yondashuvlarni yoritishga intilamiz.",
+    "directionsTitle": "Faoliyat yo‘nalishlarimiz",
+    "directions": {
+      "legislation": {
+        "title": "Qonunchilik va huquqiy tahlil",
+        "text": "To‘lovga qobiliyatsizlik sohasidagi qonunlar, farmonlar, qarorlar va boshqa normativ-huquqiy hujjatlardagi yangiliklar hamda ularning amaliy ahamiyati."
+      },
+      "courtPractice": {
+        "title": "Sud amaliyoti",
+        "text": "Iqtisodiy sudlarda ko‘rib chiqilayotgan ishlar, sud hujjatlari, huquqiy pozitsiyalar va dolzarb sud amaliyotining tahlili."
+      },
+      "trustees": {
+        "title": "Sud boshqaruvchilari faoliyati",
+        "text": "Sud boshqaruvchilarining kasbiy faoliyati, malakasi, huquq va majburiyatlari, attestatsiya jarayonlari hamda professional rivojlanishi."
+      },
+      "economics": {
+        "title": "Iqtisodiyot va moliyaviy tahlil",
+        "text": "Korxonalarning moliyaviy holati, qarzdorlik, kreditorlik munosabatlari, iqtisodiy nochorlik sabablari va moliyaviy sog‘lomlashtirish mexanizmlari."
+      },
+      "international": {
+        "title": "Xalqaro tajriba",
+        "text": "Xorijiy mamlakatlarda to‘lovga qobiliyatsizlik institutining rivojlanishi, xalqaro standartlar, zamonaviy yondashuvlar va ilg‘or tajribalar."
+      },
+      "articles": {
+        "title": "Tahliliy maqolalar va ekspert fikrlari",
+        "text": "Soha mutaxassislari, huquqshunoslar, iqtisodchilar va amaliyotchilarning ilmiy-amaliy maqolalari, tahlillari va fikrlari."
+      }
+    },
+    "missionTitle": "Bizning missiyamiz",
+    "mission1": "To‘lovga qobiliyatsizlik sohasida ochiq axborot muhitini rivojlantirish, huquqiy va iqtisodiy bilimlarni ommalashtirish hamda professional hamjamiyat shakllanishiga hissa qo‘shish.",
+    "mission2": "Bizning nazarimizda, har qanday iqtisodiy muammoning ortida tahlil, bilim va to‘g‘ri huquqiy yondashuvga ehtiyoj mavjud.",
+    "principlesTitle": "Tahririyat tamoyillari",
+    "principles": {
+      "objectivity": { "title": "Xolislik", "text": "axborotni imkon qadar betaraf va muvozanatli yoritish." },
+      "reliability": { "title": "Ishonchlilik", "text": "materiallarni rasmiy manbalar va tekshiriladigan ma’lumotlarga asoslash." },
+      "professionalism": { "title": "Professionallik", "text": "murakkab huquqiy va iqtisodiy masalalarni chuqur tahlil qilish." },
+      "openness": { "title": "Ochiqlik", "text": "soha mutaxassislari va mualliflar uchun bilim almashish imkoniyatini yaratish." },
+      "relevance": { "title": "Dolzarblik", "text": "sohadagi yangiliklar va muhim o‘zgarishlarni o‘z vaqtida yoritish." }
+    },
+    "joinTitle": "Biz bilan birga rivojlaning",
+    "join1": "Insolvency Journal — bu shunchaki yangiliklar platformasi emas. Bu to‘lovga qobiliyatsizlik sohasidagi bilimlar, professional tajriba va tahliliy qarashlarni birlashtiruvchi axborot maydonidir.",
+    "join2": "Biz mutaxassislar, tadqiqotchilar, huquqshunoslar, iqtisodchilar, sud boshqaruvchilari va ushbu sohaga qiziquvchi barcha o‘quvchilarni hamkorlikka taklif etamiz.",
+    "joinClosing": "Insolvency Journal — sohani anglash, tahlil qilish va rivojlantirish uchun."
+  },
+    "AnalyticsPage": {
+    "title": "Tahlil va statistika",
+    "subtitle": "Ma’lumotlar {year} holatiga ko‘ra yangilangan.",
+    "cardNote": { "date": "{date} holatiga ko‘ra" },
+    "source": "Manba: To‘lovga qobiliyatsizlik ishlari agentligi portali (portal.insolvency.uz), 2026-yil 12-dekabr holatiga ko‘ra",
+    "expertAnalyses": "Ekspert tahlillari",
+    "empty": "Hozircha ekspert tahlillari yo‘q.",
+    "columns": {
+      "year": "Yil",
+      "cases": "Jarayondagi ishlar",
+      "rehabilitated": "Sog‘lomlashtirilgan",
+      "liquidated": "Tugatilgan"
+    }
+  }
+}

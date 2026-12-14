@@ -1,4 +1,6 @@
-import { getAllArticles } from "@/lib/articles";
+import { setRequestLocale } from "next-intl/server";
+
+import { getAllArticles, localizeArticle } from "@/lib/articles";
 import { HeroSection } from "@/components/site/hero";
 import {
   QuickAccess,
@@ -6,9 +8,15 @@ import {
   StatisticsCard,
 } from "@/components/site/sections";
 
+type Props = {
+  params: Promise<{ locale: string }>;
+};
 
-export default function HomePage() {
-  const articles = getAllArticles();
+export default async function HomePage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const articles = getAllArticles().map((a) => localizeArticle(a, locale));
 
   return (
     <div className="pb-16">

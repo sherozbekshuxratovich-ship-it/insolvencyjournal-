@@ -1,6 +1,5 @@
 import Image from "next/image";
-import { homeStats, homeStatsCaption } from "@/lib/analytics-data";
-import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import {
   BookOpen,
   Gavel,
@@ -14,24 +13,24 @@ import {
   Eye,
   User,
 } from "lucide-react";
+
+import { Link } from "@/i18n/navigation";
+import { ANALYTICS_UPDATED, homeStats } from "@/lib/analytics-data";
 import type { Article } from "@/lib/articles";
 import { formatDate } from "@/lib/format";
 
 const QUICK_ACCESS = [
-  { icon: BookOpen, title: "Qonunchilik", desc: "120+ hujjat", href: "#" },
-  { icon: Gavel, title: "Sud amaliyoti", desc: "85+ ish", href: "#" },
-  {
-    icon: BarChart3,
-    title: "Tahlil va statistika",
-    desc: "Ma’lumotlar va tahlil",
-    href: "/tahlil",
-  },
-  { icon: GraduationCap, title: "Ta’lim", desc: "Kurslar va materiallar", href: "#" },
-  { icon: FileText, title: "Maqolalar", desc: "Ekspert fikri", href: "/articles" },
-  { icon: FolderOpen, title: "Resurslar", desc: "Shablonlar va qo‘llanmalar", href: "#" },
-];
+  { icon: BookOpen, key: "legislation", href: "#" },
+  { icon: Gavel, key: "courtPractice", href: "#" },
+  { icon: BarChart3, key: "analysis", href: "/tahlil" },
+  { icon: GraduationCap, key: "education", href: "#" },
+  { icon: FileText, key: "articles", href: "/articles" },
+  { icon: FolderOpen, key: "resources", href: "#" },
+] as const;
 
 export function QuickAccess() {
+  const t = useTranslations("Home.quick");
+
   return (
     <section className="mx-auto max-w-[1536px] px-4 py-8 md:px-8">
       <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-6">
@@ -39,7 +38,7 @@ export function QuickAccess() {
           const Icon = item.icon;
           return (
             <Link
-              key={item.title}
+              key={item.key}
               href={item.href}
               className="group rounded-xl border border-[#e5eaf0] bg-[#f8fafc] p-5 transition hover:border-[#ff6b00]/40 hover:shadow-md"
             >
@@ -48,9 +47,11 @@ export function QuickAccess() {
                 className="text-[#ff6b00] transition group-hover:scale-110"
               />
               <h3 className="mt-3 text-sm font-bold text-[#0b1930]">
-                {item.title}
+                {t(`${item.key}.title`)}
               </h3>
-              <p className="mt-1 text-xs text-[#52627a]">{item.desc}</p>
+              <p className="mt-1 text-xs text-[#52627a]">
+                {t(`${item.key}.desc`)}
+              </p>
             </Link>
           );
         })}
@@ -60,25 +61,26 @@ export function QuickAccess() {
 }
 
 export function LatestArticles({ articles }: { articles: Article[] }) {
+  const t = useTranslations("Home");
+  const locale = useLocale();
+
   return (
     <div className="rounded-2xl border border-[#e5eaf0] bg-white p-6">
       <div className="flex items-center justify-between">
         <h2 className="font-[family-name:var(--font-serif)] text-xl font-bold text-[#0b1930]">
-          So‘nggi maqolalar
+          {t("latestArticles")}
         </h2>
         <Link
           href="/articles"
           className="text-xs font-semibold text-[#ff6b00] hover:underline"
         >
-          Barchasi →
+          {t("all")} →
         </Link>
       </div>
 
       <div className="mt-5 divide-y divide-[#e5eaf0]">
         {articles.length === 0 ? (
-          <p className="py-4 text-sm text-[#52627a]">
-            Hozircha maqolalar yo‘q.
-          </p>
+          <p className="py-4 text-sm text-[#52627a]">{t("noArticles")}</p>
         ) : (
           articles.map((article) => (
             <Link
@@ -104,10 +106,10 @@ export function LatestArticles({ articles }: { articles: Article[] }) {
                     <User size={12} />
                     {article.authorName}
                   </span>
-                  <span>{formatDate(article.publishedAt)}</span>
+                  <span>{formatDate(article.publishedAt, locale)}</span>
                   <span className="flex items-center gap-1">
                     <Eye size={12} />
-                    {article.readingMinutes} daqiqa
+                    {t("minutes", { minutes: article.readingMinutes })}
                   </span>
                 </div>
               </div>
@@ -126,6 +128,8 @@ const ICONS = {
 } as const;
 
 export function StatisticsCard() {
+  const t = useTranslations("Home");
+
   const stats = homeStats.map((s) => ({
     ...s,
     icon: ICONS[s.key],
@@ -134,21 +138,25 @@ export function StatisticsCard() {
   return (
     <div className="rounded-2xl bg-[#071d33] p-6 text-white">
       <h2 className="font-[family-name:var(--font-serif)] text-xl font-bold">
-        Asosiy statistika
+        {t("mainStats")}
       </h2>
-      <p className="mt-1 text-xs text-white/60">{homeStatsCaption}</p>
+      <p className="mt-1 text-xs text-white/60">
+        {t("statsCaption", { year: ANALYTICS_UPDATED })}
+      </p>
 
       <div className="mt-6 space-y-5">
         {stats.map((stat) => {
           const Icon = stat.icon;
           return (
-            <div key={stat.label} className="flex items-center gap-4">
+            <div key={stat.key} className="flex items-center gap-4">
               <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-white/10 text-[#ff6b00]">
                 <Icon size={22} />
               </span>
               <div>
                 <div className="text-2xl font-bold">{stat.value}</div>
-                <div className="text-xs text-white/60">{stat.label}</div>
+                <div className="text-xs text-white/60">
+                  {t(`stats.${stat.key}`)}
+                </div>
               </div>
             </div>
           );

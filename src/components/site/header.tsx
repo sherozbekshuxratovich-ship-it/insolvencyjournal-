@@ -1,8 +1,7 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
 import {
   Scale,
   Search,
@@ -18,21 +17,26 @@ import {
   Info,
 } from "lucide-react";
 
-const NAV = [
-  { href: "/", label: "Bosh sahifa", icon: Home },
-  { href: "/yangiliklar", label: "Yangiliklar", icon: Newspaper },
-  { href: "/articles", label: "Maqolalar", icon: FileText },
-  { href: "/qonunchilik", label: "Qonunchilik", icon: BookOpen },
-  { href: "/sud-amaliyoti", label: "Sud amaliyoti", icon: Gavel },
-  { href: "/tahlil", label: "Tahlil va statistika", icon: BarChart3 },
-  { href: "/talim", label: "Ta’lim", icon: GraduationCap },
-  { href: "/biz-haqimizda", label: "Biz haqimizda", icon: Info },
-];
+import { Link, usePathname, useRouter } from "@/i18n/navigation";
+import { routing } from "@/i18n/routing";
 
-const LANGUAGES = ["UZ", "RU", "EN"];
+const NAV = [
+  { href: "/", key: "home", icon: Home },
+  { href: "/yangiliklar", key: "news", icon: Newspaper },
+  { href: "/articles", key: "articles", icon: FileText },
+  { href: "/qonunchilik", key: "legislation", icon: BookOpen },
+  { href: "/sud-amaliyoti", key: "courtPractice", icon: Gavel },
+  { href: "/tahlil", key: "analysis", icon: BarChart3 },
+  { href: "/talim", key: "education", icon: GraduationCap },
+  { href: "/biz-haqimizda", key: "about", icon: Info },
+] as const;
 
 export function Header() {
+  const t = useTranslations("Header");
+  const tNav = useTranslations("Nav");
+  const locale = useLocale();
   const pathname = usePathname();
+  const router = useRouter();
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -42,7 +46,7 @@ export function Header() {
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
             className="flex h-10 w-10 items-center justify-center rounded-lg text-[#0b1930] hover:bg-[#f8fafc] md:hidden"
-            aria-label="Menyu"
+            aria-label={t("menu")}
           >
             {mobileOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
@@ -61,34 +65,38 @@ export function Header() {
           <div className="hidden items-center gap-4 lg:flex">
             <span className="h-10 w-px bg-[#e5eaf0]" />
             <p className="max-w-xs text-xs leading-snug text-[#52627a]">
-              To‘lovga qobiliyatsizlik, qayta tashkil etish va bankrotlik
-              sohasidagi professional jurnal
+              {t("tagline")}
             </p>
           </div>
 
           <div className="ml-auto flex items-center gap-3">
             <form
-              action="/articles"
+              action={`/${locale}/articles`}
               className="hidden items-center gap-2 rounded-lg border border-[#e5eaf0] bg-[#f8fafc] px-3 py-2 md:flex"
             >
               <Search size={16} className="text-[#52627a]" />
               <input
                 type="search"
                 name="q"
-                placeholder="Qidirish..."
+                placeholder={t("search")}
                 className="w-40 bg-transparent text-sm outline-none placeholder:text-[#52627a]"
               />
             </form>
 
             <select
-              className="hidden rounded-lg border border-[#e5eaf0] bg-white px-2 py-2 text-xs font-semibold text-[#0b1930] outline-none sm:block"
-              defaultValue="UZ"
+              aria-label={t("language")}
+              className="rounded-lg border border-[#e5eaf0] bg-white px-2 py-2 text-xs font-semibold text-[#0b1930] outline-none"
+              value={locale}
+              onChange={(e) =>
+                router.replace(pathname, { locale: e.target.value })
+              }
             >
-              {LANGUAGES.map((lang) => (
-                <option key={lang}>{lang}</option>
+              {routing.locales.map((l) => (
+                <option key={l} value={l}>
+                  {l.toUpperCase()}
+                </option>
               ))}
             </select>
-
           </div>
         </div>
       </div>
@@ -101,7 +109,7 @@ export function Header() {
 
             return (
               <Link
-                key={item.label}
+                key={item.key}
                 href={item.href}
                 className={`flex items-center gap-2 border-b-2 px-4 py-3.5 text-sm transition ${
                   active
@@ -110,7 +118,7 @@ export function Header() {
                 }`}
               >
                 <Icon size={16} />
-                {item.label}
+                {tNav(item.key)}
               </Link>
             );
           })}
@@ -124,13 +132,13 @@ export function Header() {
               const Icon = item.icon;
               return (
                 <Link
-                  key={item.label}
+                  key={item.key}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
                   className="flex items-center gap-3 rounded-lg px-3 py-3 text-sm text-white/85 hover:bg-white/10"
                 >
                   <Icon size={18} />
-                  {item.label}
+                  {tNav(item.key)}
                 </Link>
               );
             })}
@@ -142,6 +150,9 @@ export function Header() {
 }
 
 export function Footer() {
+  const t = useTranslations("Footer");
+  const tNav = useTranslations("Nav");
+
   return (
     <footer className="border-t border-[#e5eaf0] bg-[#071d33] text-white/70">
       <div className="mx-auto grid max-w-[1536px] gap-8 px-4 py-12 md:grid-cols-3 md:px-8">
@@ -155,48 +166,47 @@ export function Footer() {
             </span>
           </div>
           <p className="mt-4 max-w-xs text-sm leading-relaxed">
-            To‘lovga qobiliyatsizlik, qayta tashkil etish va bankrotlik
-            sohasidagi professional jurnal.
+            {t("tagline")}
           </p>
         </div>
 
         <div>
           <div className="text-xs font-bold uppercase tracking-wider text-[#ff6b00]">
-            Bo‘limlar
+            {t("sections")}
           </div>
           <div className="mt-4 flex flex-col gap-2 text-sm">
-            <Link href="/" className="hover:text-white">Bosh sahifa</Link>
-            <Link href="/articles" className="hover:text-white">Maqolalar</Link>
-            <Link href="/qonunchilik" className="hover:text-white">Qonunchilik</Link>
-            <Link href="/sud-amaliyoti" className="hover:text-white">Sud amaliyoti</Link>
-            <Link href="/talim" className="hover:text-white">Ta’lim</Link>
-            <Link href="/biz-haqimizda" className="hover:text-white">Biz haqimizda</Link>
+            <Link href="/" className="hover:text-white">{tNav("home")}</Link>
+            <Link href="/articles" className="hover:text-white">{tNav("articles")}</Link>
+            <Link href="/qonunchilik" className="hover:text-white">{tNav("legislation")}</Link>
+            <Link href="/sud-amaliyoti" className="hover:text-white">{tNav("courtPractice")}</Link>
+            <Link href="/talim" className="hover:text-white">{tNav("education")}</Link>
+            <Link href="/biz-haqimizda" className="hover:text-white">{tNav("about")}</Link>
           </div>
         </div>
 
         <div>
-  <div className="text-xs font-bold uppercase tracking-wider text-[#ff6b00]">
-    Aloqa
-  </div>
-  <div className="mt-4 flex flex-col gap-2 text-sm">
-    <a href="mailto:insolvencyjournal.uz@gmail.com" className="hover:text-white">
-      insolvencyjournal.uz@gmail.com
-    </a>
-    <a href="tel:+998975029007" className="hover:text-white">
-      +998 97 502 90 07
-    </a>
-    <Link
-      href="/aloqa"
-      className="mt-2 inline-block w-fit rounded-lg bg-[#ff6b00] px-4 py-2 font-semibold text-white hover:bg-[#e55f00]"
-    >
-      Fikr bildirish
-    </Link>
-  </div>
-</div>
+          <div className="text-xs font-bold uppercase tracking-wider text-[#ff6b00]">
+            {t("contact")}
+          </div>
+          <div className="mt-4 flex flex-col gap-2 text-sm">
+            <a href="mailto:insolvencyjournal.uz@gmail.com" className="hover:text-white">
+              insolvencyjournal.uz@gmail.com
+            </a>
+            <a href="tel:+998975029007" className="hover:text-white">
+              +998 97 502 90 07
+            </a>
+            <Link
+              href="/aloqa"
+              className="mt-2 inline-block w-fit rounded-lg bg-[#ff6b00] px-4 py-2 font-semibold text-white hover:bg-[#e55f00]"
+            >
+              {t("feedback")}
+            </Link>
+          </div>
+        </div>
       </div>
 
       <div className="border-t border-white/10 py-4 text-center text-xs text-white/50">
-        © 2026 Insolvency Journal. Barcha huquqlar himoyalangan.
+        {t("rights")}
       </div>
     </footer>
   );

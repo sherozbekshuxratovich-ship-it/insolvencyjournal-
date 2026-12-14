@@ -1,38 +1,48 @@
 import Image from "next/image";
-import Link from "next/link";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
+import { Link } from "@/i18n/navigation";
 import { formatDate } from "@/lib/format";
-import { getGeneralArticles } from "@/lib/articles";
+import { getGeneralArticles, localizeArticle } from "@/lib/articles";
 
-export const metadata = {
-  title: "Maqolalar · Insolvency Journal",
+type Props = {
+  params: Promise<{ locale: string }>;
 };
 
-export default function ArticlesPage() {
-  const articles = getGeneralArticles();
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "ArticlesPage" });
+
+  return {
+    title: `${t("title")} · Insolvency Journal`,
+  };
+}
+
+export default async function ArticlesPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations({ locale, namespace: "ArticlesPage" });
+  const articles = getGeneralArticles().map((a) => localizeArticle(a, locale));
 
   return (
     <div className="mx-auto max-w-5xl px-5 py-12 md:py-16">
       <div className="border-b border-[#d9d4ca] pb-8">
         <div className="text-xs font-semibold tracking-[3px] text-[#99743c]">
-          JURNAL MATERIALLARI
+          {t("eyebrow")}
         </div>
 
         <h1 className="mt-3 font-[family-name:var(--font-serif)] text-4xl font-bold text-[#10243b] md:text-5xl">
-          Maqolalar
+          {t("title")}
         </h1>
 
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600">
-          To‘lovga qobiliyatsizlik, bankrotlik, moliyaviy sog‘lomlashtirish
-          va korxonalarni qutqarish bo‘yicha qonunchilik, sud amaliyoti va
-          amaliy tahlillar.
+          {t("description")}
         </p>
       </div>
 
       {articles.length === 0 ? (
-        <p className="mt-10 text-sm text-slate-500">
-          Hozircha maqolalar yo‘q.
-        </p>
+        <p className="mt-10 text-sm text-slate-500">{t("empty")}</p>
       ) : (
         <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {articles.map((article) => (
@@ -68,8 +78,8 @@ export default function ArticlesPage() {
                     {article.authorName}
                   </div>
                   <div>
-                    {formatDate(article.publishedAt)} •{" "}
-                    {article.readingMinutes} daqiqa o‘qish
+                    {formatDate(article.publishedAt, locale)} •{" "}
+                    {t("readingTime", { minutes: article.readingMinutes })}
                   </div>
                 </div>
               </div>

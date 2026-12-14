@@ -1,50 +1,75 @@
 import { Suspense } from "react";
-import Link from "next/link";
 import { FileText, ExternalLink, Download } from "lucide-react";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+
+import { Link } from "@/i18n/navigation";
 import { getTalimItems, formatTalimDate } from "@/lib/talim";
-import { getAllArticles } from "@/lib/articles";
+import { getAllArticles, localizeArticle } from "@/lib/articles";
+
+type SearchParams = Promise<{ type?: string }>;
+
+type PageProps = {
+  params: Promise<{ locale: string }>;
+  searchParams: SearchParams;
+};
 
 const TABS = [
-  { key: "all", label: "Barchasi" },
-  { key: "E'lon", label: "E’lonlar" },
-  { key: "Qo'llanma", label: "Qo‘llanmalar" },
-];
+  { key: "all", label: "all" },
+  { key: "E'lon", label: "announcements" },
+  { key: "Qo'llanma", label: "guides" },
+] as const;
 
-export const metadata = { title: "Ta’lim | Insolvency Journal" };
-
-export default function TalimPage({
-  searchParams,
+export async function generateMetadata({
+  params,
 }: {
-  searchParams: Promise<{ type?: string }>;
+  params: Promise<{ locale: string }>;
 }) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "EducationPage" });
+
+  return {
+    title: `${t("title")} | Insolvency Journal`,
+  };
+}
+
+export default async function TalimPage({ params, searchParams }: PageProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations({ locale, namespace: "EducationPage" });
+
   return (
     <div className="mx-auto max-w-[1100px] px-4 py-10 md:px-8">
-      <h1 className="text-3xl font-bold text-[#0b1930]">Ta’lim</h1>
-      <p className="mt-2 text-sm text-[#52627a]">
-        Sud boshqaruvchiligiga nomzodlar uchun e’lonlar va qo‘llanmalar.
-      </p>
+      <h1 className="text-3xl font-bold text-[#0b1930]">{t("title")}</h1>
+      <p className="mt-2 text-sm text-[#52627a]">{t("subtitle")}</p>
 
       <Suspense
-        fallback={<p className="mt-8 text-sm text-[#52627a]">Yuklanmoqda...</p>}
+        fallback={
+          <p className="mt-8 text-sm text-[#52627a]">{t("loading")}</p>
+        }
       >
-        <TalimList searchParams={searchParams} />
+        <TalimList locale={locale} searchParams={searchParams} />
       </Suspense>
     </div>
   );
 }
 
 async function TalimList({
+  locale,
   searchParams,
 }: {
-  searchParams: Promise<{ type?: string }>;
+  locale: string;
+  searchParams: SearchParams;
 }) {
   const { type = "all" } = await searchParams;
+  const t = await getTranslations({ locale, namespace: "EducationPage" });
 
   const norm = (s: string) =>
     s.replace(/[’‘`ʻʼ]/g, "'").toLowerCase().trim();
 
   const fromArticles = getAllArticles()
     .filter((a) => norm(a.category) === norm("Ta'lim"))
+    .map((a) => localizeArticle(a, locale))
     .map((a) => ({
       id: `article-${a.slug}`,
       type: "E'lon" as const,
@@ -63,31 +88,37 @@ async function TalimList({
 
   const items = type === "all" ? all : all.filter((i) => i.type === type);
 
+  const typeLabel = (value: string) => {
+    if (value === "E'lon") return t("types.announcement");
+    if (value === "Qo'llanma") return t("types.guide");
+    return value;
+  };
+
   return (
     <>
       <div className="mt-6 flex gap-2">
-        {TABS.map((t) => (
+        {TABS.map((tab) => (
           <Link
-            key={t.key}
+            key={tab.key}
             href={
-              t.key === "all"
+              tab.key === "all"
                 ? "/talim"
-                : `/talim?type=${encodeURIComponent(t.key)}`
+                : `/talim?type=${encodeURIComponent(tab.key)}`
             }
             className={`rounded-lg px-4 py-2 text-sm font-medium ${
-              type === t.key
+              type === tab.key
                 ? "bg-[#ff6b00] text-white"
                 : "border border-[#e5eaf0] text-[#0b1930] hover:bg-[#f8fafc]"
             }`}
           >
-            {t.label}
+            {t(`tabs.${tab.label}`)}
           </Link>
         ))}
       </div>
 
       <div className="mt-8 space-y-4">
         {items.length === 0 && (
-          <p className="text-sm text-[#52627a]">Hozircha ma’lumot yo‘q.</p>
+          <p className="text-sm text-[#52627a]">{t("empty")}</p>
         )}
 
         {items.map((item) => (
@@ -97,7 +128,7 @@ async function TalimList({
           >
             <div className="flex items-center gap-3 text-xs text-[#52627a]">
               <span className="rounded-full bg-[#eef2ff] px-3 py-1 font-semibold text-[#1e2a78]">
-                {item.type}
+                {typeLabel(item.type)}
               </span>
               <span>{formatTalimDate(item.date)}</span>
             </div>
@@ -113,7 +144,7 @@ async function TalimList({
                   href={item.href}
                   className="inline-flex items-center gap-2 rounded-lg bg-[#ff6b00] px-4 py-2 text-sm font-medium text-white"
                 >
-                  O‘qish
+                  {t("read")}
                 </Link>
               )}
               {item.file && (
@@ -123,7 +154,7 @@ async function TalimList({
                   className="inline-flex items-center gap-2 rounded-lg border border-[#e5eaf0] px-4 py-2 text-sm hover:bg-[#f8fafc]"
                 >
                   <FileText size={16} />
-                  Yuklab olish
+                  {t("download")}
                   <Download size={14} />
                 </a>
               )}
@@ -135,7 +166,7 @@ async function TalimList({
                   className="inline-flex items-center gap-2 rounded-lg border border-[#e5eaf0] px-4 py-2 text-sm hover:bg-[#f8fafc]"
                 >
                   <ExternalLink size={16} />
-                  Havola
+                  {t("link")}
                 </a>
               )}
             </div>

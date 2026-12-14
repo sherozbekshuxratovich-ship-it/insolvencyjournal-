@@ -14,18 +14,17 @@ export type YearRow = {
 export const ANALYTICS_UPDATED = "2026";
 
 export const statCards: StatCard[] = [
-  { label: "Jarayondagi ishlar", value: "—", note: "Manbani kiriting" },
-  { label: "Sog‘lomlashtirilgan", value: "—", note: "Manbani kiriting" },
-  { label: "Tugatilgan", value: "—", note: "Manbani kiriting" },
+  { label: "Jarayondagi ishlar", value: "7 283", note: "" },
+  { label: "Sog‘lomlashtirilgan", value: "346", note: "" },
+  { label: "Tugatilgan", value: "3 505", note: "" },
 ];
 
 export const yearRows: YearRow[] = [
   { year: "2024", cases: "—", rehabilitated: "—", liquidated: "—" },
   { year: "2025", cases: "—", rehabilitated: "—", liquidated: "—" },
-  { year: "2026", cases: "—", rehabilitated: "—", liquidated: "—" },
+  { year: "2026", cases: "7 283", rehabilitated: "346", liquidated: "3 505" },
 ];
 
-export const analyticsSource = "Manba: ma‘lumot manbasini shu yerga yozing";
 export type HomeStat = {
   key: "bankruptcy" | "restructuring" | "investor";
   value: string;

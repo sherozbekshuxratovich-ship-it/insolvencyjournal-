@@ -1,27 +1,44 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Clock } from "lucide-react";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 
-import { getArticlesByCategory } from "@/lib/articles";
+import { Link } from "@/i18n/navigation";
+import { getArticlesByCategory, localizeArticle } from "@/lib/articles";
 import { formatDate } from "@/lib/format";
 
-export default function NewsPage() {
-  const news = getArticlesByCategory("Yangiliklar");
+type Props = {
+  params: Promise<{ locale: string }>;
+};
+
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "NewsPage" });
+
+  return {
+    title: `${t("title")} · Insolvency Journal`,
+  };
+}
+
+export default async function NewsPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations({ locale, namespace: "NewsPage" });
+  const news = getArticlesByCategory("Yangiliklar").map((a) =>
+    localizeArticle(a, locale)
+  );
   const [featured, ...rest] = news;
 
   return (
     <div className="mx-auto max-w-[1536px] px-4 py-10 md:px-8">
       <h1 className="font-[family-name:var(--font-serif)] text-3xl font-bold text-[#0b1930]">
-        Yangiliklar
+        {t("title")}
       </h1>
-      <p className="mt-2 text-sm text-[#52627a]">
-        To‘lovga qobiliyatsizlik sohasidagi so‘nggi xabarlar.
-      </p>
+      <p className="mt-2 text-sm text-[#52627a]">{t("subtitle")}</p>
 
-      {news.length === 0 ? (
+      {!featured ? (
         <div className="mt-10 rounded-2xl border border-[#e5eaf0] bg-[#f8fafc] p-10 text-center text-sm text-[#52627a]">
-          Hozircha yangiliklar yo‘q. Admin panelda “Yangiliklar” kategoriyasida
-          maqola yarating.
+          {t("empty")}
         </div>
       ) : (
         <>
@@ -51,10 +68,10 @@ export default function NewsPage() {
                 </p>
               )}
               <div className="mt-4 flex items-center gap-4 text-xs text-[#52627a]">
-                <span>{formatDate(featured.publishedAt)}</span>
+                <span>{formatDate(featured.publishedAt, locale)}</span>
                 <span className="flex items-center gap-1">
                   <Clock size={12} />
-                  {featured.readingMinutes} daqiqa
+                  {t("minutes", { minutes: featured.readingMinutes })}
                 </span>
               </div>
             </div>
@@ -82,10 +99,10 @@ export default function NewsPage() {
                       {a.title}
                     </h3>
                     <div className="mt-3 flex items-center gap-4 text-xs text-[#52627a]">
-                      <span>{formatDate(a.publishedAt)}</span>
+                      <span>{formatDate(a.publishedAt, locale)}</span>
                       <span className="flex items-center gap-1">
                         <Clock size={12} />
-                        {a.readingMinutes} daqiqa
+                        {t("minutes", { minutes: a.readingMinutes })}
                       </span>
                     </div>
                   </div>

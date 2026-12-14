@@ -2,19 +2,23 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import { Calendar, ChevronLeft, ChevronRight, Clock } from "lucide-react";
+
+import { Link } from "@/i18n/navigation";
 import type { Article } from "@/lib/articles";
 import { formatDate } from "@/lib/format";
 
 export function HeroSection({ articles }: { articles: Article[] }) {
+  const t = useTranslations("Hero");
+  const locale = useLocale();
   const [index, setIndex] = useState(0);
   const slides = articles.slice(0, 3);
 
   if (slides.length === 0) {
     return (
       <section className="mx-auto max-w-[1536px] px-4 py-10 md:px-8">
-        <p className="text-sm text-[#52627a]">Hozircha materiallar yo‘q.</p>
+        <p className="text-sm text-[#52627a]">{t("empty")}</p>
       </section>
     );
   }
@@ -28,14 +32,14 @@ export function HeroSection({ articles }: { articles: Article[] }) {
         <div className="relative overflow-hidden rounded-2xl">
           <div className="relative aspect-[16/9] lg:aspect-[2/1]">
             <Image
-  src={article.coverUrl}
-  alt={article.title}
-  fill
-  priority
-  sizes="(min-width: 1024px) 66vw, 100vw"
-  className="object-cover"
-/>
-<div className="absolute inset-0 bg-gradient-to-t from-[#071d33] via-[#071d33]/70 to-[#071d33]/20" />
+              src={article.coverUrl}
+              alt={article.title}
+              fill
+              priority
+              sizes="(min-width: 1024px) 66vw, 100vw"
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#071d33] via-[#071d33]/70 to-[#071d33]/20" />
           </div>
 
           <div className="absolute bottom-0 left-0 p-5 md:p-7">
@@ -50,17 +54,17 @@ export function HeroSection({ articles }: { articles: Article[] }) {
             </Link>
 
             <p className="mt-2 hidden max-w-xl line-clamp-2 text-sm text-white/80 md:block">
-  {article.subtitle}
-</p>
+              {article.subtitle}
+            </p>
 
             <div className="mt-4 flex flex-wrap items-center gap-4 text-xs text-white/70">
               <span className="flex items-center gap-1.5">
                 <Calendar size={14} />
-                {formatDate(article.publishedAt)}
+                {formatDate(article.publishedAt, locale)}
               </span>
               <span className="flex items-center gap-1.5">
                 <Clock size={14} />
-                {article.readingMinutes} daqiqa o‘qish
+                {t("readingTime", { minutes: article.readingMinutes })}
               </span>
             </div>
           </div>
@@ -77,7 +81,7 @@ export function HeroSection({ articles }: { articles: Article[] }) {
                       ? "w-6 bg-[#ff6b00]"
                       : "w-2 bg-white/50"
                   }`}
-                  aria-label={`Slayd ${i + 1}`}
+                  aria-label={t("slide", { number: i + 1 })}
                 />
               ))}
             </div>
@@ -87,7 +91,7 @@ export function HeroSection({ articles }: { articles: Article[] }) {
                 setIndex((index - 1 + slides.length) % slides.length)
               }
               className="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur hover:bg-white/30"
-              aria-label="Oldingi"
+              aria-label={t("previous")}
             >
               <ChevronLeft size={18} />
             </button>
@@ -95,7 +99,7 @@ export function HeroSection({ articles }: { articles: Article[] }) {
             <button
               onClick={() => setIndex((index + 1) % slides.length)}
               className="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur hover:bg-white/30"
-              aria-label="Keyingi"
+              aria-label={t("next")}
             >
               <ChevronRight size={18} />
             </button>
@@ -106,13 +110,13 @@ export function HeroSection({ articles }: { articles: Article[] }) {
         <aside className="rounded-2xl border border-[#e5eaf0] bg-white p-5">
           <div className="flex items-center justify-between">
             <h2 className="font-[family-name:var(--font-serif)] text-lg font-bold text-[#0b1930]">
-              So‘nggi yangiliklar
+              {t("latest")}
             </h2>
             <Link
               href="/articles"
               className="text-xs font-semibold text-[#ff6b00] hover:underline"
             >
-              Barchasi →
+              {t("all")} →
             </Link>
           </div>
 
@@ -125,12 +129,12 @@ export function HeroSection({ articles }: { articles: Article[] }) {
               >
                 <div className="relative h-[85px] w-[140px] shrink-0 overflow-hidden rounded-lg">
                   <Image
-  src={item.coverUrl}
-  alt={item.title}
-  fill
-  sizes="140px"
-  className="object-cover transition group-hover:scale-105"
-/>
+                    src={item.coverUrl}
+                    alt={item.title}
+                    fill
+                    sizes="140px"
+                    className="object-cover transition group-hover:scale-105"
+                  />
                 </div>
 
                 <div className="min-w-0">
@@ -139,7 +143,7 @@ export function HeroSection({ articles }: { articles: Article[] }) {
                   </h3>
                   <div className="mt-2 flex items-center gap-1.5 text-xs text-[#52627a]">
                     <Calendar size={12} />
-                    {formatDate(item.publishedAt)}
+                    {formatDate(item.publishedAt, locale)}
                   </div>
                 </div>
               </Link>
