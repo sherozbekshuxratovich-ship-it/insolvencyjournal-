@@ -3,7 +3,11 @@ import { Clock } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
-import { getArticlesByCategory, localizeArticle } from "@/lib/articles";
+import {
+  getArticlesByCategory,
+  localizeArticle,
+  localizeCategory,
+} from "@/lib/articles";
 import { formatDate } from "@/lib/format";
 
 type Props = {
@@ -57,8 +61,8 @@ export default async function NewsPage({ params }: Props) {
             </div>
             <div className="flex flex-col justify-center p-6 md:p-10">
               <span className="text-xs font-bold uppercase text-[#ff6b00]">
-                {featured.category}
-              </span>
+  {localizeCategory(featured.category, locale)}
+</span>
               <h2 className="mt-3 font-[family-name:var(--font-serif)] text-2xl font-bold leading-snug text-[#0b1930] group-hover:text-[#ff6b00]">
                 {featured.title}
               </h2>
