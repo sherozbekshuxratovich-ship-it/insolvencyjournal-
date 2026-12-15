@@ -37,11 +37,25 @@ export default async function TalimPage({ params, searchParams }: PageProps) {
   setRequestLocale(locale);
 
   const t = await getTranslations({ locale, namespace: "EducationPage" });
+  const tQuiz = await getTranslations({ locale, namespace: "QuizPage" });
 
   return (
     <div className="mx-auto max-w-[1100px] px-4 py-10 md:px-8">
       <h1 className="text-3xl font-bold text-[#0b1930]">{t("title")}</h1>
       <p className="mt-2 text-sm text-[#52627a]">{t("subtitle")}</p>
+
+      <section className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-[#071d33] p-6 text-white">
+        <div className="max-w-xl">
+          <h2 className="text-lg font-bold">{tQuiz("title")}</h2>
+          <p className="mt-1 text-sm text-white/70">{tQuiz("cardText")}</p>
+        </div>
+        <Link
+          href="/talim/test"
+          className="rounded-lg bg-[#ff6b00] px-5 py-3 text-sm font-semibold text-white hover:bg-[#e55f00]"
+        >
+          {tQuiz("cardAction")}
+        </Link>
+      </section>
 
       <Suspense
         fallback={

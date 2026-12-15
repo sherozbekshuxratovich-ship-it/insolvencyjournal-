@@ -39,6 +39,8 @@ Consequences:
 
 `src/lib/articles.ts`, `legislation.ts` and `talim.ts` synchronously read every JSON file in `content/articles`, `content/legislation` and `content/talim`. Legislation and talim entries have no admin UI; edit the files by hand (PDFs go in `public/documents`). Statistics are hardcoded in `src/lib/analytics-data.ts`.
 
+The practice test (`/talim/test`) reads all its questions from `content/savollar_banki.json`, the only source. Do not edit question texts; the owner replaces the whole file. Key everything by question `id` and derive counts, topics and levels from the data, never from constants. `src/lib/savollar.ts` validates the file and fails the build on bad data; selection and scoring live in `src/lib/quiz.ts`, which must stay client-safe.
+
 Article categories are stored as the Uzbek strings in `CATEGORIES` (`src/lib/article-types.ts`), and the code compares them literally, including the `‘` and `’` characters. `Yangiliklar` and `Ekspert tahlili` have their own pages (`/yangiliklar`, `/tahlil`) and are left out of the general `/articles` list.
 
 ### i18n

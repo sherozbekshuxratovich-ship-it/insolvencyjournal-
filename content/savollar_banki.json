@@ -1,0 +1,4658 @@
+{
+  "nomi": "Sud boshqaruvchiligiga nomzodlar uchun savollar banki",
+  "til": "uz",
+  "jami": 150,
+  "maqsad": 500,
+  "savollar": [
+    {
+      "id": "SB-001",
+      "bosqich": 1,
+      "mavzu": "Umumiy qoidalar",
+      "qiyinlik": "oson",
+      "savol": "Qarzdorning toʻlovga qobiliyatsizligini kim eʼtirof etadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sud"
+        },
+        {
+          "id": "b",
+          "matn": "Kreditorlar yigʻilishi"
+        },
+        {
+          "id": "c",
+          "matn": "Soliq organi"
+        },
+        {
+          "id": "d",
+          "matn": "Sud boshqaruvchisi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Bu masala faqat ish koʻrib chiqilgandan keyin hal boʻladi.",
+      "izoh": "Qarzning borligi yetarli emas: toʻlovga qobiliyatsizlik sud tomonidan eʼtirof etilishi kerak.",
+      "modda": "OʻRQ-763, 3-modda",
+      "asos_matn": "toʻlovga qobiliyatsizlik — sud tomonidan eʼtirof etilgan",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-002",
+      "bosqich": 1,
+      "mavzu": "Umumiy qoidalar",
+      "qiyinlik": "oson",
+      "savol": "Oddiy korxona majburiyatini qancha vaqt bajarmasa, vaqtincha toʻlovga qobiliyatsizlik alomati yuzaga keladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "1 oy"
+        },
+        {
+          "id": "b",
+          "matn": "6 oy"
+        },
+        {
+          "id": "c",
+          "matn": "12 oy"
+        },
+        {
+          "id": "d",
+          "matn": "3 oy"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Shaharni tashkil etuvchi korxonalar uchun muddat ikki baravar uzun.",
+      "izoh": "Umumiy muddat 3 oy. Shaharni tashkil etuvchi va unga tenglashtirilgan korxonalar uchun 6 oy.",
+      "modda": "OʻRQ-763, 5-modda",
+      "asos_matn": "uch oy ichida qarzdor tomonidan bajarilmagan boʻlsa, shaharni tashkil etuvchi korxona",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-003",
+      "bosqich": 1,
+      "mavzu": "Umumiy qoidalar",
+      "qiyinlik": "oson",
+      "savol": "Doimiy toʻlovga qobiliyatsizlikning asosiy belgisi qaysi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Korxona bir oy foyda koʻrmagan"
+        },
+        {
+          "id": "b",
+          "matn": "Rahbar ishdan boʻshagan"
+        },
+        {
+          "id": "c",
+          "matn": "Majburiyatlar aktivlar qiymatidan oshib ketgan"
+        },
+        {
+          "id": "d",
+          "matn": "Bitta toʻlov bir kunga kechikkan"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Ikki narsani solishtiring: korxona qancha qarzdor va uning nimasi bor.",
+      "izoh": "Doimiy toʻlovga qobiliyatsizlikda qarzlar korxonaning barcha aktivlaridan koʻp boʻladi. Bu qonunda koʻrsatilgan hisobot davrlari boʻyicha aniqlanadi.",
+      "modda": "OʻRQ-763, 5-modda",
+      "asos_matn": "majburiyatlari uning aktivlari qiymatidan oshib ketgan boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-004",
+      "bosqich": 1,
+      "mavzu": "Umumiy qoidalar",
+      "qiyinlik": "oson",
+      "savol": "Qarzdor pul majburiyatlarini bajarmasa, ish qoʻzgʻatish haqida sudga kim ariza bera oladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Faqat kreditor"
+        },
+        {
+          "id": "b",
+          "matn": "Faqat qarzdorning oʻzi"
+        },
+        {
+          "id": "c",
+          "matn": "Faqat sud boshqaruvchisi"
+        },
+        {
+          "id": "d",
+          "matn": "Qarzdorning oʻzi va kreditor"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Bu huquq majburiyatning ikkala tomoniga ham berilgan.",
+      "izoh": "Pul majburiyatlari boʻyicha qarzdor ham, kreditor ham murojaat qila oladi. Soliq qarzi boʻyicha soliq organi ham shunday huquqqa ega.",
+      "modda": "OʻRQ-763, 7-modda",
+      "asos_matn": "murojaat etish huquqiga qarzdorning oʻzi va kreditor ega",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-005",
+      "bosqich": 1,
+      "mavzu": "Umumiy qoidalar",
+      "qiyinlik": "oʻrta",
+      "savol": "Qarzdor rahbari sudga ariza berishi shart boʻlgan holat yuzaga keldi. U arizani qancha muddatda yuborishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "3 kundan kechiktirmay"
+        },
+        {
+          "id": "b",
+          "matn": "3 oydan kechiktirmay"
+        },
+        {
+          "id": "c",
+          "matn": "1 oydan kechiktirmay"
+        },
+        {
+          "id": "d",
+          "matn": "6 oydan kechiktirmay"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Muddat holat yuzaga kelgan paytdan hisoblanadi.",
+      "izoh": "Muddat bir oy. Oʻtkazib yuborilsa, keyin yuzaga kelgan qarzlar boʻyicha rahbar subsidiar javobgar boʻlishi mumkin (10-modda).",
+      "modda": "OʻRQ-763, 9-modda",
+      "asos_matn": "bir oydan kechiktirmay sudga yuborilishi kerak",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-006",
+      "bosqich": 1,
+      "mavzu": "Ishni sudda koʻrish",
+      "qiyinlik": "oson",
+      "savol": "Sud toʻlovga qobiliyatsizlik toʻgʻrisidagi ishni odatda qancha muddatda koʻrib chiqishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "2 oydan ortiq boʻlmagan muddatda"
+        },
+        {
+          "id": "b",
+          "matn": "10 kundan ortiq boʻlmagan muddatda"
+        },
+        {
+          "id": "c",
+          "matn": "6 oydan ortiq boʻlmagan muddatda"
+        },
+        {
+          "id": "d",
+          "matn": "1 yildan ortiq boʻlmagan muddatda"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Alohida hollarda bu muddatga yana bir oy qoʻshilishi mumkin.",
+      "izoh": "Asosiy muddat 2 oy, alohida hollarda koʻpi bilan 1 oyga uzaytiriladi.",
+      "modda": "OʻRQ-763, 50-modda",
+      "asos_matn": "ikki oydan ortiq boʻlmagan muddatda koʻrib chiqilishi kerak",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-007",
+      "bosqich": 1,
+      "mavzu": "Ishni sudda koʻrish",
+      "qiyinlik": "oson",
+      "savol": "Quyidagilardan qaysi biri ish yuritishni tugatish uchun asos boʻladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sud boshqaruvchisining almashishi"
+        },
+        {
+          "id": "b",
+          "matn": "Ekspertiza tayinlanishi"
+        },
+        {
+          "id": "c",
+          "matn": "Kreditorlar yigʻilishining kechikishi"
+        },
+        {
+          "id": "d",
+          "matn": "Kelishuv bitimi tuzilishi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Qaysi holatda taraflar masalani oʻzaro hal qilgan boʻladi?",
+      "izoh": "Taraflar kelishuv bitimini tuzib, sud uni tasdiqlasa, ish yuritish tugatiladi. Qolgan holatlar ishni tugatmaydi.",
+      "modda": "OʻRQ-763, 57-modda",
+      "asos_matn": "kelishuv bitimi tuzilganda;",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-008",
+      "bosqich": 1,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "oson",
+      "savol": "Kreditorlar yigʻilishi vakolatli boʻlishi uchun talablar umumiy summasining kamida qancha qismiga ega kreditorlar qatnashishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "2/3 qismi"
+        },
+        {
+          "id": "b",
+          "matn": "1/4 qismi"
+        },
+        {
+          "id": "c",
+          "matn": "1/3 qismi"
+        },
+        {
+          "id": "d",
+          "matn": "1/2 qismi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Yarmidan koʻproq kerak boʻladi.",
+      "izoh": "Kvorum odamlar soniga emas, talablar summasiga qarab hisoblanadi: kamida uchdan ikki qism.",
+      "modda": "OʻRQ-763, 12-modda",
+      "asos_matn": "kamida uchdan ikki qismi miqdorida talablar bildirayotgan",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-009",
+      "bosqich": 1,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "oson",
+      "savol": "Kvorum boʻlmagani uchun takroriy yigʻilish chaqirildi. Hamma lozim darajada xabardor qilingan, lekin kam kreditor keldi. Yigʻilish vakolatlimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, kelganlar sonidan qatʼi nazar"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, kamida yarmi kelishi kerak"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, uchinchi yigʻilish kerak"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, masalani soliq organi hal qiladi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Takroriy yigʻilish qoidasi birinchisidan yumshoqroq.",
+      "izoh": "Kreditorlar toʻgʻri xabardor qilingan boʻlsa, takroriy yigʻilish uchun kvorum talab etilmaydi.",
+      "modda": "OʻRQ-763, 12-modda",
+      "asos_matn": "takroriy yigʻilish hozir boʻlgan kreditorlarning sonidan qatʼi nazar, vakolatli hisoblanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-010",
+      "bosqich": 1,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "oson",
+      "savol": "Kreditorlar yigʻilishi haqidagi xabar pochta orqali yuborilsa, u kamida qancha oldin joʻnatilishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "1 kun oldin"
+        },
+        {
+          "id": "b",
+          "matn": "2 hafta oldin"
+        },
+        {
+          "id": "c",
+          "matn": "3 kun oldin"
+        },
+        {
+          "id": "d",
+          "matn": "2 oy oldin"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Pochta yoʻlda vaqt olishini hisobga oling.",
+      "izoh": "Pochta orqali kamida 2 hafta oldin. Boshqa usulda esa xabar kamida 5 kun oldin olinishi taʼminlanishi kerak.",
+      "modda": "OʻRQ-763, 14-modda",
+      "asos_matn": "kamida ikki hafta oldin pochta aloqasi orqali",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-011",
+      "bosqich": 1,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "oson",
+      "savol": "Kreditorlar yigʻilishining bayonnomasi sudga qancha muddatda topshiriladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "10 kundan kechiktirmay"
+        },
+        {
+          "id": "b",
+          "matn": "15 kundan kechiktirmay"
+        },
+        {
+          "id": "c",
+          "matn": "2 kundan kechiktirmay"
+        },
+        {
+          "id": "d",
+          "matn": "1 oydan kechiktirmay"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Bu eng qisqa muddatlardan biri.",
+      "izoh": "Bayonnoma ilovalari bilan yigʻilish oʻtgan sanadan 2 kun ichida topshiriladi.",
+      "modda": "OʻRQ-763, 16-modda",
+      "asos_matn": "ikki kundan kechiktirmay sudga topshirilishi lozim",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-012",
+      "bosqich": 1,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "oson",
+      "savol": "Kreditorlarning talablari reyestrini kim yuritadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sudya"
+        },
+        {
+          "id": "b",
+          "matn": "Eng yirik kreditor"
+        },
+        {
+          "id": "c",
+          "matn": "Sud boshqaruvchisi"
+        },
+        {
+          "id": "d",
+          "matn": "Soliq organi"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Bu tartib-taomilni kundalik olib boradigan shaxsning vazifasi.",
+      "izoh": "Reyestrni sud boshqaruvchisi yuritadi. Unda har bir kreditor, talabi miqdori va navbati koʻrsatiladi.",
+      "modda": "OʻRQ-763, 18-modda",
+      "asos_matn": "Kreditorlarning talablari reyestrini sud boshqaruvchisi yuritadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-013",
+      "bosqich": 1,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "oʻrta",
+      "savol": "Kreditorlar yigʻilishida har bir kreditorning ovozlari soni nimaga bogʻliq?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yigʻilishga kelgan vaqtiga"
+        },
+        {
+          "id": "b",
+          "matn": "Hammaga bittadan ovoz beriladi"
+        },
+        {
+          "id": "c",
+          "matn": "Umumiy qarzdagi ulushiga"
+        },
+        {
+          "id": "d",
+          "matn": "Korxonasining xodimlari soniga"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Koʻproq pul bergan kreditorning ovozi ham koʻproq.",
+      "izoh": "Ovozlar kreditorlik qarzidagi ulushga mutanosib. Kreditorlar qoʻmitasida esa har bir aʼzo bittadan ovozga ega (19-modda).",
+      "modda": "OʻRQ-763, 17-modda",
+      "asos_matn": "umumiy kreditorlik qarzidagi oʻz ulushiga mutanosib ovozlar soniga ega boʻladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-014",
+      "bosqich": 1,
+      "mavzu": "Sud boshqaruvchisi",
+      "qiyinlik": "oson",
+      "savol": "Sud boshqaruvchisi oʻz javobgarligini tayinlangan sanadan boshlab necha kun ichida sugʻurtalashi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "10 kun"
+        },
+        {
+          "id": "b",
+          "matn": "1 kun"
+        },
+        {
+          "id": "c",
+          "matn": "30 kun"
+        },
+        {
+          "id": "d",
+          "matn": "60 kun"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Yarim oydan kamroq vaqt beriladi.",
+      "izoh": "Muddat 10 kun. Soddalashtirilgan tartibda ishlayotgan boshqaruvchilarga bu talab qoʻllanilmaydi.",
+      "modda": "OʻRQ-763, 22-modda",
+      "asos_matn": "tayinlangan sanadan eʼtiboran oʻn kun ichida sugʻurtalashi kerak",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-015",
+      "bosqich": 1,
+      "mavzu": "Sud boshqaruvchisi",
+      "qiyinlik": "oson",
+      "savol": "Qaysi shaxs sud boshqaruvchisi etib tayinlanishi mumkin emas?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sudlanganlik holati tugallanmagan shaxs"
+        },
+        {
+          "id": "b",
+          "matn": "Litsenziyasi bor, talablarga mos advokat"
+        },
+        {
+          "id": "c",
+          "matn": "Boshqa viloyatda yashaydigan shaxs"
+        },
+        {
+          "id": "d",
+          "matn": "Oliy maʼlumotli iqtisodchi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Boshqaruvchiga birovning mol-mulki ishoniladi.",
+      "izoh": "Sudlanganligi tugallanmagan yoki olib tashlanmagan shaxs tayinlanmaydi. Qarzdor yoki kreditorga nisbatan manfaatdor shaxslar ham shu roʻyxatda.",
+      "modda": "OʻRQ-763, 22-modda",
+      "asos_matn": "sudlanganlik holati tugallanmagan yoki sudlanganligi olib tashlanmagan shaxslar",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-016",
+      "bosqich": 1,
+      "mavzu": "Sud boshqaruvchisi",
+      "qiyinlik": "oson",
+      "savol": "Kreditor qarzdorning moliyaviy ahvoli haqida maʼlumot soʻradi. Sud boshqaruvchisi uni qancha muddatda berishi shart?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "1 kun"
+        },
+        {
+          "id": "b",
+          "matn": "2 oy"
+        },
+        {
+          "id": "c",
+          "matn": "10 kun"
+        },
+        {
+          "id": "d",
+          "matn": "6 oy"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Bu muddat barcha turdagi boshqaruvchilar uchun bir xil takrorlanadi.",
+      "izoh": "Kreditorning talabiga koʻra axborot 10 kunlik muddatda beriladi.",
+      "modda": "OʻRQ-763, 23-modda",
+      "asos_matn": "kreditorning talabiga koʻra oʻn kunlik muddatda taqdim etishi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-017",
+      "bosqich": 1,
+      "mavzu": "Sud boshqaruvchisi",
+      "qiyinlik": "oʻrta",
+      "savol": "Umumiy qoidaga koʻra sud boshqaruvchisiga toʻlanadigan haq qanday belgilanadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Boshqaruvchi oʻzi belgilaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Qarzdor rahbari belgilaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Soliq organi belgilaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Kreditorlar yigʻilishi belgilaydi, sud tasdiqlaydi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Bu yerda ikki bosqich bor: belgilash va tasdiqlash.",
+      "izoh": "Kreditorlar yigʻilishi bajarilgan ish hajmidan kelib chiqib belgilaydi, sud tasdiqlaydi. Haq odatda qarzdorning mol-mulki hisobidan toʻlanadi.",
+      "modda": "OʻRQ-763, 26-modda",
+      "asos_matn": "kreditorlarning yigʻilishi tomonidan belgilanadi, sud tomonidan tasdiqlanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-018",
+      "bosqich": 1,
+      "mavzu": "Sud boshqaruvchisi",
+      "qiyinlik": "oʻrta",
+      "savol": "Reyestrdagi qarzdorlik toʻliq toʻlandi. Boshqaruvchiga shu summaning koʻpi bilan necha foizi qoʻshimcha haq etib belgilanishi mumkin?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "5 foizi"
+        },
+        {
+          "id": "b",
+          "matn": "15 foizi"
+        },
+        {
+          "id": "c",
+          "matn": "25 foizi"
+        },
+        {
+          "id": "d",
+          "matn": "50 foizi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Natija qancha yaxshi boʻlsa, foiz shuncha yuqori: 1, 3 va ...",
+      "izoh": "Toʻliq toʻlansa 5% gacha, 75% dan koʻp boʻlsa 3% gacha, 50% dan koʻp boʻlsa 1% gacha. Qoʻshimcha haq shu ish boʻyicha toʻlangan umumiy summaning yarmidan oshmaydi.",
+      "modda": "OʻRQ-763, 26-modda",
+      "asos_matn": "ushbu toʻlangan qarzdorlikka doir talablar summasining besh foizigacha miqdorda",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-019",
+      "bosqich": 1,
+      "mavzu": "Malaka attestati",
+      "qiyinlik": "oson",
+      "savol": "Tashqi boshqaruvni olib borish uchun sud boshqaruvchisida qaysi toifadagi attestat boʻlishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ikkinchi toifa"
+        },
+        {
+          "id": "b",
+          "matn": "Birinchi toifa"
+        },
+        {
+          "id": "c",
+          "matn": "Uchinchi toifa"
+        },
+        {
+          "id": "d",
+          "matn": "Toʻrtinchi toifa"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Tashqi boshqaruv eng murakkab tartib-taomil hisoblanadi.",
+      "izoh": "Faqat birinchi toifa barcha tartib-taomillarni, jumladan tashqi boshqaruvni oʻtkazish huquqini beradi.",
+      "modda": "VMQ 838, 4-ilova, 33-band",
+      "asos_matn": "kuzatuv, sud sanatsiyasi, tashqi boshqaruv, tugatishga doir ish yuritish tartib-taomillari",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-020",
+      "bosqich": 1,
+      "mavzu": "Malaka attestati",
+      "qiyinlik": "oson",
+      "savol": "Malaka imtihonida 50 ta savol beriladi. Oʻtish uchun kamida nechtasiga toʻgʻri javob berish kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "10 tasiga"
+        },
+        {
+          "id": "b",
+          "matn": "20 tasiga"
+        },
+        {
+          "id": "c",
+          "matn": "50 tasiga"
+        },
+        {
+          "id": "d",
+          "matn": "35 tasiga"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Oʻtish chegarasi 70 foiz.",
+      "izoh": "50 ning 70 foizi 35 ga teng. Imtihonga bir soat vaqt beriladi (24-band).",
+      "modda": "VMQ 838, 4-ilova, 29-band",
+      "asos_matn": "test savollarining kamida 70 foiziga toʻgʻri javob berganda attestatsiyadan oʻtgan hisoblanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-021",
+      "bosqich": 1,
+      "mavzu": "Malaka attestati",
+      "qiyinlik": "oson",
+      "savol": "Kuzatuv tartib-taomilini amalga oshiruvchi sud boshqaruvchisi qanday ataladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Tashqi boshqaruvchi"
+        },
+        {
+          "id": "b",
+          "matn": "Tugatish boshqaruvchisi"
+        },
+        {
+          "id": "c",
+          "matn": "Moliyaviy boshqaruvchi"
+        },
+        {
+          "id": "d",
+          "matn": "Muvaqqat boshqaruvchi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Kuzatuv vaqtinchalik bosqich, nomi ham shunga mos.",
+      "izoh": "Kuzatuvda muvaqqat, sanatsiyada sanatsiya qiluvchi, tashqi boshqaruvda tashqi, tugatishda tugatish boshqaruvchisi ishlaydi.",
+      "modda": "VMQ 838, 4-ilova, 5-band",
+      "asos_matn": "kuzatuv tartib-taomilini amalga oshirish uchun — muvaqqat boshqaruvchi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-022",
+      "bosqich": 1,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "oson",
+      "savol": "Kuzatuv joriy etilishi bilan qarzdorning rahbari lavozimidan chetlashtiriladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, shu kunning oʻzida"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, bir oydan keyin"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, cheklovlar bilan ishlashda davom etadi"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, uning oʻrniga sudya tayinlanadi"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Kuzatuvning maqsadi boshqaruvni olib qoʻyish emas, holatni oʻrganish.",
+      "izoh": "Kuzatuvning oʻzi rahbarni chetlashtirishga asos boʻlmaydi. Lekin ayrim bitimlar uchun muvaqqat boshqaruvchining yozma roziligi kerak.",
+      "modda": "OʻRQ-763, 81-modda",
+      "asos_matn": "boshqa boshqaruv organlarini chetlashtirish uchun asos boʻlmaydi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-023",
+      "bosqich": 1,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "oson",
+      "savol": "Muvaqqat boshqaruvchi kuzatuv haqidagi xabarni eʼlon qilish uchun qancha muddatda yuborishi shart?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "20 kun ichida"
+        },
+        {
+          "id": "b",
+          "matn": "3 kun ichida"
+        },
+        {
+          "id": "c",
+          "matn": "1 oy ichida"
+        },
+        {
+          "id": "d",
+          "matn": "2 oy ichida"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Kreditorlar imkon qadar tez xabar topishi kerak.",
+      "izoh": "Tayinlangan paytdan 3 kun ichida yuboradi. Aniqlangan kreditorlarni esa eʼlon chiqqanidan keyin 10 kun ichida xabardor qiladi.",
+      "modda": "OʻRQ-763, 85-modda",
+      "asos_matn": "oʻzi tayinlangan paytdan eʼtiboran uch kun ichida ommaviy axborot vositalarida",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-024",
+      "bosqich": 1,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "oson",
+      "savol": "Birinchi yigʻilishda qatnashish uchun kreditorlar talablarini eʼlon chiqqanidan keyin necha kun ichida taqdim etadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "3 kun"
+        },
+        {
+          "id": "b",
+          "matn": "5 kun"
+        },
+        {
+          "id": "c",
+          "matn": "90 kun"
+        },
+        {
+          "id": "d",
+          "matn": "30 kun"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Bu taxminan bir oyga teng.",
+      "izoh": "Muddat kuzatuv haqidagi axborot eʼlon qilingan paytdan 30 kun.",
+      "modda": "OʻRQ-763, 87-modda",
+      "asos_matn": "eʼlon qilingan paytdan eʼtiboran oʻttiz kun ichida kreditorlar oʻz talablarini",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-025",
+      "bosqich": 1,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "oson",
+      "savol": "Kuzatuv davrida qaysi ish uchun muvaqqat boshqaruvchining yozma roziligi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Xodimga taʼtil berish"
+        },
+        {
+          "id": "b",
+          "matn": "Soliq hisobotini topshirish"
+        },
+        {
+          "id": "c",
+          "matn": "Ofisga qogʻoz sotib olish"
+        },
+        {
+          "id": "d",
+          "matn": "Koʻchmas mulkni garovga berish"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Qaysi harakat korxonaning mol-mulkini kamaytirishi mumkin?",
+      "izoh": "Koʻchmas mulk bitimlari, yirik bitimlar, kredit va kafolatlar uchun yozma rozilik talab etiladi.",
+      "modda": "OʻRQ-763, 81-modda",
+      "asos_matn": "koʻchmas mol-mulkni ijaraga, garovga berish bilan",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-026",
+      "bosqich": 1,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "oson",
+      "savol": "Kuzatuv joriy etilganda emissiya qimmatli qogʻozlari boʻyicha dividend toʻlash mumkinmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, cheklovsiz"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, yarmini toʻlash mumkin"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, taqiqlanadi"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, direktor buyrugʻi bilan"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Avval kreditorlarning manfaati himoya qilinadi.",
+      "izoh": "Dividend toʻlash taqiqlanadi, chunki mablagʻ kreditorlar uchun saqlanishi kerak.",
+      "modda": "OʻRQ-763, 79-modda",
+      "asos_matn": "dividendlar va boshqa toʻlovlarni toʻlash taqiqlanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-027",
+      "bosqich": 1,
+      "mavzu": "Sud sanatsiyasi",
+      "qiyinlik": "oson",
+      "savol": "Sud sanatsiyasi paytida korxonani kim boshqaradi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Tugatish boshqaruvchisi"
+        },
+        {
+          "id": "b",
+          "matn": "Qarzdorning boshqaruv organlari, cheklovlar bilan"
+        },
+        {
+          "id": "c",
+          "matn": "Sudya"
+        },
+        {
+          "id": "d",
+          "matn": "Eng yirik kreditor"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Sanatsiya tashqi boshqaruvdan aynan shu jihati bilan farq qiladi.",
+      "izoh": "Sud sanatsiyasida boshqaruv qarzdorning oʻzida qoladi. Tashqi boshqaruvda esa tashqi boshqaruvchiga oʻtadi.",
+      "modda": "OʻRQ-763, 96-modda",
+      "asos_matn": "qarzdorning boshqaruv organlari oʻz vakolatlarini ushbu bobda belgilangan cheklovlar bilan amalga oshiradi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-028",
+      "bosqich": 1,
+      "mavzu": "Sud sanatsiyasi",
+      "qiyinlik": "oson",
+      "savol": "Sud sanatsiyasi koʻpi bilan qancha muddatga joriy etiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "3 oy"
+        },
+        {
+          "id": "b",
+          "matn": "24 oy"
+        },
+        {
+          "id": "c",
+          "matn": "6 oy"
+        },
+        {
+          "id": "d",
+          "matn": "60 oy"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Bu ikki yilga teng.",
+      "izoh": "Sud sanatsiyasi koʻpi bilan 24 oyga joriy etiladi.",
+      "modda": "OʻRQ-763, 95-modda",
+      "asos_matn": "koʻpi bilan yigirma toʻrt oy muddatga joriy etiladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-029",
+      "bosqich": 1,
+      "mavzu": "Sud sanatsiyasi",
+      "qiyinlik": "oson",
+      "savol": "Sud sanatsiyasi rejasini kim tayyorlaydi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Qarzdorning rahbari, muassislari yoki mol-mulk egasi"
+        },
+        {
+          "id": "b",
+          "matn": "Sudya"
+        },
+        {
+          "id": "c",
+          "matn": "Soliq organi"
+        },
+        {
+          "id": "d",
+          "matn": "Davlat ijrochisi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Sanatsiyada korxonani tiklash masʼuliyati qarzdor tomonida qoladi.",
+      "izoh": "Rejani qarzdor tomoni tayyorlaydi. Sanatsiya qiluvchi boshqaruvchi uning bajarilishini kuzatadi.",
+      "modda": "OʻRQ-763, 100-modda",
+      "asos_matn": "Sud sanatsiyasi rejasi qarzdorning rahbari, qarzdor muassislari (ishtirokchilari) yoki qarzdor mol-mulkining egasi tomonidan tayyorlanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-030",
+      "bosqich": 1,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "oson",
+      "savol": "Tashqi boshqaruvda qarzdor rahbarining vakolatlarini kim amalga oshiradi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Avvalgi rahbar"
+        },
+        {
+          "id": "b",
+          "matn": "Tashqi boshqaruvchi"
+        },
+        {
+          "id": "c",
+          "matn": "Kreditorlar qoʻmitasi raisi"
+        },
+        {
+          "id": "d",
+          "matn": "Muvaqqat boshqaruvchi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Javob tartib-taomilning nomida.",
+      "izoh": "Tashqi boshqaruvda korxonani boshqarish toʻliq tashqi boshqaruvchiga oʻtadi.",
+      "modda": "OʻRQ-763, 114-modda",
+      "asos_matn": "Tashqi boshqaruvchi qarzdorning rahbari vakolatlarini amalga oshiradi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-031",
+      "bosqich": 1,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "oʻrta",
+      "savol": "Tashqi boshqaruvchi rejani tayinlangan paytdan boshlab qancha muddatda kreditorlar yigʻilishiga taqdim etadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "1 oy ichida"
+        },
+        {
+          "id": "b",
+          "matn": "3 kun ichida"
+        },
+        {
+          "id": "c",
+          "matn": "6 oy ichida"
+        },
+        {
+          "id": "d",
+          "matn": "1 yil ichida"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Reja bilan yigʻilish chaqirish muddatini adashtirmang.",
+      "izoh": "Reja 1 oy ichida taqdim etiladi. Uni koʻrib chiqadigan yigʻilish tashqi boshqaruv joriy etilganidan keyin 2 oydan kechiktirmay chaqiriladi (123-modda).",
+      "modda": "OʻRQ-763, 122-modda",
+      "asos_matn": "bir oylik muddat ichida tashqi boshqaruv rejasini ishlab chiqib",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-032",
+      "bosqich": 1,
+      "mavzu": "Umumiy qoidalar",
+      "qiyinlik": "oson",
+      "savol": "Moratoriy nima?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Qarzdan butunlay voz kechish"
+        },
+        {
+          "id": "b",
+          "matn": "Korxonani sotish"
+        },
+        {
+          "id": "c",
+          "matn": "Yangi kredit berish"
+        },
+        {
+          "id": "d",
+          "matn": "Majburiyatlar bajarilishini toʻxtatib turish"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Bu qarzni yoʻq qilmaydi, faqat vaqt beradi.",
+      "izoh": "Moratoriy davrida pul majburiyatlari va soliqlar boʻyicha majburiyatlar bajarilishi toʻxtatib turiladi. Qarzning oʻzi saqlanadi.",
+      "modda": "OʻRQ-763, 3-modda",
+      "asos_matn": "boʻyicha majburiyatlar bajarilishini toʻxtatib turish",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-033",
+      "bosqich": 1,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "oʻrta",
+      "savol": "Sud sanatsiyasi va tashqi boshqaruvning jami muddati necha oydan oshmasligi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "30 oydan"
+        },
+        {
+          "id": "b",
+          "matn": "12 oydan"
+        },
+        {
+          "id": "c",
+          "matn": "48 oydan"
+        },
+        {
+          "id": "d",
+          "matn": "60 oydan"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Bu ikki yarim yilga teng.",
+      "izoh": "Jami 30 oy. Masalan, sanatsiya 16 oy davom etgan boʻlsa, tashqi boshqaruvga koʻpi bilan 14 oy qoladi.",
+      "modda": "OʻRQ-763, 108-modda",
+      "asos_matn": "jami muddati oʻttiz oydan oshmasligi kerak",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-034",
+      "bosqich": 1,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oson",
+      "savol": "Tugatishga doir ish yuritishning asosiy muddati (uzaytirishsiz) koʻpi bilan qancha?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "1 oy"
+        },
+        {
+          "id": "b",
+          "matn": "3 oy"
+        },
+        {
+          "id": "c",
+          "matn": "12 oy"
+        },
+        {
+          "id": "d",
+          "matn": "36 oy"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Bu bir yilga teng.",
+      "izoh": "Asosiy muddat 12 oydan oshmaydi. Zarurat boʻlsa, yana 3 oygacha uzaytiriladi.",
+      "modda": "OʻRQ-763, 140-modda",
+      "asos_matn": "Tugatishga doir ish yuritish tartib-taomili muddati oʻn ikki oydan oshishi mumkin emas",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-035",
+      "bosqich": 1,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oson",
+      "savol": "Majburiyatlar taʼminoti boʻlgan (masalan, garovdagi) mol-mulkni tugatish jarayonida kim baholaydi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Direktor"
+        },
+        {
+          "id": "b",
+          "matn": "Garov oluvchining oʻzi"
+        },
+        {
+          "id": "c",
+          "matn": "Baholash shart emas"
+        },
+        {
+          "id": "d",
+          "matn": "Baholovchi tashkilot"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Bu yerda xolis mutaxassis kerak.",
+      "izoh": "Taʼminot sifatida turgan mol-mulkni baholovchi tashkilot majburiy tartibda baholaydi.",
+      "modda": "OʻRQ-763, 147-modda",
+      "asos_matn": "mol-mulkini baholash baholovchi tashkilot tomonidan majburiy tartibda oʻtkaziladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-036",
+      "bosqich": 1,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oson",
+      "savol": "Tugatish boshqaruvchisi tayinlangach, qarzdor hujjat va muhrlarni unga qancha muddatda topshirishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "1 oy ichida"
+        },
+        {
+          "id": "b",
+          "matn": "3 ish kuni ichida"
+        },
+        {
+          "id": "c",
+          "matn": "3 oy ichida"
+        },
+        {
+          "id": "d",
+          "matn": "6 oy ichida"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Ish toʻxtab qolmasligi uchun muddat juda qisqa.",
+      "izoh": "Buxgalteriya hujjatlari, muhrlar va moddiy qimmatliklar 3 ish kuni ichida topshiriladi.",
+      "modda": "OʻRQ-763, 144-modda",
+      "asos_matn": "uch ish kuni ichida qarzdorning buxgalteriya hujjatlari",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-037",
+      "bosqich": 1,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oson",
+      "savol": "Tugatish jarayonida xodimlarning ish haqi boʻyicha talablari qaysi navbatda qanoatlantiriladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ikkinchi navbatda"
+        },
+        {
+          "id": "b",
+          "matn": "Uchinchi navbatda"
+        },
+        {
+          "id": "c",
+          "matn": "Birinchi navbatda"
+        },
+        {
+          "id": "d",
+          "matn": "Toʻrtinchi navbatda"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Qonun xodimlarning manfaatini oldinga qoʻyadi.",
+      "izoh": "Navbatdan tashqari xarajatlardan keyin birinchi boʻlib ish haqi, aliment va shunga oʻxshash talablar toʻlanadi.",
+      "modda": "OʻRQ-763, 150-modda",
+      "asos_matn": "oʻrnini qoplashga doir talablari birinchi navbatda qanoatlantiriladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-038",
+      "bosqich": 1,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oson",
+      "savol": "Soliqlar va yigʻimlar boʻyicha talablar qaysi navbatda qanoatlantiriladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Birinchi navbatda"
+        },
+        {
+          "id": "b",
+          "matn": "Ikkinchi navbatda"
+        },
+        {
+          "id": "c",
+          "matn": "Uchinchi navbatda"
+        },
+        {
+          "id": "d",
+          "matn": "Toʻrtinchi navbatda"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Ular ish haqidan keyin, dividendlardan oldin turadi.",
+      "izoh": "Tartibni eslab qoling: ish haqi → soliqlar va kreditlar → dividendlar → qolganlari.",
+      "modda": "OʻRQ-763, 150-modda",
+      "asos_matn": "garov bilan taʼminlanmagan talablari ikkinchi navbatda qanoatlantiriladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-039",
+      "bosqich": 1,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oson",
+      "savol": "Qarzdorning mol-mulki baholangandan keyin umumiy qoidaga koʻra qanday sotiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Elektron onlayn-auksionda"
+        },
+        {
+          "id": "b",
+          "matn": "Boshqaruvchi tanishiga sotadi"
+        },
+        {
+          "id": "c",
+          "matn": "Gazetadagi eʼlon orqali kelishib"
+        },
+        {
+          "id": "d",
+          "matn": "Sud binosida naqd pulga"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Savdo ochiq va shaffof boʻlishi kerak.",
+      "izoh": "Inventarizatsiya va baholashdan keyin mol-mulk elektron onlayn-auksion shaklidagi kimoshdi savdosida sotiladi.",
+      "modda": "OʻRQ-763, 151-modda",
+      "asos_matn": "ushbu mol-mulkni elektron onlayn-auksion shaklidagi kimoshdi savdosida sotishga kirishadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-040",
+      "bosqich": 1,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oʻrta",
+      "savol": "Qarzdor qaysi paytdan boshlab tugatilgan hisoblanadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Auksion tugagan paytdan"
+        },
+        {
+          "id": "b",
+          "matn": "Yagona davlat reyestriga yozuv kiritilgan paytdan"
+        },
+        {
+          "id": "c",
+          "matn": "Boshqaruvchi hisobot bergan paytdan"
+        },
+        {
+          "id": "d",
+          "matn": "Sudga ariza berilgan paytdan"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Korxona qayerda roʻyxatga olingan boʻlsa, yakuniy yozuv ham oʻsha yerda.",
+      "izoh": "Sud ajrimi yozuv kiritishga asos boʻladi. Qarzdor esa reyestrga yozuv kiritilgan paytdan tugatilgan hisoblanadi.",
+      "modda": "OʻRQ-763, 160-modda",
+      "asos_matn": "yozuv kiritilgan paytdan eʼtiboran tugatish boshqaruvchisining vakolatlari tugatiladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-041",
+      "bosqich": 1,
+      "mavzu": "Kelishuv bitimi",
+      "qiyinlik": "oson",
+      "savol": "Kelishuv bitimini ishning qaysi bosqichida tuzish mumkin?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Faqat kuzatuvda"
+        },
+        {
+          "id": "b",
+          "matn": "Har qanday bosqichida"
+        },
+        {
+          "id": "c",
+          "matn": "Faqat tugatishda"
+        },
+        {
+          "id": "d",
+          "matn": "Faqat ish boshlanishidan oldin"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Qonun taraflarning kelishishini doim qoʻllab-quvvatlaydi.",
+      "izoh": "Qarzdor va kreditorlar ish koʻrib chiqilishining har qanday bosqichida kelishishi mumkin.",
+      "modda": "OʻRQ-763, 161-modda",
+      "asos_matn": "har qanday bosqichida kelishuv bitimini tuzishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-042",
+      "bosqich": 1,
+      "mavzu": "Kelishuv bitimi",
+      "qiyinlik": "oson",
+      "savol": "Kelishuv bitimi qachondan kuchga kiradi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Imzolangan kundan"
+        },
+        {
+          "id": "b",
+          "matn": "Gazetada chiqqan kundan"
+        },
+        {
+          "id": "c",
+          "matn": "Bir oy oʻtgandan keyin"
+        },
+        {
+          "id": "d",
+          "matn": "Sud tasdiqlagan kundan"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Taraflarning imzosi yetarli emas.",
+      "izoh": "Bitim sud tasdiqlagan kundan kuchga kiradi. Shundan keyin uni bir tomonlama rad etib boʻlmaydi.",
+      "modda": "OʻRQ-763, 161-modda",
+      "asos_matn": "sud tomonidan tasdiqlangan kundan eʼtiboran kuchga kiradi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-043",
+      "bosqich": 1,
+      "mavzu": "Bitimlar va subsidiar javobgarlik",
+      "qiyinlik": "oʻrta",
+      "savol": "Ish qoʻzgʻatilguniga qadar necha yil ichida tuzilgan bitimlarni Fuqarolik kodeksi va qonundagi asoslar boʻyicha haqiqiy emas deb topish mumkin (umumiy qoida)?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "1 yil"
+        },
+        {
+          "id": "b",
+          "matn": "10 yil"
+        },
+        {
+          "id": "c",
+          "matn": "3 yil"
+        },
+        {
+          "id": "d",
+          "matn": "15 yil"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Muddat 36 oyga teng.",
+      "izoh": "Umumiy qoida 3 yil. Bu muddat mol-mulkni kreditorlardan yashirishning oldini olishga yordam beradi.",
+      "modda": "OʻRQ-763, 63-modda",
+      "asos_matn": "toʻlovga qobiliyatsizlik toʻgʻrisidagi ish qoʻzgʻatilguniga qadar uch yil ichida",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-044",
+      "bosqich": 1,
+      "mavzu": "Bitimlar va subsidiar javobgarlik",
+      "qiyinlik": "oʻrta",
+      "savol": "Reyestrdagi talablar 900 mln soʻm, tugatish massasi 600 mln soʻm. Korxonani boshqaruvchi aybdor shaxsning subsidiar javobgarligi umumiy qoidaga koʻra qancha?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "600 mln soʻm"
+        },
+        {
+          "id": "b",
+          "matn": "900 mln soʻm"
+        },
+        {
+          "id": "c",
+          "matn": "300 mln soʻm"
+        },
+        {
+          "id": "d",
+          "matn": "1 500 mln soʻm"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Ikki summaning farqini toping.",
+      "izoh": "900 − 600 = 300 mln soʻm. Javobgarlik miqdori reyestrdagi talablar bilan tugatish massasi oʻrtasidagi farqqa teng.",
+      "modda": "OʻRQ-763, 70-modda",
+      "asos_matn": "talablar summasi bilan tugatish massasi oʻrtasidagi farqqa teng boʻladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-045",
+      "bosqich": 1,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "oʻrta",
+      "savol": "Jismoniy shaxsda toʻlovga qobiliyatsizlik alomati boʻlishi uchun talablar kamida BHMning necha barobari boʻlishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "200 barobari"
+        },
+        {
+          "id": "b",
+          "matn": "10 barobari"
+        },
+        {
+          "id": "c",
+          "matn": "50 barobari"
+        },
+        {
+          "id": "d",
+          "matn": "1 000 barobari"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Bu miqdor yakka tartibdagi tadbirkor uchun ham bir xil.",
+      "izoh": "Ikki shart kerak: majburiyat 3 oy ichida bajarilmagan va talablar BHMning kamida 200 barobari.",
+      "modda": "OʻRQ-763, 195-modda",
+      "asos_matn": "talablar bazaviy hisoblash miqdorining kamida ikki yuz barobarini tashkil etsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-046",
+      "bosqich": 1,
+      "mavzu": "Sudgacha sanatsiya",
+      "qiyinlik": "oson",
+      "savol": "Jismoniy shaxsning ishida qaysi tartib-taomil qoʻllanilishi mumkin?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Kuzatuv"
+        },
+        {
+          "id": "b",
+          "matn": "Tashqi boshqaruv"
+        },
+        {
+          "id": "c",
+          "matn": "Sud sanatsiyasi"
+        },
+        {
+          "id": "d",
+          "matn": "Qarzni tarkibiy jihatdan oʻzgartirish"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Qolgan uchtasi korxonalar uchun moʻljallangan.",
+      "izoh": "Jismoniy shaxsga ikkita tartib-taomil qoʻllaniladi: qarzni tarkibiy jihatdan oʻzgartirish hamda bankrotlikni tan olish va mol-mulkni sotish.",
+      "modda": "OʻRQ-763, 30-modda",
+      "asos_matn": "qarzni tarkibiy jihatdan oʻzgartirish; bankrotlikni tan olish va mol-mulkni sotish",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-047",
+      "bosqich": 1,
+      "mavzu": "Sudgacha sanatsiya",
+      "qiyinlik": "oson",
+      "savol": "Yakka tartibdagi tadbirkorning ishida qaysi tartib-taomil qoʻllaniladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Kuzatuv"
+        },
+        {
+          "id": "b",
+          "matn": "Tugatishga doir ish yuritish"
+        },
+        {
+          "id": "c",
+          "matn": "Sud sanatsiyasi"
+        },
+        {
+          "id": "d",
+          "matn": "Tashqi boshqaruv"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Qonunda YTT uchun faqat bitta tartib-taomil koʻrsatilgan.",
+      "izoh": "YTT ishida tugatishga doir ish yuritish qoʻllaniladi. Qolgan uchtasi yuridik shaxslar uchun.",
+      "modda": "OʻRQ-763, 30-modda",
+      "asos_matn": "yakka tartibdagi tadbirkorning toʻlovga qobiliyatsizligi toʻgʻrisidagi ishni koʻrib chiqishda tugatishga doir ish yuritish tartib-taomili qoʻllaniladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-048",
+      "bosqich": 1,
+      "mavzu": "Soddalashtirilgan tartib",
+      "qiyinlik": "oson",
+      "savol": "Tugatilayotgan yuridik shaxs bankrot deb eʼlon qilindi. Kreditorlar talablarini eʼlondan keyin qancha muddatda taqdim etadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "3 kun ichida"
+        },
+        {
+          "id": "b",
+          "matn": "1 oy ichida"
+        },
+        {
+          "id": "c",
+          "matn": "6 oy ichida"
+        },
+        {
+          "id": "d",
+          "matn": "1 yil ichida"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Soddalashtirilgan tartibda ham kreditorlarga yetarli vaqt beriladi.",
+      "izoh": "Muddat bankrot deb topish haqidagi eʼlon chiqqan paytdan 1 oy.",
+      "modda": "OʻRQ-763, 239-modda",
+      "asos_matn": "eʼlon chiqarilgan paytdan eʼtiboran bir oylik muddatda taqdim etishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-049",
+      "bosqich": 1,
+      "mavzu": "Iqtisodiy protsessual kodeks",
+      "qiyinlik": "oson",
+      "savol": "Iqtisodiy sudning hal qiluv qarori ustidan apellyatsiya shikoyati umumiy qoidaga koʻra qancha muddatda beriladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "1 kun ichida"
+        },
+        {
+          "id": "b",
+          "matn": "1 oy ichida"
+        },
+        {
+          "id": "c",
+          "matn": "1 yil ichida"
+        },
+        {
+          "id": "d",
+          "matn": "3 yil ichida"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Muddat qaror qabul qilingan kundan hisoblanadi.",
+      "izoh": "Umumiy muddat 1 oy. Soddalashtirilgan tartib va ayrim boshqa ishlar uchun alohida muddat belgilangan.",
+      "modda": "Iqtisodiy protsessual kodeks, 262-modda",
+      "asos_matn": "hal qiluv qarori qabul qilingan kundan eʼtiboran bir oy ichida berilishi mumkin",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-050",
+      "bosqich": 1,
+      "mavzu": "Baholash",
+      "qiyinlik": "oson",
+      "savol": "Baholash toʻgʻrisidagi hisobotning har bir betini kim imzolaydi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Baholashni oʻtkazgan baholovchi"
+        },
+        {
+          "id": "b",
+          "matn": "Buyurtmachi"
+        },
+        {
+          "id": "c",
+          "matn": "Sudya"
+        },
+        {
+          "id": "d",
+          "matn": "Sud boshqaruvchisi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Hisobotdagi maʼlumotlarga kim javob beradi?",
+      "izoh": "Har bir betni baholovchi imzolaydi. Hisobotni esa baholovchi tashkilot rahbari imzosi bilan tasdiqlaydi.",
+      "modda": "“Baholash faoliyati toʻgʻrisida”gi qonun, 17-modda",
+      "asos_matn": "har bir beti baholash obyektini baholashdan oʻtkazgan baholovchi (baholovchilar) tomonidan imzolanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-051",
+      "bosqich": 2,
+      "mavzu": "Mehnat kodeksi",
+      "qiyinlik": "oʻrta",
+      "savol": "Korxona tugatilayotgani sababli xodim oldindan ogohlantirilishi kerak, lekin ish beruvchi uni hozir boʻshatmoqchi. Qonuniy yoʻl bormi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, xodimning roziligisiz haq toʻlamay boʻshatish"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, ogohlantirish muddatini almashtirib boʻlmaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, ogohlantirish davriga mos kompensatsiya toʻlash"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, muddat oʻrniga tavsiyanoma berish"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Vaqtni pul bilan almashtirish mumkinmi?",
+      "izoh": "Ish beruvchi ogohlantirish muddatini unga mos pulli kompensatsiya bilan almashtirishga haqli. Bu boshqa toʻlovlardan ozod qilmaydi.",
+      "modda": "Mehnat kodeksi, 165-modda",
+      "asos_matn": "ogohlantirish muddatining davomiyligiga muvofiq keladigan pulli kompensatsiya bilan almashtirishga haqlidir",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-052",
+      "bosqich": 2,
+      "mavzu": "Soliq kodeksi",
+      "qiyinlik": "oʻrta",
+      "savol": "Sanatsiya muvaffaqiyatli yakunlandi: sud hisobotni tasdiqlab, ish yuritishni tugatdi. Shu davrda toʻxtatib turilgan soliqlar qanday toʻlanadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Shu kunning oʻzida bir yoʻla"
+        },
+        {
+          "id": "b",
+          "matn": "Keyingi sanatsiyagacha kechiktiriladi"
+        },
+        {
+          "id": "c",
+          "matn": "Kechiriladi va hisobdan chiqariladi"
+        },
+        {
+          "id": "d",
+          "matn": "Olti oy ichida teng ulushlarda"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Toʻxtatib turish qarzdan kechish degani emas.",
+      "izoh": "Toʻxtatilgan soliqlar saqlanadi va ish yuritish tugatilganidan keyin olti oy ichida teng ulushlarda boʻlib toʻlanadi.",
+      "modda": "Soliq kodeksi, 97-modda",
+      "asos_matn": "olti oy ichida teng ulushlarda boʻlib-boʻlib toʻlanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-053",
+      "bosqich": 2,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "oʻrta",
+      "savol": "Sud arizani ish yuritishga qabul qildi. Bank qarzdor rahbaridan faqat oʻzining qarzini toʻlashni talab qilmoqda. Bu toʻgʻrimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, agar boshqa kreditorlar hali talab bildirmagan boʻlsa"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, garovi boʻlgan bank istalgan payt undira oladi"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, chunki bankning talabi ish boshlanishi bilan tugaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, bank endi yakka tartibda undira olmaydi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Ish boshlangach, kreditorlarning manfaatini kim himoya qiladi?",
+      "izoh": "Ariza qabul qilingan kundan kreditorlar talabini yakka tartibda qanoatlantirishni soʻray olmaydi. Ularning manfaatini kreditorlar yigʻilishi yoki qoʻmitasi himoya qiladi. Talabning oʻzi esa saqlanadi.",
+      "modda": "OʻRQ-763, 12-modda",
+      "asos_matn": "kreditorlar qarzdorga oʻz talablarini yakka tartibda qanoatlantirish maqsadida murojaat qilishga haqli emas",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-054",
+      "bosqich": 2,
+      "mavzu": "Mehnat kodeksi",
+      "qiyinlik": "qiyin",
+      "savol": "Korxona muassislar qarori bilan tugatilmoqda va hisobida pul yoʻq. Xodimlarga ish qidirish davri uchun kafolatlangan kompensatsiya qaysi manbadan toʻlanadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sud boshqaruvchisining shaxsiy mablagʻidan"
+        },
+        {
+          "id": "b",
+          "matn": "Bandlikka koʻmaklashish davlat jamgʻarmasidan"
+        },
+        {
+          "id": "c",
+          "matn": "Kasaba uyushmasi badallaridan"
+        },
+        {
+          "id": "d",
+          "matn": "Eng yirik kreditorning tugatish massasidagi ulushidan"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Davlat ishsiz qolganlarni qaysi jamgʻarma orqali qoʻllab-quvvatlaydi?",
+      "izoh": "Tugatilayotgan tashkilotda mablagʻ boʻlmasa, kompensatsiyani Bandlikka koʻmaklashish davlat jamgʻarmasi toʻlaydi.",
+      "modda": "Mehnat kodeksi, 100-modda",
+      "asos_matn": "Oʻzbekiston Respublikasi Bandlikka koʻmaklashish davlat jamgʻarmasining mablagʻlari hisobidan amalga oshiriladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-055",
+      "bosqich": 2,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Sud boshqaruvchiligiga nomzod 8 oy oldin shu korxonada bosh buxgalter boʻlib ishlagan va ish qoʻzgʻatilishidan oldin ishdan boʻshagan. Uni tayinlash mumkinmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, u hali manfaatdor shaxs hisoblanadi"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, korxonani yaxshi bilgani uchun afzal nomzod"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, mehnat shartnomasi bekor qilingan"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, buxgalterlar boshqaruvchi boʻla olmaydi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Ishdan boʻshagan paytdan qancha vaqt oʻtganiga eʼtibor bering.",
+      "izoh": "Rahbar va bosh buxgalter ish qoʻzgʻatilishidan oldingi bir yil ichida boʻshagan boʻlsa ham manfaatdor shaxs sanaladi. Manfaatdor shaxs esa boshqaruvchi etib tayinlanmaydi (22-modda).",
+      "modda": "OʻRQ-763, 21-modda",
+      "asos_matn": "ish qoʻzgʻatilmasidan oldingi bir yil davomida bekor qilingan hollarda ham",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-056",
+      "bosqich": 2,
+      "mavzu": "Sud boshqaruvchisi",
+      "qiyinlik": "qiyin",
+      "savol": "Reyestrdagi 2 mlrd soʻm qarz toʻliq toʻlandi. Shu ish boʻyicha boshqaruvchiga toʻlangan umumiy summa 120 mln soʻm. Qoʻshimcha haq koʻpi bilan qancha boʻlishi mumkin?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "100 mln soʻm"
+        },
+        {
+          "id": "b",
+          "matn": "20 mln soʻm"
+        },
+        {
+          "id": "c",
+          "matn": "120 mln soʻm"
+        },
+        {
+          "id": "d",
+          "matn": "60 mln soʻm"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Ikkita chegara bor, kichigini tanlang.",
+      "izoh": "5 foizdan hisoblansa, 100 mln chiqadi. Lekin qoʻshimcha haq toʻlangan umumiy summaning yarmidan oshmasligi kerak: 120 / 2 = 60 mln.",
+      "modda": "OʻRQ-763, 26-modda",
+      "asos_matn": "ushbu ish boʻyicha toʻlangan umumiy summaning yarmidan oshmasligi kerak",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-057",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "oʻrta",
+      "savol": "PF-78 ga koʻra Sud boshqaruvchilari palatasi avvalgi assotsiatsiyaga nisbatan qanday maqomga ega?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Uning raqobatchisi boʻlgan alohida uyushma"
+        },
+        {
+          "id": "b",
+          "matn": "Uni nazorat qiluvchi davlat organi"
+        },
+        {
+          "id": "c",
+          "matn": "Uning hududiy boʻlimi"
+        },
+        {
+          "id": "d",
+          "matn": "Uning huquqiy vorisi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Palata assotsiatsiya negizida tashkil etiladi.",
+      "izoh": "Palata assotsiatsiyaning huquq va majburiyatlari boʻyicha huquqiy vorisi. U davlat organi emas, notijorat tashkilot.",
+      "modda": "PF-78 (06.05.2026), 6-band",
+      "asos_matn": "assotsiatsiyasining huquq va majburiyatlari boʻyicha huquqiy vorisi hisoblanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-058",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "qiyin",
+      "savol": "Korxona ish qoʻzgʻatilishidan oldin zararli shartnoma tuzgan va ikkala taraf uni toʻliq bajarib boʻlgan. Tashqi boshqaruvchi shartnomani bajarishni rad eta oladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, zararli boʻlgan har qanday shartnomani rad etadi"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, rad etish faqat bajarilmagan shartnomalarga tegishli"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, eski shartnomalarga umuman tegib boʻlmaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, agar kreditorlar qoʻmitasi rozi boʻlsa"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Bajarib boʻlingan narsani “bajarishdan bosh tortish” mumkinmi?",
+      "izoh": "Rad etish toʻliq yoki qisman bajarilmagan shartnomalarga qoʻllaniladi. Bajarilgan bitimga nisbatan esa uni haqiqiy emas deb topish asoslari koʻriladi (63–65-moddalar).",
+      "modda": "OʻRQ-763, 119-modda",
+      "asos_matn": "faqat toʻliq yoki qisman bajarilmagan shartnomalarga nisbatan",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-059",
+      "bosqich": 2,
+      "mavzu": "Soliq kodeksi",
+      "qiyinlik": "qiyin",
+      "savol": "Bankrot korxonaning binosi sotildi va pul kreditorlarga qarz uchun berildi. Foyda soligʻi uchun bu pul qanday hisoblanadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Qarzga yoʻnaltirilgan qismi daromad deb olinmaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Toʻliq summasi soliq solinadigan daromadga qoʻshiladi"
+        },
+        {
+          "id": "c",
+          "matn": "Kreditorlarning daromadidan chegiriladi"
+        },
+        {
+          "id": "d",
+          "matn": "Faqat yarmi daromadga qoʻshiladi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Pul korxonada qoldimi yoki qarzga ketdimi?",
+      "izoh": "Bankrot mol-mulkini sotishdan tushgan pulning qarzni toʻlashga ketgan qismi soliq solinadigan daromadda hisobga olinmaydi.",
+      "modda": "Soliq kodeksi, 304-modda",
+      "asos_matn": "mol-mulkini sotishdan tushgan mablagʻlarining qarzni toʻlashga yoʻnaltirilgan qismi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-060",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "qiyin",
+      "savol": "Sud sanatsiyasi joriy etilganiga 19 oy boʻldi, natija yoʻq. Kreditorlar endi tashqi boshqaruvni soʻramoqda. Umumiy qoidaga koʻra sud nima qiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sanatsiyani qaytadan boshlaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Tashqi boshqaruvni 24 oyga joriy etadi"
+        },
+        {
+          "id": "c",
+          "matn": "Tashqi boshqaruvni 11 oyga joriy etadi"
+        },
+        {
+          "id": "d",
+          "matn": "Bankrot deb topib, tugatishni boshlaydi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "30 oylik umumiy chegaradan tashqari yana bitta chegara bor.",
+      "izoh": "Sanatsiya boshlanganidan 18 oydan ortiq oʻtgan boʻlsa, tashqi boshqaruvga oʻtib boʻlmaydi. 30 − 19 = 11 oy hisobi bu yerda ishlamaydi.",
+      "modda": "OʻRQ-763, 108-modda",
+      "asos_matn": "oʻn sakkiz oydan ortiq vaqt oʻtgan boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-061",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "oʻrta",
+      "savol": "Toʻlovga qobiliyatsizlik ishlari agentligi qaysi vazirlikning tashkiliy boʻysunuvida ishlaydi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Adliya vazirligi"
+        },
+        {
+          "id": "b",
+          "matn": "Raqamli texnologiyalar vazirligi"
+        },
+        {
+          "id": "c",
+          "matn": "Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "id": "d",
+          "matn": "Kambagʻallikni qisqartirish va bandlik vazirligi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "2026-yilgacha bu vazifa Davlat aktivlarini boshqarish agentligida edi.",
+      "izoh": "Agentlik Adliya vazirligi tashkiliy boʻysunuvidagi respublika ijro etuvchi hokimiyat organi.",
+      "modda": "VMQ 616 (11.11.2026), 1-ilova, 3-band",
+      "asos_matn": "Agentlik Adliya vazirligi tashkiliy boʻysunuvida faoliyat yuritadigan respublika ijro etuvchi hokimiyat organi hisoblanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-062",
+      "bosqich": 2,
+      "mavzu": "Soliq kodeksi",
+      "qiyinlik": "qiyin",
+      "savol": "Korxonaning soliq qarzi bor. Soliq organi undiruvni uning debitoriga qaratmoqchi, lekin debitorga nisbatan toʻlovga qobiliyatsizlik ishi qoʻzgʻatilgan. Bu mumkinmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, soliq qarzi har doim ustun turadi"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, debitor qarzni tan olgan boʻlsa"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, bunday debitorga undiruv qaratilmaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, debitordan soliq undirish umuman taqiqlangan"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Debitorning kreditorlari ham himoyalanishi kerak.",
+      "izoh": "Debitor tugatilayotgan yoki unga nisbatan ish qoʻzgʻatilgan boʻlsa, undiruv unga qaratilmaydi. Oddiy holatda esa debitordan undirish mumkin.",
+      "modda": "Soliq kodeksi, 121¹-modda",
+      "asos_matn": "debitor tugatilish jarayonida boʻlsa yoki unga nisbatan toʻlovga qobiliyatsizlik toʻgʻrisida ish qoʻzgʻatilgan boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-063",
+      "bosqich": 2,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Yigʻilishda uch kreditor qatnashdi: A ning talabi 55 mln, B niki 25 mln, D niki 20 mln soʻm. Oddiy masalada B va D “ha”, A “yoʻq” dedi. Natija qanday?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Qaror qabul qilinmadi, A ning ovozi koʻproq"
+        },
+        {
+          "id": "b",
+          "matn": "Qaror qabul qilindi, 2 ta ovoz 1 taga qarshi"
+        },
+        {
+          "id": "c",
+          "matn": "Ovozlar teng, takroriy yigʻilish chaqiriladi"
+        },
+        {
+          "id": "d",
+          "matn": "Natijani sud boshqaruvchisining ovozi hal qiladi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Odamlarni emas, ularning qarzdagi ulushini sanang.",
+      "izoh": "Ovozlar soni qarzdagi ulushga mutanosib: A da 55, B va D da jami 45. Koʻpchilik ovoz A da. Sud boshqaruvchisining esa ovoz berish huquqi yoʻq (12-modda).",
+      "modda": "OʻRQ-763, 17-modda",
+      "asos_matn": "umumiy kreditorlik qarzidagi oʻz ulushiga mutanosib ovozlar soniga ega boʻladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-064",
+      "bosqich": 2,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Yigʻilishda tashqi boshqaruv rejasini tasdiqlash masalasi koʻrilmoqda. Qaysi kreditorlar ovoz beradi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Faqat garovli kreditorlar (1-guruh)"
+        },
+        {
+          "id": "b",
+          "matn": "Garovli va garovsiz shartnomaviy kreditorlar (1 va 2-guruh)"
+        },
+        {
+          "id": "c",
+          "matn": "Soliq organi va xodimlar (3 va 4-guruh)"
+        },
+        {
+          "id": "d",
+          "matn": "Barcha besh guruh kreditorlari"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Kelishuv bitimida uchta guruh ovoz beradi, bu yerda esa kamroq.",
+      "izoh": "Sanatsiya, tashqi boshqaruv va bankrotlik masalalarida 1 va 2-guruh ovoz beradi. Kelishuv bitimi va qoʻmita masalalarida ularga 3-guruh ham qoʻshiladi.",
+      "modda": "OʻRQ-763, 13-modda",
+      "asos_matn": "toʻrtinchi, beshinchi, oltinchi va yettinchi xatboshilarida koʻrsatilgan masalalarni koʻrib chiqishda birinchi hamda ikkinchi guruh kreditorlari ovoz berish huquqiga ega",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-065",
+      "bosqich": 2,
+      "mavzu": "Soliq kodeksi",
+      "qiyinlik": "qiyin",
+      "savol": "Qarzdori bankrot boʻlgani uchun kreditor pulini ololmadi. U bu umidsiz qarzni foyda soligʻida chegirishi uchun nima kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Qarzdorning mol-mulkini oʻziga oʻtkazish"
+        },
+        {
+          "id": "b",
+          "matn": "Qarz hisobdan chiqarilib, buxgalteriya hisobotida aks etishi"
+        },
+        {
+          "id": "c",
+          "matn": "Qarzdordan qarzni tan olgani haqida notarial tilxat olinishi"
+        },
+        {
+          "id": "d",
+          "matn": "Soliq organining ogʻzaki roziligi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Kreditorning oʻz hisobida qanday yozuv boʻlishi kerak?",
+      "izoh": "Chegirishga qarz hisobdan chiqarilgan va buxgalteriya hisobotida aks ettirilgan taqdirdagina yoʻl qoʻyiladi. Qarz ilgari daromad olish bilan bogʻliq boʻlgan boʻlishi ham kerak.",
+      "modda": "Soliq kodeksi, 313-modda",
+      "asos_matn": "faqat qarz hisobdan chiqarilgan va soliq toʻlovchining buxgalteriya hisobotida aks ettirilgan taqdirda yoʻl qoʻyiladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-066",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "oʻrta",
+      "savol": "Shaharni tashkil etuvchi va ularga tenglashtirilgan korxonalar reyestrini kim yuritadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Soliq qoʻmitasi"
+        },
+        {
+          "id": "b",
+          "matn": "Mahalliy hokimliklar"
+        },
+        {
+          "id": "c",
+          "matn": "Toʻlovga qobiliyatsizlik ishlari agentligi"
+        },
+        {
+          "id": "d",
+          "matn": "Iqtisodiy sudlar"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Reyestr tartibini Vazirlar Mahkamasi belgilaydi, lekin uni boshqa organ yuritadi.",
+      "izoh": "Reyestrni Vazirlar Mahkamasi belgilagan tartibda Agentlik yuritadi.",
+      "modda": "VMQ 616 (11.11.2026), 1-ilova, 11-band",
+      "asos_matn": "shaharni tashkil etuvchi korxonalar va ularga tenglashtirilgan korxonalar reyestrini yuritadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-067",
+      "bosqich": 2,
+      "mavzu": "Umumiy qoidalar",
+      "qiyinlik": "oʻrta",
+      "savol": "Sud ishni qoʻzgʻatgandan keyin korxona elektr energiyasi uchun yangi qarzga botdi. Taʼminotchi bu talabni kreditorlar reyestriga kiritishni soʻradi. Boshqaruvchi nima qiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Reyestrga ikkinchi navbat talabi qilib kiritadi"
+        },
+        {
+          "id": "b",
+          "matn": "Talabni rad etadi, chunki bunday qarz toʻlanmaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Reyestrga kiritmaydi, chunki bu joriy toʻlov"
+        },
+        {
+          "id": "d",
+          "matn": "Reyestrga kiritish uchun kreditorlar ovozini soʻraydi"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Qarz ish qoʻzgʻatilishidan oldin paydo boʻlganmi yoki keyin?",
+      "izoh": "Ish boshlangandan keyin yuzaga kelgan majburiyat joriy toʻlov hisoblanadi. U reyestrda aks etmaydi va navbatdan tashqari toʻlanadi (150-modda).",
+      "modda": "OʻRQ-763, 4-modda",
+      "asos_matn": "Kreditorlarning joriy toʻlovlar boʻyicha talablari kreditorlar talablarining reyestrida aks ettirilmaydi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-068",
+      "bosqich": 2,
+      "mavzu": "Soliq kodeksi",
+      "qiyinlik": "oʻrta",
+      "savol": "Korxonaga soliqni kechiktirib toʻlashga ruxsat berildi. Bu uning soliq majburiyatiga qanday taʼsir qiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Majburiyat saqlanadi, faqat toʻlash muddati suriladi"
+        },
+        {
+          "id": "b",
+          "matn": "Majburiyat bekor boʻladi"
+        },
+        {
+          "id": "c",
+          "matn": "Majburiyat qoladi, lekin summasi ikki baravar oshadi"
+        },
+        {
+          "id": "d",
+          "matn": "Eski majburiyat oʻrniga yangisi paydo boʻladi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "“Kechiktirish” va “kechirish” soʻzlarini solishtiring.",
+      "izoh": "Muddatni oʻzgartirish mavjud majburiyatni bekor qilmaydi va yangisini yaratmaydi.",
+      "modda": "Soliq kodeksi, 97-modda",
+      "asos_matn": "mavjud majburiyatlarni bekor qilmaydi va yangi majburiyatlarni vujudga keltirmaydi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-069",
+      "bosqich": 2,
+      "mavzu": "Tugatish",
+      "qiyinlik": "qiyin",
+      "savol": "Talablarni qanoatlantirishning toʻgʻri ketma-ketligini tanlang.",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Boshqaruvchi haqi → ish haqi → soliqlar → dividendlar"
+        },
+        {
+          "id": "b",
+          "matn": "Boshqaruvchi haqi → soliqlar → ish haqi → dividendlar"
+        },
+        {
+          "id": "c",
+          "matn": "Ish haqi → boshqaruvchi haqi → soliqlar → dividendlar"
+        },
+        {
+          "id": "d",
+          "matn": "Soliqlar → ish haqi → boshqaruvchi haqi → dividendlar"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Jarayonning oʻzini yuritish xarajatlari qayerda turadi?",
+      "izoh": "Boshqaruvchi haqi navbatdan tashqari, ish haqi birinchi, soliqlar ikkinchi, dividendlar uchinchi navbatda toʻlanadi.",
+      "modda": "OʻRQ-763, 150-modda",
+      "asos_matn": "Aksiyalar egalarining hisoblangan dividendlar boʻyicha talablari uchinchi navbatda qanoatlantiriladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-070",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "oʻrta",
+      "savol": "Sud sanatsiyasi bilan tashqi boshqaruvning asosiy farqi qaysi javobda toʻgʻri koʻrsatilgan?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ikkalasida ham rahbar chetlashtiriladi, farqi faqat muddatida"
+        },
+        {
+          "id": "b",
+          "matn": "Sanatsiya korxonani tugatadi, tashqi boshqaruv tiklaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Sanatsiyada rahbar chetlashtiriladi, tashqi boshqaruvda ishlaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Sanatsiyada rahbar ishlaydi, tashqi boshqaruvda chetlashtiriladi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Ikkalasi ham tiklashga qaratilgan. Korxonani kim boshqarishiga qarang.",
+      "izoh": "Sanatsiyada boshqaruv cheklovlar bilan qarzdorda qoladi (96-modda). Tashqi boshqaruvda rahbar chetlashtirilib, ishlar tashqi boshqaruvchiga oʻtadi.",
+      "modda": "OʻRQ-763, 109-modda",
+      "asos_matn": "qarzdorning rahbari oʻz vazifasini bajarishdan chetlashtiriladi, qarzdorning ishlarini boshqarish tashqi boshqaruvchi zimmasiga yuklatiladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-071",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "qiyin",
+      "savol": "Toʻlovga qobiliyatsizlik ishlari agentligi korxona muassisining aybini koʻrsatuvchi holatlarni aniqladi. Subsidiar javobgarlik boʻyicha u nima qila oladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sud boshqaruvchisiga ariza kiritish haqida koʻrsatma beradi"
+        },
+        {
+          "id": "b",
+          "matn": "Ishni kreditorlar ovoziga qoʻyib, natijani ijro etadi"
+        },
+        {
+          "id": "c",
+          "matn": "Muassisni oʻz buyrugʻi bilan javobgar deb topadi"
+        },
+        {
+          "id": "d",
+          "matn": "Muassisning mol-mulkini oʻzi sotadi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Javobgarlikni sud hal qiladi. Unga murojaatni kim tayyorlaydi?",
+      "izoh": "Agentlik sud boshqaruvchisiga sudga ariza kiritish haqida koʻrsatma beradi. Javobgarlikka tortishni esa faqat sud hal qiladi.",
+      "modda": "VMQ 616 (11.11.2026), 1-ilova, 12-band",
+      "asos_matn": "subsidiar javobgarlikka tortish toʻgʻrisida ariza kiritish haqida sud boshqaruvchisiga koʻrsatma berish",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-072",
+      "bosqich": 2,
+      "mavzu": "Tugatish",
+      "qiyinlik": "qiyin",
+      "savol": "Ikkinchi navbatda A ning 600 mln va B ning 400 mln soʻmlik talabi bor. Bu navbatga 500 mln soʻm qoldi. Pul qanday taqsimlanadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "A ga 300 mln, B ga 200 mln"
+        },
+        {
+          "id": "b",
+          "matn": "A ga 500 mln, B ga hech narsa"
+        },
+        {
+          "id": "c",
+          "matn": "A ga 250 mln, B ga 250 mln"
+        },
+        {
+          "id": "d",
+          "matn": "A ga 100 mln, B ga 400 mln"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Mavjud pul jami talablarning necha qismini qoplaydi?",
+      "izoh": "Jami talab 1 mlrd, pul 500 mln, yaʼni yarmi. Bir navbat ichida pul mutanosib taqsimlanadi, har kim talabining 50 foizini oladi.",
+      "modda": "OʻRQ-763, 150-modda",
+      "asos_matn": "bu talablar har bir undiruvchi olishi lozim boʻlgan summaga mutanosib ravishda qanoatlantiriladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-073",
+      "bosqich": 2,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Kreditorlar yigʻilishi qarzdorni bankrot deb topishni soʻradi. Muvaqqat boshqaruvchi esa korxonani tiklash mumkin, degan xulosa berdi. Sud qanday yoʻl tuta oladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Masalani hal qilishni soliq organiga topshirishi mumkin"
+        },
+        {
+          "id": "b",
+          "matn": "Xulosani koʻrmasdan ishni tugatishi shart"
+        },
+        {
+          "id": "c",
+          "matn": "Tiklash tartib-taomillaridan birini joriy etishi mumkin"
+        },
+        {
+          "id": "d",
+          "matn": "Faqat kreditorlar soʻraganidek qaror chiqarishi shart"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Yigʻilish qarori sud uchun har doim ham yagona yoʻlmi?",
+      "izoh": "Sud boshqaruvchining xulosasini inobatga olib, bankrotlik oʻrniga sud sanatsiyasi yoki tashqi boshqaruvni joriy etishga haqli.",
+      "modda": "OʻRQ-763, 12-modda",
+      "asos_matn": "qarzdorga nisbatan uning toʻlov qobiliyatini tiklash tartib-taomillaridan birini joriy etishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-074",
+      "bosqich": 2,
+      "mavzu": "Soliq kodeksi",
+      "qiyinlik": "oʻrta",
+      "savol": "Bankrot deb topilgan korxona soliqni boʻlib-boʻlib toʻlashni soʻrab ariza berdi. Umumiy qoidaga koʻra javob qanday boʻladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Rad etiladi, bankrotga muddat oʻzgartirilmaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Ruxsat beriladi, agar garov qoʻysa"
+        },
+        {
+          "id": "c",
+          "matn": "Ruxsat beriladi, chunki u qiyin ahvolda"
+        },
+        {
+          "id": "d",
+          "matn": "Rad etiladi, bunday imkoniyat qonunda yoʻq"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Sanatsiyadagi korxona bilan bankrot korxonani farqlang.",
+      "izoh": "Soliq kodeksi muddatni oʻzgartirishni istisno etadigan holatlar qatorida bankrotlikni koʻrsatadi. Imkoniyatning oʻzi esa kodeksda bor.",
+      "modda": "Soliq kodeksi, 98-modda",
+      "asos_matn": "4) shaxs bankrot deb topilgan boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-075",
+      "bosqich": 2,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "qiyin",
+      "savol": "Kuzatuv davrida korxona rahbari yangi filial ochishga qaror qildi. Muvaqqat boshqaruvchi yozma rozilik berdi. Qaror qonuniymi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, filial uchun rozilik umuman kerak emas"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, bunday qaror rozilik boʻlsa ham taqiqlangan"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, yozma rozilik yetarli"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, rozilikni soliq organi berishi kerak edi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Rozilik bilan tuziladigan bitimlarni butunlay taqiqlangan qarorlardan ajrating.",
+      "izoh": "Koʻchmas mulk, yirik bitim va kreditlar rozilik bilan mumkin. Filial ochish, qayta tashkil etish va dividend toʻlash qarorlari esa butunlay taqiqlangan.",
+      "modda": "OʻRQ-763, 81-modda",
+      "asos_matn": "vakolatxonalar ochish va filiallar tashkil etish toʻgʻrisidagi qaror",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-076",
+      "bosqich": 2,
+      "mavzu": "Soliq kodeksi",
+      "qiyinlik": "qiyin",
+      "savol": "Sud sanatsiyasi davrida joriy soliqlarni toʻlash toʻxtatib turiladi. Qaysi soliqqa bu imtiyoz qoʻllanilmaydi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Mol-mulk soligʻiga"
+        },
+        {
+          "id": "b",
+          "matn": "Yer soligʻiga"
+        },
+        {
+          "id": "c",
+          "matn": "Ijtimoiy soliqqa"
+        },
+        {
+          "id": "d",
+          "matn": "Foyda soligʻiga"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Xodimlarga bogʻliq soliqlar alohida tartibda turadi.",
+      "izoh": "Ijtimoiy soliq va xodimlar daromadidan olinadigan soliq toʻxtatilmaydi. Qolgan joriy soliqlar toʻxtatib turiladi.",
+      "modda": "Soliq kodeksi, 97-modda",
+      "asos_matn": "shuningdek ijtimoiy soliq mustasno) toʻlash",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-077",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "qiyin",
+      "savol": "Korxona aktivlari 10 mlrd soʻm. Tashqi boshqaruvchi 1,4 mlrd soʻmlik uskunani sotmoqchi, rejada bu haqda alohida qoida yoʻq. Kimning roziligi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Hech kimning, u rahbar vakolatlarini toʻliq amalga oshiradi"
+        },
+        {
+          "id": "b",
+          "matn": "Korxona muassislarining"
+        },
+        {
+          "id": "c",
+          "matn": "Kreditorlar yigʻilishi yoki qoʻmitasining"
+        },
+        {
+          "id": "d",
+          "matn": "Avvalgi rahbarning"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Avval bitim aktivlarning necha foizini tashkil etishini hisoblang.",
+      "izoh": "1,4 mlrd aktivlarning 14 foizi. 10 foizdan oshsa, bitim yirik hisoblanadi va yigʻilish yoki qoʻmita roziligini talab qiladi.",
+      "modda": "OʻRQ-763, 118-modda",
+      "asos_matn": "faqat kreditorlar yigʻilishining yoki kreditorlar qoʻmitasining roziligi bilan tuziladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-078",
+      "bosqich": 2,
+      "mavzu": "Kreditorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Quyidagi qarorlardan qaysi birini kreditorlar qoʻmitasi mustaqil qabul qila oladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Tashqi boshqaruv rejasini tasdiqlash"
+        },
+        {
+          "id": "b",
+          "matn": "Qarzdorning yirik bitimini tasdiqlash"
+        },
+        {
+          "id": "c",
+          "matn": "Qoʻmitaning yangi aʼzolarini saylash"
+        },
+        {
+          "id": "d",
+          "matn": "Kelishuv bitimini tuzish"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Uchta variant kreditorlar yigʻilishining mutlaq vakolatiga kiradi.",
+      "izoh": "Qoʻmita yirik va manfaatdorlik boʻlgan bitimlarni tasdiqlaydi yoki rad etadi. Qolgan uch masala yigʻilishning mutlaq vakolati (12-modda).",
+      "modda": "OʻRQ-763, 19-modda",
+      "asos_matn": "qarzdorning yirik bitimlarini hamda amalga oshirilishidan qarzdor manfaatdor boʻlgan bitimlarini tasdiqlash",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-079",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "qiyin",
+      "savol": "Sud boshqaruvchisi vazifasini lozim darajada bajarmadi. PF-78 ga koʻra unga toʻlanadigan haqni kim va nimaga asosan kamaytirishi mumkin?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Agentlik, oʻz buyrugʻiga asosan"
+        },
+        {
+          "id": "b",
+          "matn": "Sud, kreditorlar yigʻilishining qaroriga asosan"
+        },
+        {
+          "id": "c",
+          "matn": "Qarzdor rahbari, dalolatnomaga asosan"
+        },
+        {
+          "id": "d",
+          "matn": "Palata, kasbiy odob qoidalariga asosan"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Haqni kim tasdiqlasa, uni kamaytirish ham oʻshanga tegishli.",
+      "izoh": "Bu huquq 2026-yil 1-iyuldan sudga berilgan. Asos kreditorlar yigʻilishining qarori boʻladi.",
+      "modda": "PF-78 (06.05.2026), 7-band",
+      "asos_matn": "sud kreditorlar yigʻilishining qaroriga asosan sud boshqaruvchisiga toʻlanadigan haq miqdorini kamaytirishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-080",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "oʻrta",
+      "savol": "Tashqi boshqaruv va moratoriy joriy etildi. Xodim toʻlanmagan ish haqini talab qilmoqda. Moratoriy unga taʼsir qiladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, barcha pul talablariga birdek tatbiq etiladi"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, faqat yarmi toʻlanadi"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, chunki ish haqi qarzi bekor boʻladi"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, ish haqi talablariga tatbiq etilmaydi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Moratoriydan istisno qilingan talablarni eslang.",
+      "izoh": "Mehnat munosabatlari, aliment, mualliflik haqi hamda hayot va sogʻliqqa yetkazilgan zarar boʻyicha talablar moratoriydan mustasno.",
+      "modda": "OʻRQ-763, 110-modda",
+      "asos_matn": "Moratoriyning amal qilishi fuqarolarning mehnatga oid huquqiy munosabatlardan kelib chiqadigan talablariga",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-081",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "qiyin",
+      "savol": "Quyidagilardan qaysi biri PQ-172 da Agentlikni moliyalashtirish manbai sifatida koʻrsatilgan?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Kreditorlarning majburiy oylik badallari"
+        },
+        {
+          "id": "b",
+          "matn": "Agentlik oʻz vakolati doirasida qoʻllagan maʼmuriy jarimalar"
+        },
+        {
+          "id": "c",
+          "matn": "Auksionda sotilgan qarzdor mol-mulki qiymatidan belgilangan ulush"
+        },
+        {
+          "id": "d",
+          "matn": "Sud boshqaruvchilarining malaka oshirish toʻlovlari"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Budjetdan tashqari manbalar ichidan jazo chorasiga bogʻliq boʻlganini toping.",
+      "izoh": "Manbalar: davlat budjeti, adliya organlarining budjetdan tashqari mablagʻlari, pullik xizmatlar, maʼmuriy jarimalar va taqiqlanmagan boshqa manbalar.",
+      "modda": "PQ-172 (06.05.2026), 5-band",
+      "asos_matn": "uning vakolat doirasida qoʻllangan maʼmuriy jarima summalari",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-082",
+      "bosqich": 2,
+      "mavzu": "Tugatish",
+      "qiyinlik": "qiyin",
+      "savol": "Bankning garov bilan taʼminlangan talabi 1 mlrd soʻm. Garov narsasi sotilib, bankka 800 mln soʻm tushdi. Qolgan 200 mln bilan nima boʻladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Qarz oʻz-oʻzidan bekor boʻladi"
+        },
+        {
+          "id": "b",
+          "matn": "Ikkinchi navbatda qanoatlantiriladi"
+        },
+        {
+          "id": "c",
+          "matn": "Navbatdan tashqari toʻlanadi"
+        },
+        {
+          "id": "d",
+          "matn": "Birinchi navbatda qanoatlantiriladi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Garov tugagach, bank oddiy kreditorlar bilan bir qatorga tushadi.",
+      "izoh": "Garov narsasini sotishdan qoplanmagan qism garovsiz talablar bilan birga ikkinchi navbatga oʻtadi.",
+      "modda": "OʻRQ-763, 150-modda",
+      "asos_matn": "qoplanmay qolgan qarzdorlikka taalluqli qismi hamda kreditorlarning garov bilan taʼminlanmagan talablari ikkinchi navbatda qanoatlantiriladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-083",
+      "bosqich": 2,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "oʻrta",
+      "savol": "Kuzatuv joriy etildi. Ungacha kuchga kirgan sud hujjatlari asosidagi qaysi undiruv davom etadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yetkazib berilgan tovar haqini undirish"
+        },
+        {
+          "id": "b",
+          "matn": "Bank krediti qarzini undirish"
+        },
+        {
+          "id": "c",
+          "matn": "Aliment qarzini undirish"
+        },
+        {
+          "id": "d",
+          "matn": "Ofis ijarasi qarzini undirish"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Odamning kundalik hayotiga bevosita bogʻliq toʻlovni toping.",
+      "izoh": "Mulkiy undiruvlar toʻxtatiladi. Ish haqi, mualliflik haqi, aliment va sogʻliqqa yetkazilgan zarar boʻyicha undiruvlar bundan mustasno.",
+      "modda": "OʻRQ-763, 79-modda",
+      "asos_matn": "mulkiy undiruvlar boʻyicha ijro hujjatlarini ijro etish toʻxtatib turiladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-084",
+      "bosqich": 2,
+      "mavzu": "Ijro ishi",
+      "qiyinlik": "oʻrta",
+      "savol": "Davlat ijrochisi korxona omborini sotuvga tayyorlamoqda. Shu payt iqtisodiy sud korxonaga nisbatan toʻlovga qobiliyatsizlik ishini qoʻzgʻatdi. Sotuv davom etadimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, agar undiruvchi soʻrasa"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, sud masalani hal qilguncha toʻxtatib turiladi"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, undiruvchining talabi butunlay bekor boʻladi"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, ishdan oldin boshlangan ijro oxirigacha yetkaziladi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "“Toʻxtatib turish” bilan “bekor qilish”ni farqlang.",
+      "izoh": "Ijro ishi va mol-mulkni realizatsiya qilish iqtisodiy sud masalani mohiyatan koʻrib chiqquncha toʻxtatib turiladi.",
+      "modda": "Ijro toʻgʻrisidagi qonun (258-II), 61-modda",
+      "asos_matn": "masala mohiyatan iqtisodiy sud tomonidan koʻrib chiqilgunga qadar toʻxtatib turiladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-085",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Jismoniy shaxs bankrot deb topildi. U tugatish massasiga kirgan avtomobilini moliyaviy boshqaruvchisiz oʻzi sotib yubordi. Bu bitimning taqdiri qanday?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Haqiqiy, agar pul kreditorlarga berilsa"
+        },
+        {
+          "id": "b",
+          "matn": "Haqiqiy, chunki avtomobil oʻziniki"
+        },
+        {
+          "id": "c",
+          "matn": "Faqat soliq organi bekor qila oladi"
+        },
+        {
+          "id": "d",
+          "matn": "Oʻz-oʻzidan haqiqiy emas"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Mulk oʻziniki boʻlsa ham, endi uni kim tasarruf etadi?",
+      "izoh": "Massadagi mol-mulkni jismoniy shaxs nomidan faqat moliyaviy boshqaruvchi tasarruf etadi. Usiz tuzilgan bitim oʻz-oʻzidan haqiqiy boʻlmaydi.",
+      "modda": "OʻRQ-763, 219-modda",
+      "asos_matn": "jismoniy shaxs tomonidan (moliyaviy boshqaruvchining ishtirokisiz) tuzilgan bitimlar oʻz-oʻzidan haqiqiy boʻlmaydi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-086",
+      "bosqich": 2,
+      "mavzu": "Baholash",
+      "qiyinlik": "oʻrta",
+      "savol": "Buyurtmachi baholovchiga: “Binoni qancha qimmat baholasangiz, haqingiz shuncha koʻp boʻladi”, dedi. Bunday shart qonuniymi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, baholash xizmati doim bepul koʻrsatiladi"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, agar ustama 10 foizdan oshmasa"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, haq obyekt qiymatiga bogʻliq boʻlishi mumkin emas"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, agar shartnomada yozilgan boʻlsa"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Bunday shart baholovchining xolisligiga qanday taʼsir qiladi?",
+      "izoh": "Haq miqdori shartnomada belgilanadi, lekin qiymatning baland-pastligiga bogʻlanmaydi. Bu xolislikni taʼminlaydi.",
+      "modda": "Baholash faoliyati toʻgʻrisidagi qonun (811-I), 13-modda",
+      "asos_matn": "baholash obyekti qiymatining baland-pastligiga bogʻliq boʻlishi mumkin emas",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-087",
+      "bosqich": 2,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oʻrta",
+      "savol": "Bankrot korxona sexida uchta stanok turibdi: biri oʻziniki, lekin balansda koʻrsatilmagan, ikkinchisi ijaraga olingan, uchinchisi boshqa firma saqlash uchun topshirgan. Qaysi biri tugatish massasiga kiradi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Faqat oʻziga tegishli stanok"
+        },
+        {
+          "id": "b",
+          "matn": "Hech biri, chunki oʻziniki balansda yoʻq"
+        },
+        {
+          "id": "c",
+          "matn": "Uchala stanok ham"
+        },
+        {
+          "id": "d",
+          "matn": "Faqat ijaraga olingan stanok"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Balansda borligi emas, kimga tegishliligi muhim.",
+      "izoh": "Qarzdorning barcha aktivlari balansda koʻrsatilmagan boʻlsa ham massaga kiradi. Ijaradagi va saqlash uchun berilgan mulk boshqa shaxslarniki, shuning uchun kirmaydi.",
+      "modda": "OʻRQ-763, 146-modda",
+      "asos_matn": "qarzdor ijara huquqi asosida foydalanayotgan mol-mulk",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-088",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "qiyin",
+      "savol": "PQ-172 ning amaldagi tahririga koʻra Agentlik direktori qanday maqomga ega va uni kim tayinlaydi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Palata raisi, uni boshqaruvchilar saylaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Bosh vazir oʻrinbosari, uni Senat tayinlaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Adliya vaziri maslahatchisi, uni vazir tayinlaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Adliya vaziri oʻrinbosari, uni Prezident tayinlaydi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Direktorning oʻrinbosarini vazir tayinlaydi, direktorning oʻzi esa yuqoriroq darajada tayinlanadi.",
+      "izoh": "Direktor ayni paytda adliya vaziri oʻrinbosari boʻlib, uni Prezident tayinlaydi va lavozimidan ozod etadi.",
+      "modda": "PQ-172 (06.05.2026), 3-band",
+      "asos_matn": "Prezidenti tomonidan lavozimga tayinlanadigan va lavozimidan ozod etiladigan adliya vaziri oʻrinbosari",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-089",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "oʻrta",
+      "savol": "Qonunda eʼlon qilinishi belgilangan maʼlumotlar uchun PF-78 qaysi manbani majburiy eʼlon qilinadigan rasmiy manba deb belgilagan?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sud binosidagi eʼlonlar taxtasini"
+        },
+        {
+          "id": "b",
+          "matn": "Yagona elektron platformani"
+        },
+        {
+          "id": "c",
+          "matn": "Kreditorlarning veb-saytlarini"
+        },
+        {
+          "id": "d",
+          "matn": "Qarzdorning ijtimoiy tarmoqdagi sahifasini"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Farmonning asosiy yoʻnalishlaridan biri raqamlashtirish.",
+      "izoh": "Toʻlovga qobiliyatsizlik ishlarini yuritishning yagona elektron platformasi shunday rasmiy manba hisoblanadi.",
+      "modda": "PF-78 (06.05.2026), 14-band",
+      "asos_matn": "maʼlumotlar majburiy eʼlon qilinadigan rasmiy manba hisoblanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-090",
+      "bosqich": 2,
+      "mavzu": "Mehnat kodeksi",
+      "qiyinlik": "oʻrta",
+      "savol": "Korxona tugatilishi haqida ogohlantirilgan xodim hali ishlab turibdi. Boshqa ish qidirishi uchun unga qanday kafolat beriladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Har kuni ikki soat haq toʻlanmaydigan vaqt"
+        },
+        {
+          "id": "b",
+          "matn": "Oxirgi haftada haq toʻlanmaydigan qoʻshimcha taʼtil"
+        },
+        {
+          "id": "c",
+          "matn": "Haftada kamida bir kun haq toʻlanadigan boʻsh kun"
+        },
+        {
+          "id": "d",
+          "matn": "Ogohlantirish davrida umuman ishga kelmaslik"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Xodim daromadini yoʻqotmasdan ish qidira olishi kerak.",
+      "izoh": "Ogohlantirish davrida xodim haftada kamida bir kun ish haqi saqlangan holda ishga chiqmaslik huquqiga ega.",
+      "modda": "Mehnat kodeksi, 165-modda",
+      "asos_matn": "haftada kamida bir kun shu vaqt uchun ish haqi saqlangan holda ishga chiqmaslik huquqi beriladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-091",
+      "bosqich": 2,
+      "mavzu": "Kelishuv bitimi",
+      "qiyinlik": "qiyin",
+      "savol": "Barcha kreditorlar kelishuv bitimini yoqlab ovoz berdi. Lekin xodimlarning ish haqi boʻyicha toʻlov hujjatlari hali qanoatlantirilmagan. Sud bitimni tasdiqlaydimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, barcha kreditorlarning ovozi yetarli"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, avval ish haqi talablari qanoatlantirilishi kerak"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, kelishuv bitimini sud umuman tasdiqlamaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, ish haqi bitim bajarilgandan keyin toʻlanadi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Bitimdan oldin qoplanishi shart boʻlgan toʻlovlar bor.",
+      "izoh": "Bitim xarajatlar, navbatdan tashqari talablar va ish haqi hujjatlari boʻyicha talablar qanoatlantirilgandan keyingina tasdiqlanadi.",
+      "modda": "OʻRQ-763, 165-modda",
+      "asos_matn": "ish haqini toʻlash uchun pul mablagʻlari berilishini nazarda tutuvchi toʻlov hujjatlariga doir talablar qanoatlantirilganidan keyin sud tomonidan tasdiqlanishi mumkin",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-092",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "qiyin",
+      "savol": "Ish sudda koʻrilmoqda. Agentlikda qarzdor bankrotlikni soxtalashtirgan degan gumon bor. Agentlik qanday vakolatdan foydalanadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Oʻzi tekshiruv oʻtkazib, sud oʻrniga yakuniy qaror chiqaradi"
+        },
+        {
+          "id": "b",
+          "matn": "Kreditorlarning talablarini bekor qiladi"
+        },
+        {
+          "id": "c",
+          "matn": "Sudga ekspertiza tayinlash haqida iltimosnoma kiritadi"
+        },
+        {
+          "id": "d",
+          "matn": "Sud boshqaruvchisi oʻrniga ishni oʻzi yuritadi"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Gumonni maxsus bilim bilan tekshirish kerak.",
+      "izoh": "Agentlik soxta, yashirilgan yoki qasddan toʻlovga qobiliyatsizlik alomatlarini aniqlash uchun sudga ekspertiza tayinlash haqida iltimosnoma kiritadi.",
+      "modda": "VMQ 616 (11.11.2026), 1-ilova, 12-band",
+      "asos_matn": "alomatlarni aniqlash maqsadida ekspertiza tayinlash haqida iltimosnoma kiritish",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-093",
+      "bosqich": 2,
+      "mavzu": "Davlat boshqaruvi va Agentlik",
+      "qiyinlik": "qiyin",
+      "savol": "Sud sanatsiyasi davrida qarzdorning kredit foizlarini hisoblashni toʻxtatib turish uchun PF-78 ga koʻra nima kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Reja, kreditorlar roziligi va sud ajrimi"
+        },
+        {
+          "id": "b",
+          "matn": "Agentlikning buyrugʻi va soliq organi xulosasi"
+        },
+        {
+          "id": "c",
+          "matn": "Faqat bank filiali rahbarining roziligi"
+        },
+        {
+          "id": "d",
+          "matn": "Faqat qarzdorning bankka yozgan xati"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Sudgacha sanatsiyada kelishuv yetarli, sud bosqichida esa talab qattiqroq.",
+      "izoh": "Sud sanatsiyasida uchta shart bor: sanatsiya rejasiga muvofiqlik, yigʻilish yoki qoʻmita roziligi va sud ajrimi.",
+      "modda": "PF-78 (06.05.2026), 10-band",
+      "asos_matn": "sanatsiya rejasiga muvofiq va kreditorlar yigʻilishi (qoʻmitasi) roziligi bilan sud ajrimi asosida",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-094",
+      "bosqich": 2,
+      "mavzu": "Mehnat kodeksi",
+      "qiyinlik": "oʻrta",
+      "savol": "Ish beruvchi toʻlovga qobiliyatsiz deb topildi. Mehnat kodeksiga koʻra xodimlarning ish haqi talablari qanday mavqega ega?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Barcha kreditorlardan keyin"
+        },
+        {
+          "id": "b",
+          "matn": "Boshqa kreditorlarga nisbatan imtiyozli"
+        },
+        {
+          "id": "c",
+          "matn": "Boshqa kreditorlar bilan teng"
+        },
+        {
+          "id": "d",
+          "matn": "Faqat kasaba uyushmasi aʼzolarida imtiyozli"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Buni toʻlov navbatlari bilan bogʻlab eslang.",
+      "izoh": "Xodimlar ish haqi va boshqa toʻlovlar yuzasidan imtiyozli huquqdan foydalanadi. Bu OʻRQ-763 dagi birinchi navbat qoidasi bilan ham mos.",
+      "modda": "Mehnat kodeksi, 100-modda",
+      "asos_matn": "boshqa barcha kreditorlarning talablariga nisbatan imtiyozli huquqdan foydalanadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-095",
+      "bosqich": 2,
+      "mavzu": "Mehnat kodeksi",
+      "qiyinlik": "qiyin",
+      "savol": "Jamoa shartnomasida xodimni boʻshatish uchun kasaba uyushmasi roziligi kerak deyilgan. Korxona muassislar qarori bilan tugatilsa, rozilik kerakmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, tugatishda rozilik talab etilmaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, kasaba roziligi hech qachon kerak emas"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, lekin faqat rahbar uchun"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, jamoa shartnomasi har doim ustun"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Umumiy qoida bilan istisnoni ajrating.",
+      "izoh": "Umumiy qoidada jamoa shartnomasidagi rozilik majburiy. Tashkilot muassislar qaroriga binoan tugatilganda esa u talab etilmaydi.",
+      "modda": "Mehnat kodeksi, 164-modda",
+      "asos_matn": "kasaba uyushmasi qoʻmitasining roziligi talab etilmaydi: tashkilot (uning alohida boʻlinmasi) oʻz muassislarining",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-096",
+      "bosqich": 2,
+      "mavzu": "Sud boshqaruvchisi",
+      "qiyinlik": "oʻrta",
+      "savol": "Boshqaruvchi qasddan toʻlovga qobiliyatsizlikka olib kelish alomatlarini aniqladi. U kimga xabar berishi shart?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Hech kimga, chunki buni faqat auditor aniqlaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Faqat kreditorlar yigʻilishiga, u sudga oʻzi xabar beradi"
+        },
+        {
+          "id": "c",
+          "matn": "Faqat qarzdor rahbariga, u oʻzi tuzatishi uchun"
+        },
+        {
+          "id": "d",
+          "matn": "Yigʻilishga, sudga, vakolatli organga va huquqni muhofaza qiluvchi organlarga"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Bunday holat jinoyat belgisi ham boʻlishi mumkin.",
+      "izoh": "Qonun toʻrt tomonga xabar berishni talab qiladi. Faqat yigʻilishni xabardor qilish yetarli emas.",
+      "modda": "OʻRQ-763, 23-modda",
+      "asos_matn": "bunday alomatlar aniqlanganligi haqida kreditorlar yigʻilishiga, sudga, vakolatli davlat organiga, shuningdek huquqni muhofaza qiluvchi organlarga xabar berishi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-097",
+      "bosqich": 2,
+      "mavzu": "Mehnat kodeksi",
+      "qiyinlik": "qiyin",
+      "savol": "Tashkilot muassislar qarori bilan butunlay tugatilmoqda. Taʼtildagi xodim bilan mehnat shartnomasini bekor qilish mumkinmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, taʼtildagi xodim har doim himoyalangan"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, taʼtildagi xodimni istalgan paytda boʻshatish mumkin"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, avval taʼtil tugashini kutish shart"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, tugatishda bu cheklov qoʻllanilmaydi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Ish joyining oʻzi qolmasa, cheklov maʼnosini saqlaydimi?",
+      "izoh": "Odatda taʼtil davrida boʻshatish taqiqlangan. Tashkilot muassislar qarori bilan tugatilganda esa bu cheklov qoʻllanilmaydi.",
+      "modda": "Mehnat kodeksi, 163-modda",
+      "asos_matn": "munosabati bilan mehnat shartnomasi bekor qilinganda yoxud yakka tartibdagi tadbirkor tomonidan faoliyat tugatilganda qoʻllanilmaydi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-098",
+      "bosqich": 2,
+      "mavzu": "Mehnat kodeksi",
+      "qiyinlik": "qiyin",
+      "savol": "Tugatilayotgan korxonada 6 yil ishlagan xodimning oʻrtacha oylik ish haqi 8 mln soʻm. Ishdan boʻshatish nafaqasi kamida qancha boʻlishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "4 mln soʻm"
+        },
+        {
+          "id": "b",
+          "matn": "16 mln soʻm"
+        },
+        {
+          "id": "c",
+          "matn": "8 mln soʻm"
+        },
+        {
+          "id": "d",
+          "matn": "6 mln soʻm"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Nafaqa foizi ish stajiga bogʻliq: 50, 75, 100, 150 yoki 200.",
+      "izoh": "5 yildan 10 yilgacha staj uchun kamida 100 foiz belgilangan, yaʼni 8 mln soʻm. Jamoa shartnomasida bundan koʻproq boʻlishi mumkin.",
+      "modda": "Mehnat kodeksi, 173-modda",
+      "asos_matn": "besh yildan oʻn yilgacha ish stajiga ega boʻlgan xodimlar uchun — oʻrtacha oylik ish haqining yuz foizidan",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-099",
+      "bosqich": 2,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "oʻrta",
+      "savol": "Moliyaviy tahlil korxonada faqat vaqtincha toʻlovga qobiliyatsizlik alomatlari borligini koʻrsatdi. Muvaqqat boshqaruvchining xulosasi qanday boʻladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Tiklash tartib-taomilini joriy etishga asos bor"
+        },
+        {
+          "id": "b",
+          "matn": "Korxonani qayta roʻyxatdan oʻtkazish kerak"
+        },
+        {
+          "id": "c",
+          "matn": "Toʻlovga qobiliyatsizlik alomatlari yoʻq"
+        },
+        {
+          "id": "d",
+          "matn": "Korxonani bankrot deb topib, darhol tugatish kerak"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Vaqtincha qiyinchilik bilan doimiy holatni farqlang.",
+      "izoh": "Vaqtincha alomatda tiklash asoslari haqida xulosa beriladi. Doimiy alomatda esa tiklash imkoniyati bor-yoʻqligi alohida baholanadi.",
+      "modda": "OʻRQ-763, 86-modda",
+      "asos_matn": "agar vaqtincha toʻlovga qobiliyatsizlik alomatlari aniqlansa, toʻlov qobiliyatini tiklash tartib-taomillaridan birini joriy etishning asoslari mavjudligi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-100",
+      "bosqich": 2,
+      "mavzu": "Kuzatuv",
+      "qiyinlik": "qiyin",
+      "savol": "Kreditor 300 mln soʻmlik talabini muddatida yubordi. Qarzdor ham, muvaqqat boshqaruvchi ham belgilangan muddatda eʼtiroz bildirmadi. Talab reyestrga qanday kiritiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yigʻilish tasdiqlagan miqdorda"
+        },
+        {
+          "id": "b",
+          "matn": "Kiritilmaydi, avval sud qarori kerak"
+        },
+        {
+          "id": "c",
+          "matn": "Qarzdor tan olgan miqdorda"
+        },
+        {
+          "id": "d",
+          "matn": "Kreditor bildirgan miqdorda"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Eʼtiroz boʻlmasa, sukut kimning foydasiga ishlaydi?",
+      "izoh": "Muddatda eʼtiroz boʻlmasa, talab 300 mln soʻm qilib kiritiladi. Shu sababli boshqaruvchi har bir talabni vaqtida tekshirishi muhim.",
+      "modda": "OʻRQ-763, 87-modda",
+      "asos_matn": "talabi kreditorlarning talablari reyestriga kreditor tomonidan bildirilgan miqdorda kiritiladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-101",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Kreditor jismoniy shaxsni toʻlovga qobiliyatsiz deb topishni soʻradi. Lekin qarz kuchga kirgan sud qarori bilan tasdiqlanmagan va taraflar uning borligi haqida bahslashmoqda. Sud qanday qaror qiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Qarzning yarmini reyestrga kiritadi"
+        },
+        {
+          "id": "b",
+          "matn": "Ishni kreditorlar yigʻilishiga topshiradi"
+        },
+        {
+          "id": "c",
+          "matn": "Qarzni toʻgʻri deb olib, mulkni sotadi"
+        },
+        {
+          "id": "d",
+          "matn": "Arizani qanoatlantirishni rad etadi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Bahsli qarz avval qaysi tartibda hal boʻlishi kerak?",
+      "izoh": "Talab kuchga kirgan qaror bilan tasdiqlanmagan va daʼvo tartibida hal etiladigan nizo mavjud boʻlsa, ariza rad etiladi. Avval qarz haqidagi nizo hal qilinadi.",
+      "modda": "OʻRQ-763, 202-modda",
+      "asos_matn": "daʼvo ishi tartibida hal etilishi lozim boʻlgan huquqqa oid nizo mavjud boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-102",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "qiyin",
+      "savol": "Reyestrda 10 ta kreditor bor. Aktivlar oʻrnini almashtirishni rejaga kiritishni 9 tasi yoqladi, bittasi qarshi. Umumiy qoidaga koʻra natija qanday?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Kiritilmaydi, bu masalada ovoz berilmaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Kiritiladi, koʻpchilik ovoz yetarli"
+        },
+        {
+          "id": "c",
+          "matn": "Kiritiladi, uchdan ikki qism ovoz yetarli"
+        },
+        {
+          "id": "d",
+          "matn": "Kiritilmaydi, barcha kreditorlar yoqlashi kerak"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Bu chora kreditorlarning mavqeini keskin oʻzgartiradi.",
+      "izoh": "Oddiy yoki malakali koʻpchilik yetmaydi. Bu masalada barcha kreditorlar yoqlab ovoz berishi talab etiladi.",
+      "modda": "OʻRQ-763, 131-modda",
+      "asos_matn": "barcha kreditorlar yoqlab ovoz bergan boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-103",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "oʻrta",
+      "savol": "Jismoniy shaxsning ishi koʻrilayotganda unga meros ochilgani maʼlum boʻldi. Sud nima qilishga haqli?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ishni butunlay tugatishga"
+        },
+        {
+          "id": "b",
+          "matn": "Meros masalasi hal boʻlguncha ishni toʻxtatib turishga"
+        },
+        {
+          "id": "c",
+          "matn": "Merosni darhol davlatga oʻtkazishga"
+        },
+        {
+          "id": "d",
+          "matn": "Merosdan voz kechishga majburlashga"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Meros qarzlarni toʻlash imkonini oʻzgartirishi mumkin.",
+      "izoh": "Sud merosning taqdiri hal qilinguncha ish yuritishni toʻxtatib turishga haqli.",
+      "modda": "OʻRQ-763, 200-modda",
+      "asos_matn": "merosning taqdiri haqidagi masala hal qilinguniga qadar toʻxtatib turishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-104",
+      "bosqich": 2,
+      "mavzu": "Ayrim toifadagi qarzdorlar",
+      "qiyinlik": "oʻrta",
+      "savol": "Qarzdor sugʻurta kompaniyasining mulkiy majmuasi sotilmoqda. Qurilish firmasi eng yuqori narxni taklif qildi. U xaridor boʻla oladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, eng yuqori narx hal qiladi"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, sugʻurtalovchi mulkini umuman sotib boʻlmaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, agar kreditorlar qoʻmitasi rozi boʻlsa"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, xaridor faqat sugʻurta tashkiloti boʻladi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Mulk bilan birga sugʻurta shartnomalari ham oʻtadi.",
+      "izoh": "Sugʻurtalovchining mulkiy majmuasini faqat sugʻurta tashkiloti sotib olishi mumkin.",
+      "modda": "OʻRQ-763, 183-modda",
+      "asos_matn": "Faqat sugʻurta tashkiloti qarzdor sugʻurtalovchining mulkiy majmuasini sotib oluvchi boʻlishi mumkin",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-105",
+      "bosqich": 2,
+      "mavzu": "Iqtisodiy protsessual kodeks",
+      "qiyinlik": "qiyin",
+      "savol": "Taraflar mediatsiya oʻtkazish haqida kelishuv tuzdi. Iqtisodiy sud ish yuritish boʻyicha nima qiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Mediatorni oʻzgartirib, ishni davom ettiradi"
+        },
+        {
+          "id": "b",
+          "matn": "Toʻxtatish-toʻxtatmaslikni oʻzi tanlaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Toʻxtatib turishi shart"
+        },
+        {
+          "id": "d",
+          "matn": "Darhol butunlay tugatadi"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Mediatsiyaga vaqt kerak, lekin u muvaffaqiyatsiz tugashi ham mumkin.",
+      "izoh": "Mediatsiya kelishuvi toʻxtatib turish majburiy boʻlgan holatlardan. Ish tugatilmaydi, chunki taraflar kelisha olmasligi mumkin.",
+      "modda": "Iqtisodiy protsessual kodeks, 101-modda",
+      "asos_matn": "mediatsiya tartib-taomilini amalga oshirish toʻgʻrisida kelishuv tuzilganda",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-106",
+      "bosqich": 2,
+      "mavzu": "Tugatish",
+      "qiyinlik": "oʻrta",
+      "savol": "Tugatish boshqaruvchisi kreditorning bank hisobvaragʻi yopilgani uchun unga pul oʻtkaza olmadi. U nima qilishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Talabni qanoatlantirilmagan deb yopishi"
+        },
+        {
+          "id": "b",
+          "matn": "Pulni boshqa kreditorlarga boʻlib berishi"
+        },
+        {
+          "id": "c",
+          "matn": "Pulni oʻzida naqd saqlab turishi"
+        },
+        {
+          "id": "d",
+          "matn": "Pulni notarius yoki sud depozitiga oʻtkazib, kreditorga xabar berishi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Kreditorning puli yoʻqolmasligi va xolis joyda turishi kerak.",
+      "izoh": "Summa notarius yoki sudning depozit hisobvaragʻiga oʻtkaziladi va kreditorga xabar qilinadi.",
+      "modda": "OʻRQ-763, 154-modda",
+      "asos_matn": "notariusning yoki sudning depozit hisobvaragʻiga tugatish boshqaruvchisi tomonidan oʻtkazilib",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-107",
+      "bosqich": 2,
+      "mavzu": "Sudgacha sanatsiya",
+      "qiyinlik": "oʻrta",
+      "savol": "Davlat yordami bilan sudgacha sanatsiya joriy etildi. Korxonani sogʻlomlashtirish tadbirlarini bajarishga kim masʼul?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Muvaqqat boshqaruvchi"
+        },
+        {
+          "id": "b",
+          "matn": "Davlat xizmatlari markazi"
+        },
+        {
+          "id": "c",
+          "matn": "Korxona rahbari va boshqaruv organlari"
+        },
+        {
+          "id": "d",
+          "matn": "Xizmat koʻrsatuvchi bank"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Sudgacha bosqichda sud boshqaruvchisi tayinlanganmi?",
+      "izoh": "Davlat yordam beradi, lekin tadbirlarni bajarishga korxona rahbari va uning boshqaruv organlari masʼul.",
+      "modda": "VMQ 708 (28.10.2024), ilova, 28-band",
+      "asos_matn": "молиявий соғломлаштиришга қаратилган чора-тадбирларни бажаришга масъул",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-108",
+      "bosqich": 2,
+      "mavzu": "Ayrim toifadagi qarzdorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Shaharni tashkil etuvchi korxona boʻyicha kreditorlar yigʻilishi tashqi boshqaruv haqida qaror qabul qilmadi. Mahalliy hokimiyat uni joriy etishni soʻradi. Qaysi shart bajarilishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Hokimiyat korxonani oldindan sotib olgan boʻlishi"
+        },
+        {
+          "id": "b",
+          "matn": "Korxonada kamida 100 nafar xodim qolgan boʻlishi"
+        },
+        {
+          "id": "c",
+          "matn": "Shart yoʻq, hokimiyatning iltimosi yetarli"
+        },
+        {
+          "id": "d",
+          "matn": "Hokimiyat majburiyatlar yuzasidan taʼminot bergan boʻlishi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Iltimos qilgan tomon xavfning bir qismini oʻziga olishi kerak.",
+      "izoh": "Yigʻilish qarori boʻlmasa ham, hokimiyat yoki vazirlik iltimosi bilan joriy etish mumkin, lekin ular qarzdorning majburiyatlari yuzasidan taʼminot bergan boʻlishi shart.",
+      "modda": "OʻRQ-763, 173-modda",
+      "asos_matn": "basharti ular qarzdorning majburiyatlari yuzasidan taʼminot bergan boʻlsa, joriy etilishi mumkin",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-109",
+      "bosqich": 2,
+      "mavzu": "Tugatish",
+      "qiyinlik": "qiyin",
+      "savol": "Korxona avval sud sanatsiyasidan oʻtgan, hozir tugatilmoqda. Boshqaruvchi uni tiklash imkonini topib, tashqi boshqaruvga oʻtmoqchi. Qonun bunga yoʻl beradimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, oldin sanatsiya qoʻllanilgan"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, agar bitta kreditor soʻrasa"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, tugatishdan hech qachon qaytib boʻlmaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, tugatishdan istalgan payt qaytish mumkin"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Bu imkoniyat tiklashga hali urinib koʻrilmagan korxonalar uchun.",
+      "izoh": "Tugatishdan tashqi boshqaruvga oʻtish faqat ilgari sud sanatsiyasi yoki tashqi boshqaruv joriy etilmagan boʻlsa mumkin.",
+      "modda": "OʻRQ-763, 157-modda",
+      "asos_matn": "Agar qarzdorga nisbatan sud sanatsiyasi va (yoki) tashqi boshqaruv tartib-taomili joriy etilmagan boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-110",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "oʻrta",
+      "savol": "Toʻlovga qobiliyatsizlik ishi qoʻzgʻatilgan bankning aktivlari oʻrnini almashtirish taklif qilindi. Bu mumkinmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, banklarga bu chora qoʻllanilmaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, bu chora faqat jismoniy shaxslar uchun"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, agar soliq organi rozi boʻlsa"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, barcha yuridik shaxslarga birdek qoʻllaniladi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Moliya bozori ishtirokchilari uchun alohida qoidalar bor.",
+      "izoh": "Aktivlar oʻrnini almashtirish banklar, sugʻurtalovchilar va qimmatli qogʻozlar bozori professional ishtirokchilariga qoʻllanilmaydi.",
+      "modda": "OʻRQ-763, 131-modda",
+      "asos_matn": "banklarga, sugʻurtalovchilarga va qimmatli qogʻozlar bozorining professional ishtirokchilariga nisbatan qoʻllanilmaydi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-111",
+      "bosqich": 2,
+      "mavzu": "Bitimlar va subsidiar javobgarlik",
+      "qiyinlik": "oʻrta",
+      "savol": "Sud qarzdorning uskuna sotish bitimini haqiqiy emas deb topdi. Xaridor uskunani allaqachon yoʻqotgan va qaytara olmaydi. U nima qilishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Kreditorlardan kechirim soʻrashi"
+        },
+        {
+          "id": "b",
+          "matn": "Hech narsa, uskuna endi yoʻq"
+        },
+        {
+          "id": "c",
+          "matn": "Qarzdorga yangi kredit berishi"
+        },
+        {
+          "id": "d",
+          "matn": "Uskuna qiymatini pul bilan qoplashi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Natura shaklida qaytarib boʻlmasa, oʻrnini nima bosadi?",
+      "izoh": "Olingan narsa qaytariladi. Naturada qaytarish imkoni boʻlmasa, qiymati pul bilan qoplanadi.",
+      "modda": "OʻRQ-763, 67-modda",
+      "asos_matn": "ular qiymatining oʻrnini pul bilan qoplashi kerak",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-112",
+      "bosqich": 2,
+      "mavzu": "Ayrim toifadagi qarzdorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Yirik mijoz bankdan pulini ololmagach, bankni toʻlovga qobiliyatsiz deb topishni soʻrab sudga murojaat qilmoqchi. Qonunga koʻra bunday ish kimning arizasi bilan koʻrib chiqishga qabul qilinadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Bankning eng yirik qarzdorining"
+        },
+        {
+          "id": "b",
+          "matn": "Soliq organining"
+        },
+        {
+          "id": "c",
+          "matn": "Markaziy bank tayinlagan tugatuvchining"
+        },
+        {
+          "id": "d",
+          "matn": "Istalgan omonatchining"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Bank faoliyatini kim nazorat qiladi?",
+      "izoh": "Sud majburiy tugatilayotgan bank ishini Markaziy bank tayinlagan tugatuvchi ariza berganda qabul qiladi.",
+      "modda": "OʻRQ-763, 180-modda",
+      "asos_matn": "Markaziy bank tomonidan tayinlangan tugatuvchi tomonidan ariza taqdim etilganda",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-113",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "oʻrta",
+      "savol": "Belgilangan muddatda fuqaroning qarzini tarkibiy oʻzgartirish rejasi taqdim etilmadi. Sud qanday qaror qabul qiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Bankrot deb topib, mulkni sotishni boshlaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Rejani fuqaro oʻrniga oʻzi yozadi"
+        },
+        {
+          "id": "c",
+          "matn": "Ishni tashqi boshqaruvga oʻtkazadi"
+        },
+        {
+          "id": "d",
+          "matn": "Qarzni butunlay kechib yuboradi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Birinchi yoʻl ishlamasa, ikkinchisiga oʻtiladi.",
+      "izoh": "Reja taqdim etilmasa yoki sud uni tasdiqlashni rad etsa, bankrot deb topish va mol-mulkni sotish boshlanadi. Tashqi boshqaruv jismoniy shaxsga qoʻllanilmaydi.",
+      "modda": "OʻRQ-763, 218-modda",
+      "asos_matn": "ushbu Qonunning 207-moddasida belgilangan muddatda taqdim etilmagan boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-114",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Fuqaroning qarzini tarkibiy oʻzgartirish rejasi 6 yil oldin ham bir marta tasdiqlangan edi. Endi u yangi reja taqdim etdi. Reja qonun talabiga mosmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, reja umrda faqat bir marta tasdiqlanadi"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, sakkiz yil oʻtishi kerak edi"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, besh yil oʻtgani yetarli"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, reja necha marta boʻlsa ham mumkin"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Bankrotlik uchun besh yil, oldingi reja uchun esa undan uzoqroq muddat.",
+      "izoh": "Oldingi reja tasdiqlanganiga 8 yil oʻtgan boʻlishi kerak. 5 yillik muddat esa avvalgi bankrotlikka tegishli.",
+      "modda": "OʻRQ-763, 208-modda",
+      "asos_matn": "sakkiz yil davomida jismoniy shaxsning qarzini tarkibiy jihatdan oʻzgartirish rejasi tasdiqlanmagan boʻlishi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-115",
+      "bosqich": 2,
+      "mavzu": "Audit",
+      "qiyinlik": "oʻrta",
+      "savol": "Auditor mijozning hisobotidagi maʼlumotlarni tanishiga aytib berdi. U auditorlik faoliyatining qaysi asosiy prinsipini buzdi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Kasbiy bilimga egalik"
+        },
+        {
+          "id": "b",
+          "matn": "Majburiy sugʻurta"
+        },
+        {
+          "id": "c",
+          "matn": "Ochiq raqobat"
+        },
+        {
+          "id": "d",
+          "matn": "Axborotning maxfiyligi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Asosiy prinsiplar: mustaqillik, xolislik va halollik, kasbiy bilim va yana bittasi.",
+      "izoh": "Mijoz axborotini saqlash maxfiylik prinsipiga kiradi. “Majburiy sugʻurta” va “ochiq raqobat” 4-moddadagi prinsiplar qatorida yoʻq.",
+      "modda": "Auditorlik faoliyati toʻgʻrisidagi qonun (OʻRQ-677), 4-modda",
+      "asos_matn": "kasbiy bilimga egalik hamda axborotning maxfiyligidan iboratdir",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-116",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "oʻrta",
+      "savol": "Qarzni tarkibiy oʻzgartirish rejasini bajarayotgan fuqaro bankdan yangi kredit soʻradi. U bankka reja haqida aytishi kerakmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, bu uning shaxsiy siri"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, lekin faqat summa 1 mlrd dan oshsa"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, rejani yashirishga haqli emas"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, agar bank soʻramasa"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Yangi kreditor ham xavfni bilishi kerak.",
+      "izoh": "Reja bajarilayotgan davrda fuqaro qarz soʻraganda yoki qarzga tovar olayotganda reja borligini yashira olmaydi.",
+      "modda": "OʻRQ-763, 213-modda",
+      "asos_matn": "ushbu reja amalga oshirilganligini yashirishga haqli emas",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-117",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "oʻrta",
+      "savol": "Tashqi boshqaruvchi “korxona tiklandi” deb hisobot berdi. Sud esa tiklanish alomatlarini topmadi. Sud hisobot boʻyicha nima qiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Hisobotni tasdiqlashni rad etadi"
+        },
+        {
+          "id": "b",
+          "matn": "Hisobotni oʻzgartirib, oʻzi tasdiqlaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Hisobotni koʻrmasdan arxivga yuboradi"
+        },
+        {
+          "id": "d",
+          "matn": "Hisobotni tasdiqlab, ishni tugatadi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Sudning vazifasi hisobotni shunchaki qabul qilish emas.",
+      "izoh": "Toʻlov qobiliyati tiklanishi alomatlari boʻlmasa, sud hisobotni tasdiqlashni rad etadi.",
+      "modda": "OʻRQ-763, 134-modda",
+      "asos_matn": "qarzdorning toʻlov qobiliyati tiklanishi alomatlari mavjud emasligi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-118",
+      "bosqich": 2,
+      "mavzu": "Audit",
+      "qiyinlik": "qiyin",
+      "savol": "Sud boshqaruvchisi qarzdorning yoʻqolgan buxgalteriya hisobini tiklash uchun auditorlik tashkilotini jalb etdi. Bu xizmat qonunda qaysi turga kiradi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Tashabbus tarzidagi auditga"
+        },
+        {
+          "id": "b",
+          "matn": "Davlat soliq nazoratiga"
+        },
+        {
+          "id": "c",
+          "matn": "Majburiy auditorlik tekshiruviga"
+        },
+        {
+          "id": "d",
+          "matn": "Turdosh xizmatga"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Hisobni tekshirish bilan uni tiklash bir narsami?",
+      "izoh": "Buxgalteriya hisobini yoʻlga qoʻyish, tiklash va yuritish auditorlik tekshiruvi emas, turdosh xizmat hisoblanadi.",
+      "modda": "Auditorlik faoliyati toʻgʻrisidagi qonun (OʻRQ-677), 33-modda",
+      "asos_matn": "buxgalteriya hisobini yoʻlga qoʻyish, qayta tiklash, yuritish va moliyaviy hisobot tuzish",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-119",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Bankrot fuqaroning barcha mol-mulki garovda edi va 500 mln soʻmga sotildi, bu qarzlarga yetmaydi. Reyestrdagi 1 va 2-navbat talablariga koʻpi bilan qancha ajratiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "250 mln soʻm"
+        },
+        {
+          "id": "b",
+          "matn": "100 mln soʻm"
+        },
+        {
+          "id": "c",
+          "matn": "50 mln soʻm"
+        },
+        {
+          "id": "d",
+          "matn": "500 mln soʻm"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Bu maqsadga tushgan pulning faqat oʻndan bir qismigacha beriladi.",
+      "izoh": "1 va 2-navbat uchun 10 foizgacha: 500 × 10% = 50 mln. Boshqaruvchi haqi va xarajatlarga ham alohida 10 foizgacha, qolgani garovli kreditorga.",
+      "modda": "OʻRQ-763, 221-modda",
+      "asos_matn": "kreditorning birinchi va ikkinchi navbatdagi talablarini qanoatlantirish uchun, biroq pul mablagʻlarining oʻn foizdan ortiq boʻlmagan qismi doirasida",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-120",
+      "bosqich": 2,
+      "mavzu": "Sud sanatsiyasi",
+      "qiyinlik": "qiyin",
+      "savol": "Sud sanatsiyasida qarzdor jadvaldagi toʻlovni bir marta, lekin 40 kunga kechiktirdi. Bu sanatsiyani muddatidan ilgari tugatishga asos boʻladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, hatto bir kunlik kechikish ham asos"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, bir oydan ortiq kechikish jiddiy buzilish"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, pul keyinroq toʻlansa, asos yoʻqoladi"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, kamida uch marta kechikishi kerak"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Qonun “bir necha marta” va “bir marta jiddiy” holatni ajratadi.",
+      "izoh": "Muddat bir necha marta yoki bir marta bir oydan ortiq muddatga buzilsa, sanatsiya muddatidan ilgari tugatilishi mumkin.",
+      "modda": "OʻRQ-763, 103-modda",
+      "asos_matn": "bir marta jiddiy ravishda (bir oydan ortiq muddatga) buzilganligi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-121",
+      "bosqich": 2,
+      "mavzu": "Audit",
+      "qiyinlik": "oʻrta",
+      "savol": "Auditorlik tashkiloti mijoz korxonada oʻzining mustaqilligiga xalal beradigan holat borligini aniqladi. U nima qilishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Xizmat koʻrsatishni rad etishi"
+        },
+        {
+          "id": "b",
+          "matn": "Xizmat narxini oshirishi"
+        },
+        {
+          "id": "c",
+          "matn": "Holatni xulosada yozmasdan davom etishi"
+        },
+        {
+          "id": "d",
+          "matn": "Tekshiruvni tezroq tugatishi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Mustaqillik auditning birinchi prinsipi.",
+      "izoh": "Mustaqillikka monelik qiladigan holat boʻlsa, auditorlik tashkiloti xizmat koʻrsatishni rad etishi kerak.",
+      "modda": "Auditorlik faoliyati toʻgʻrisidagi qonun (OʻRQ-677), 5-modda",
+      "asos_matn": "auditorlik xizmatlari koʻrsatishni rad etishi kerak",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-122",
+      "bosqich": 2,
+      "mavzu": "Ayrim toifadagi qarzdorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Sugʻurtalovchi bankrot deb topildi. Sizning shartnomangiz boʻyicha sugʻurta hodisasi hali yuz bermagan, majmua ham boshqa sugʻurtalovchiga oʻtmagan. Shartnoma taqdiri qanday?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Bekor qilinadi"
+        },
+        {
+          "id": "b",
+          "matn": "Ikki baravar toʻlov bilan davom etadi"
+        },
+        {
+          "id": "c",
+          "matn": "Markaziy bankka oʻtadi"
+        },
+        {
+          "id": "d",
+          "matn": "Muddati tugaguncha amal qiladi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Himoya bera olmaydigan kompaniya bilan shartnoma maʼnosini saqlaydimi?",
+      "izoh": "Hodisa yuz bermagan shartnomalar bekor qilinadi. Majmua boshqa sugʻurtalovchiga oʻtgan holatlar bundan mustasno.",
+      "modda": "OʻRQ-763, 184-modda",
+      "asos_matn": "barcha sugʻurta shartnomalari bekor qilinadi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-123",
+      "bosqich": 2,
+      "mavzu": "Sud sanatsiyasi",
+      "qiyinlik": "qiyin",
+      "savol": "Sud qarzni toʻlash jadvaliga oʻzgartish kiritmoqda. Bir kreditorning talabi hali reyestrga kiritilmagan. Sud jadvalda uning talabini oʻzgartira oladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, agar qarzdor rahbari rozi boʻlsa"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, sud har qanday talabni jadvalga qoʻsha oladi"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, jadvalga umuman oʻzgartish kiritilmaydi"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, jadval faqat reyestrdagi talablar boʻyicha oʻzgaradi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Avval talab qayerda qayd etilgan boʻlishi kerak?",
+      "izoh": "Sud jadvalga faqat kreditorlarning talablari reyestriga kiritilgan talablar boʻyicha oʻzgartish kiritadi.",
+      "modda": "OʻRQ-763, 101-modda",
+      "asos_matn": "Sud faqat kreditorlarning talablari reyestriga kiritilgan talablarga nisbatan qarzni toʻlash jadvaliga oʻzgartishlar kiritish toʻgʻrisida ajrim chiqarishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-124",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Bankrot fuqaroning reyestrida uchta talab bor: bank krediti, sobiq xodimining ish haqi va jabrlanuvchining sogʻligʻiga yetkazilgan zarar. Toʻgʻri tartibni tanlang.",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sogʻliqqa zarar → bank → ish haqi"
+        },
+        {
+          "id": "b",
+          "matn": "Ish haqi → sogʻliqqa zarar → bank"
+        },
+        {
+          "id": "c",
+          "matn": "Sogʻliqqa zarar → ish haqi → bank"
+        },
+        {
+          "id": "d",
+          "matn": "Bank → ish haqi → sogʻliqqa zarar"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Jismoniy shaxs uchun navbatlar korxonadagidan farq qiladi.",
+      "izoh": "Jismoniy shaxs reyestrida 1-navbat sogʻliqqa zarar va aliment, 2-navbat mehnat talablari, 3-navbat boshqa kreditorlar.",
+      "modda": "OʻRQ-763, 221-modda",
+      "asos_matn": "birinchi navbatda — fuqarolarning hayotiga yoki sogʻligʻiga zarar yetkazganlik uchun javobgarlik boʻyicha talablar",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-125",
+      "bosqich": 2,
+      "mavzu": "Kelishuv bitimi",
+      "qiyinlik": "qiyin",
+      "savol": "Kreditor kelishuv bitimida 100 mln soʻmlik qarzini 70 mln ga tushirgan edi. Qarzdor bitimni bajarmadi. Kreditor qancha talab qila oladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "30 mln, faqat chegirma qilingan qismi"
+        },
+        {
+          "id": "b",
+          "matn": "100 mln, dastlabki qarz oʻz-oʻzidan tiklanadi"
+        },
+        {
+          "id": "c",
+          "matn": "70 mln, bitimda nazarda tutilgan hajmda"
+        },
+        {
+          "id": "d",
+          "matn": "Hech narsa, bitim qarzni bekor qilgan"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Bitimni bajarmaslik bilan uni haqiqiy emas deb topishni farqlang.",
+      "izoh": "Bitim bajarilmasa, talab bitimdagi hajmda qoʻyiladi. Dastlabki talabning qoplanmagan qismi esa bitim haqiqiy emas deb topilganda tiklanadi (170-modda).",
+      "modda": "OʻRQ-763, 171-modda",
+      "asos_matn": "kreditorlar kelishuv bitimida nazarda tutilgan hajmda talablar taqdim etishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-126",
+      "bosqich": 2,
+      "mavzu": "Iqtisodiy protsessual kodeks",
+      "qiyinlik": "oʻrta",
+      "savol": "Qarzdor fuqaro Samarqandda yashaydi, kreditor bank Toshkentda roʻyxatdan oʻtgan. Toʻlovga qobiliyatsizlik ishi qaysi joydagi sudda koʻriladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Faqat Oliy sudda"
+        },
+        {
+          "id": "b",
+          "matn": "Qarzdor yashaydigan joydagi sudda"
+        },
+        {
+          "id": "c",
+          "matn": "Kreditor roʻyxatdan oʻtgan joydagi sudda"
+        },
+        {
+          "id": "d",
+          "matn": "Kreditor tanlagan istalgan sudda"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Bunday ishlar kimning manziliga bogʻlanadi?",
+      "izoh": "Jismoniy shaxs va YTT ishi uning yashash joyidagi sudda, yuridik shaxs ishi esa davlat roʻyxatidan oʻtgan joydagi sudda koʻriladi.",
+      "modda": "Iqtisodiy protsessual kodeks, 36-modda",
+      "asos_matn": "yakka tartibdagi tadbirkorning yashash joyidagi sudda koʻriladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-127",
+      "bosqich": 2,
+      "mavzu": "Sudgacha sanatsiya",
+      "qiyinlik": "oʻrta",
+      "savol": "Sudgacha sanatsiya soʻragan korxonaning hujjatlarida qalbaki maʼlumot borligi aniqlandi. 708-son nizomga koʻra murojaat bilan nima qilinadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Maʼlumot oʻrniga oʻrtacha raqam qoʻyiladi"
+        },
+        {
+          "id": "b",
+          "matn": "Murojaat qaytariladi"
+        },
+        {
+          "id": "c",
+          "matn": "Sanatsiya shartli joriy etiladi"
+        },
+        {
+          "id": "d",
+          "matn": "Murojaat boshqa korxona nomiga oʻtkaziladi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Yordam ishonchli maʼlumot asosida beriladi.",
+      "izoh": "Yolgʻon yoki qalbaki maʼlumot aniqlanishi murojaatni qaytarish asosi hisoblanadi.",
+      "modda": "VMQ 708 (28.10.2024), ilova, 22-band",
+      "asos_matn": "ҳужжатларда ёлғон ёки қалбаки маълумотлар кўрсатилгани аниқланганда",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-128",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Fuqaroning mol-mulkini sotish tartib-taomili boshlandi. Uning mamlakatdan chiqishini kim cheklashi mumkin?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Eng yirik kreditor, xat bilan"
+        },
+        {
+          "id": "b",
+          "matn": "Sud, ajrim chiqarish yoʻli bilan"
+        },
+        {
+          "id": "c",
+          "matn": "Moliyaviy boshqaruvchi, buyruq bilan"
+        },
+        {
+          "id": "d",
+          "matn": "Kreditorlar yigʻilishi, ovoz berish bilan"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Konstitutsiyaviy huquqni cheklash kimning vakolati?",
+      "izoh": "Chiqish huquqini faqat sud ajrimi bilan vaqtincha cheklash mumkin. Uzrli sabab boʻlsa, sud uni muddatidan ilgari bekor qilishi mumkin.",
+      "modda": "OʻRQ-763, 218-modda",
+      "asos_matn": "hududidan chiqib ketishga boʻlgan huquqini vaqtincha cheklash haqida ajrim chiqarishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-129",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "oʻrta",
+      "savol": "Qarzni tarkibiy oʻzgartirish joriy etilgach, fuqaro mashinasini ukasiga hadya qilmoqchi. Umumiy qoidaga koʻra bu mumkinmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, agar mashina eski boʻlsa"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, chunki hadya faqat notariusda taqiqlangan"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, yaqin qarindoshga hadya mumkin"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, begʻaraz bitimlar tuzishga haqli emas"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Hadyadan kreditorlarga biror narsa qoladimi?",
+      "izoh": "Tartib-taomil joriy etilgandan keyin fuqaro begʻaraz bitim tuza olmaydi, chunki bu kreditorlar ulushini kamaytiradi.",
+      "modda": "OʻRQ-763, 206-modda",
+      "asos_matn": "shuningdek begʻaraz bitimlarni tuzishga haqli emas",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-130",
+      "bosqich": 2,
+      "mavzu": "Ayrim toifadagi qarzdorlar",
+      "qiyinlik": "oʻrta",
+      "savol": "Toʻlovga qobiliyatsiz bankka nisbatan qaysi tartib-taomillar joriy etilmaydi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Sud sanatsiyasi va tashqi boshqaruv"
+        },
+        {
+          "id": "b",
+          "matn": "Faqat tugatishga doir ish yuritish"
+        },
+        {
+          "id": "c",
+          "matn": "Hech qaysisi, barchasi qoʻllaniladi"
+        },
+        {
+          "id": "d",
+          "matn": "Faqat kreditorlar talablarini hisobga olish"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Banklarni tiklash alohida qonun bilan tartibga solinadi.",
+      "izoh": "Bankka sud sanatsiyasi va tashqi boshqaruv joriy etilmaydi. Bu munosabatlar banklarni sanatsiya qilish va tugatish haqidagi maxsus qonun bilan tartibga solinadi.",
+      "modda": "OʻRQ-763, 181-modda",
+      "asos_matn": "Bankka nisbatan sud sanatsiyasi va tashqi boshqaruv tartib-taomillari joriy etilmaydi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-131",
+      "bosqich": 2,
+      "mavzu": "Iqtisodiy protsessual kodeks",
+      "qiyinlik": "oʻrta",
+      "savol": "Iqtisodiy sudda ishda ishtirok etayotgan fuqaro vafot etdi, nizo esa huquqiy vorislikka yoʻl qoʻyadi. Sud nima qilishi kerak?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ikkinchi taraf foydasiga qaror chiqarishi"
+        },
+        {
+          "id": "b",
+          "matn": "Ish yuritishni butunlay tugatishi"
+        },
+        {
+          "id": "c",
+          "matn": "Ish yuritishni toʻxtatib turishi shart"
+        },
+        {
+          "id": "d",
+          "matn": "Ishni merosxoʻrlarsiz davom ettirishi"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Vorislar aniqlanguncha nima qilinadi?",
+      "izoh": "Vorislik mumkin boʻlsa, ish toʻxtatib turiladi. Vorislikka yoʻl qoʻyilmasa, ish yuritish tugatiladi (110-modda).",
+      "modda": "Iqtisodiy protsessual kodeks, 101-modda",
+      "asos_matn": "fuqaro vafot etganda, agar nizoli huquqiy munosabatlar huquqiy vorislikka yoʻl qoʻysa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-132",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Bankrot fuqaro va xotinining umumiy uyi 900 mln soʻmga sotildi. Ulushlar teng, umumiy majburiyatlari yoʻq. Tugatish massasiga qancha kiritiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "450 mln soʻm"
+        },
+        {
+          "id": "b",
+          "matn": "0 soʻm"
+        },
+        {
+          "id": "c",
+          "matn": "900 mln soʻm"
+        },
+        {
+          "id": "d",
+          "matn": "300 mln soʻm"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Xotin qarzdor emas. Uning ulushi kimga tegishli?",
+      "izoh": "Massaga faqat qarzdorning ulushi kiradi: 900 / 2 = 450 mln. Qolgan yarmi xotiniga toʻlanadi. Umumiy qarzlar boʻlsa, avval oʻsha majburiyatlar qoplanardi.",
+      "modda": "OʻRQ-763, 220-modda",
+      "asos_matn": "qarzdor jismoniy shaxsning bunday mol-mulkdagi ulushiga muvofiq boʻlgan qismi kiritiladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-133",
+      "bosqich": 2,
+      "mavzu": "Sud sanatsiyasi",
+      "qiyinlik": "oʻrta",
+      "savol": "Sanatsiyada qarzdor uchun taʼminot bergan shaxs sud belgilagan muddatda majburiyatini bajarmadi. Uning oʻzi uchun qanday oqibat kelib chiqadi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Faqat ogohlantirish oladi"
+        },
+        {
+          "id": "b",
+          "matn": "Kreditorlar yigʻilishidan chiqariladi"
+        },
+        {
+          "id": "c",
+          "matn": "Hech qanday, qarz faqat qarzdorniki"
+        },
+        {
+          "id": "d",
+          "matn": "Kreditorlar oldida solidar yoki subsidiar javobgar boʻladi"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Taʼminot berish shunchaki vaʼda emas.",
+      "izoh": "Taʼminot bergan shaxs qarzdorning kreditorlar oldidagi majburiyatlari yuzasidan solidar yoki subsidiar javobgar boʻladi. Boshqaruvchi unga daʼvo qoʻzgʻatishi mumkin.",
+      "modda": "OʻRQ-763, 107-modda",
+      "asos_matn": "solidar yoki subsidiar javobgarligiga sabab boʻladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-134",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "oʻrta",
+      "savol": "Korxona mulkiy majmua sifatida yangi egaga sotildi. Unda ishlayotgan xodimlarning mehnat shartnomalari bilan nima boʻladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Faqat rahbarniki kuchida qoladi"
+        },
+        {
+          "id": "b",
+          "matn": "Kuchida qoladi, ish beruvchi yangi egaga almashadi"
+        },
+        {
+          "id": "c",
+          "matn": "Bir oylik sinov muddatiga aylanadi"
+        },
+        {
+          "id": "d",
+          "matn": "Oʻz-oʻzidan bekor boʻladi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Korxona ishlashda davom etadi, uni kim bilan ishlatiladi?",
+      "izoh": "Sotuv paytida amalda boʻlgan barcha mehnat shartnomalari saqlanadi. Ish beruvchining huquq va majburiyatlari sotib oluvchiga oʻtadi.",
+      "modda": "OʻRQ-763, 126-modda",
+      "asos_matn": "barcha mehnat shartnomalari oʻz kuchini saqlab qoladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-135",
+      "bosqich": 2,
+      "mavzu": "Ayrim toifadagi qarzdorlar",
+      "qiyinlik": "oʻrta",
+      "savol": "Shaharni tashkil etuvchi korxonaning ishi koʻrilmoqda. Odatdagi ishtirokchilardan tashqari kim ishda ishtirok etuvchi shaxs deb eʼtirof etiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Davlat ijrochisi va notarius"
+        },
+        {
+          "id": "b",
+          "matn": "Mahalliy ijro etuvchi hokimiyat organi yoki tegishli vazirlik"
+        },
+        {
+          "id": "c",
+          "matn": "Qoʻshni korxonalar rahbarlari"
+        },
+        {
+          "id": "d",
+          "matn": "Shaharning barcha aholisi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Bunday korxona yopilsa, butun hudud zarar koʻradi.",
+      "izoh": "Mahalliy ijro etuvchi hokimiyat organi va (yoki) tegishli vazirlik, idora, xoʻjalik boshqaruvi organi ishda ishtirok etadi.",
+      "modda": "OʻRQ-763, 172-modda",
+      "asos_matn": "tegishli mahalliy ijro etuvchi hokimiyat organi va (yoki) tegishli vazirlik, idora, xoʻjalik boshqaruvi organi ishda ishtirok etuvchi shaxs",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-136",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Qarzi tarkibiy oʻzgartirilayotgan fuqaro maxsus bank hisobvaragʻidagi puldan foydalanmoqchi. Moliyaviy boshqaruvchining roziligi kerakmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, har bir toʻlov uchun rozilik kerak"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, rozilikni bank rahbari beradi"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, belgilangan summa doirasida oʻzi tasarruf etadi"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, barcha hisobvaraqlarini erkin ishlatadi"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Maxsus hisobvaraq bilan boshqa hisobvaraqlarning farqini eslang.",
+      "izoh": "Maxsus hisobvaraqdagi pulni fuqaro roziliksiz ishlatadi, summani yigʻilish belgilab, sud tasdiqlaydi. Boshqa hisobvaraqlar uchun esa oldindan yozma rozilik kerak.",
+      "modda": "OʻRQ-763, 206-modda",
+      "asos_matn": "pul mablagʻlarini moliyaviy boshqaruvchining roziligisiz tasarruf etishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-137",
+      "bosqich": 2,
+      "mavzu": "Sudgacha sanatsiya",
+      "qiyinlik": "oʻrta",
+      "savol": "Korxona davlat yordami bilan sudgacha sanatsiyani joriy etishni soʻrab murojaat qilmoqda. Bu davlat xizmati uchun qancha yigʻim toʻlaydi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yigʻim undirilmaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Bazaviy hisoblash miqdorining bir baravari"
+        },
+        {
+          "id": "c",
+          "matn": "Qarzining bir foizi"
+        },
+        {
+          "id": "d",
+          "matn": "Ustav fondining oʻndan bir qismi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Qiyin ahvoldagi korxonaga qoʻshimcha yuk kerakmi?",
+      "izoh": "Nizomga koʻra bu davlat xizmati uchun yigʻim undirilmaydi.",
+      "modda": "VMQ 708 (28.10.2024), ilova, 17-band",
+      "asos_matn": "йиғим ундирилмайди",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-138",
+      "bosqich": 2,
+      "mavzu": "Tashqi boshqaruv",
+      "qiyinlik": "qiyin",
+      "savol": "Tashqi boshqaruvda aksiyadorlik jamiyati qoʻshimcha aksiya joylashtirmoqda. Investor haqini uskuna bilan toʻlashni taklif qildi. Bunga yoʻl qoʻyiladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, aksiyalar haqi pul bilan toʻlanadi"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, qoʻshimcha aksiya chiqarish taqiqlangan"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, uskuna baholangan boʻlsa"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, investor aksiyador boʻlmasa"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Chorani koʻrishdan maqsad kreditorlarga nima toʻlash?",
+      "izoh": "Joylashtirishdan maqsad kreditorlar uchun pul yigʻish, shuning uchun haq faqat pul mablagʻlari bilan toʻlanadi.",
+      "modda": "OʻRQ-763, 130-modda",
+      "asos_matn": "haqini faqat pul mablagʻlari bilan toʻlagan holda",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-139",
+      "bosqich": 2,
+      "mavzu": "Audit",
+      "qiyinlik": "oʻrta",
+      "savol": "Vazirlikda ishlaydigan mansabdor shaxs auditorlik tashkiloti ochmoqchi. U muassis boʻla oladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, agar ulushi 50 foizdan oshmasa"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, davlat mansabdorlariga bu taqiqlangan"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, agar malaka sertifikati boʻlsa"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, muassis faqat xorijiy kompaniya boʻladi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Tekshiruvchining davlat hokimiyatidan mustaqilligini oʻylang.",
+      "izoh": "Davlat hokimiyati va boshqaruvi organlarining mansabdor shaxslari auditorlik tashkiloti muassisi boʻla olmaydi.",
+      "modda": "Auditorlik faoliyati toʻgʻrisidagi qonun (OʻRQ-677), 27-modda",
+      "asos_matn": "Davlat hokimiyati va boshqaruvi organlarining mansabdor shaxslari, shuningdek qonunchilikka muvofiq tadbirkorlik faoliyati bilan shugʻullanishi taqiqlanadigan boshqa shaxslar auditorlik tashkilotining muassislari boʻlishi mumkin emas",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-140",
+      "bosqich": 2,
+      "mavzu": "Iqtisodiy protsessual kodeks",
+      "qiyinlik": "oʻrta",
+      "savol": "Iqtisodiy sudda daʼvo ishi koʻrilmoqda. Shu payt taraf boʻlgan korxona toʻliq tugatilib, reyestrdan chiqarildi. Sud nima qiladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ishni avvalgi direktorga nisbatan davom ettiradi"
+        },
+        {
+          "id": "b",
+          "matn": "Daʼvoni avtomatik qanoatlantiradi"
+        },
+        {
+          "id": "c",
+          "matn": "Ish yuritishni tugatadi"
+        },
+        {
+          "id": "d",
+          "matn": "Ish yuritishni toʻxtatib turadi"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Taraf endi mavjud emas va qaytmaydi.",
+      "izoh": "Taraf hisoblangan yuridik shaxs tugatilgan boʻlsa, ish yuritish tugatiladi. Qayta tashkil etilganda esa ish faqat toʻxtatib turilishi mumkin.",
+      "modda": "Iqtisodiy protsessual kodeks, 110-modda",
+      "asos_matn": "ishda taraf hisoblangan yuridik shaxs tugatilgan boʻlsa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-141",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Ish tugaganidan keyin kreditor bankrot fuqaro uchinchi shaxsga yashirincha uy oʻtkazib qoʻyganini aniqladi. Uning talabi qanoatlantirilmagan edi. U nima qila oladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ishni tamomlash ajrimini qayta koʻrishni soʻrashi"
+        },
+        {
+          "id": "b",
+          "matn": "Yangi moliyaviy boshqaruvchini oʻzi tayinlashi"
+        },
+        {
+          "id": "c",
+          "matn": "Uyni sudsiz oʻziga olishi"
+        },
+        {
+          "id": "d",
+          "matn": "Hech narsa, ish tugagan"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Yashirilgan mulk yangi ochilgan holat hisoblanadi.",
+      "izoh": "Mulk yashirilgani aniqlansa, talabi qanoatlantirilmagan kreditor tamomlash haqidagi ajrimni qayta koʻrish uchun ariza beradi. Ish yuritish qayta tiklanishi mumkin.",
+      "modda": "OʻRQ-763, 223-modda",
+      "asos_matn": "Qarzdor jismoniy shaxsning mol-mulki yashirilganligi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-142",
+      "bosqich": 2,
+      "mavzu": "Sudgacha sanatsiya",
+      "qiyinlik": "qiyin",
+      "savol": "Qishloq xoʻjaligi korxonasi 708-son nizom boʻyicha davlat yordami bilan sudgacha sanatsiya soʻradi. Nizom unga tatbiq etiladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, qishloq xoʻjaligida sanatsiya umuman yoʻq"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, barcha korxonalarga birdek"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, ular uchun alohida qonun bor"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, agar yer maydoni katta boʻlsa"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Maxsus soha uchun maxsus tartib boʻlishi mumkin.",
+      "izoh": "Qishloq xoʻjaligi korxonalarini sudgacha sanatsiya qilish ularni sanatsiyalash haqidagi alohida qonun boʻyicha amalga oshiriladi.",
+      "modda": "VMQ 708 (28.10.2024), ilova, 1-band",
+      "asos_matn": "қишлоқ хўжалиги корхоналарини судгача санация қилишга татбиқ этилмайди",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-143",
+      "bosqich": 2,
+      "mavzu": "Ayrim toifadagi qarzdorlar",
+      "qiyinlik": "qiyin",
+      "savol": "Shaharni tashkil etuvchi korxonada 1 000 kishi ishlaydi. Korxona tanlovda sotilsa, xaridor kamida nechta ish oʻrnini saqlab qolishi shart?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "700 ta"
+        },
+        {
+          "id": "b",
+          "matn": "300 ta"
+        },
+        {
+          "id": "c",
+          "matn": "1 000 ta"
+        },
+        {
+          "id": "d",
+          "matn": "500 ta"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Majburiy shart foizda berilgan: yarmidan koʻp, lekin hammasi emas.",
+      "izoh": "Tanlovning majburiy sharti sotuv paytida ishlayotgan xodimlarning kamida 70 foizi uchun ish oʻrnini saqlash: 1 000 × 70% = 700.",
+      "modda": "OʻRQ-763, 175-modda",
+      "asos_matn": "xodimlarning kamida yetmish foizi uchun ish oʻrinlarini saqlab qolish",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-144",
+      "bosqich": 2,
+      "mavzu": "Ayrim toifadagi qarzdorlar",
+      "qiyinlik": "oʻrta",
+      "savol": "Shaharni tashkil etuvchi korxona tanlov shartlarida sotilmadi. Keyingi qadam qanday?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Elektron onlayn-auksionda sotuvga qoʻyiladi"
+        },
+        {
+          "id": "b",
+          "matn": "Sotuv butunlay bekor qilinadi"
+        },
+        {
+          "id": "c",
+          "matn": "Xodimlar oʻrtasida taqsimlanadi"
+        },
+        {
+          "id": "d",
+          "matn": "Davlatga bepul oʻtkaziladi"
+        }
+      ],
+      "togri_javob": "a",
+      "maslahat": "Tanlov yagona sotish usuli emas.",
+      "izoh": "Tanlovda sotilmagan korxona elektron onlayn-auksion shaklidagi kimoshdi savdosida sotilishi lozim.",
+      "modda": "OʻRQ-763, 175-modda",
+      "asos_matn": "korxona elektron onlayn-auksion shaklidagi kimoshdi savdosida sotilishi lozim",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-145",
+      "bosqich": 2,
+      "mavzu": "Iqtisodiy protsessual kodeks",
+      "qiyinlik": "qiyin",
+      "savol": "Iqtisodiy sud ish boʻyicha ekspertiza tayinladi. Iqtisodiy protsessual kodeksga koʻra u ish yuritishni toʻxtatib turishi majburiymi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Ha, har qanday ekspertizada majburiy"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, bu sudning huquqi, majburiyati emas"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, agar taraflardan biri soʻrasa"
+        },
+        {
+          "id": "d",
+          "matn": "Yoʻq, ekspertizada toʻxtatib turish taqiqlangan"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Kodeksda toʻxtatish “shart” va “haqli” boʻlgan holatlar alohida moddalarda.",
+      "izoh": "Ekspertiza tayinlanishi sud ish yuritishni toʻxtatib turishga haqli boʻlgan holatlardan. Majburiy holatlar 101-moddada sanalgan.",
+      "modda": "Iqtisodiy protsessual kodeks, 102-modda",
+      "asos_matn": "Sud quyidagi hollarda ish yuritishni toʻxtatib turishga haqli",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-146",
+      "bosqich": 2,
+      "mavzu": "Tugatish",
+      "qiyinlik": "qiyin",
+      "savol": "Tugatish rejasini jami talablarning 50 foiziga ega A va 20 foiziga ega B qoʻllab-quvvatladi, 30 foizga ega D qarshi. Reja maʼqullanganmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, kamida 75 foiz kerak"
+        },
+        {
+          "id": "b",
+          "matn": "Ha, chunki 2 kreditor 1 tasiga qarshi"
+        },
+        {
+          "id": "c",
+          "matn": "Yoʻq, barcha kreditorlar rozi boʻlishi kerak"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, 70 foiz uchdan ikki qismdan koʻp"
+        }
+      ],
+      "togri_javob": "d",
+      "maslahat": "Uchdan ikki qism taxminan 66,7 foiz.",
+      "izoh": "Reja talablar jami summasining kamida 2/3 qismiga ega kreditorlar qoʻllasa maʼqullanadi. 70% bu chegaradan yuqori. Kreditorlar soni ahamiyatsiz.",
+      "modda": "OʻRQ-763, 145-modda",
+      "asos_matn": "kamida uchdan ikki qismini ifoda etuvchi kreditorlar tomonidan qoʻllab-quvvatlansa",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-147",
+      "bosqich": 2,
+      "mavzu": "Sudgacha sanatsiya",
+      "qiyinlik": "qiyin",
+      "savol": "Korxonaning sanatsiya murojaati kamchilik sababli qaytarildi. U kamchilikni tuzatib, qayta topshirdi. Ikkinchi koʻrib chiqishda avval aytilmagan yangi sabab bilan rad etish mumkinmi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Mumkin, agar yangi xodim koʻrayotgan boʻlsa"
+        },
+        {
+          "id": "b",
+          "matn": "Mumkin emas, chunki qayta topshirish taqiqlangan"
+        },
+        {
+          "id": "c",
+          "matn": "Umumiy qoidaga koʻra mumkin emas"
+        },
+        {
+          "id": "d",
+          "matn": "Mumkin, sabablar soni cheklanmagan"
+        }
+      ],
+      "togri_javob": "c",
+      "maslahat": "Arizachini cheksiz aylantirib yurishdan himoya qiluvchi qoida.",
+      "izoh": "Takroriy koʻrishda avval bayon etilmagan sabablarni keltirishga yoʻl qoʻyilmaydi. Tuzatilgan kamchilikni tasdiqlovchi maʼlumotlar bilan bogʻliq sabablar bundan mustasno.",
+      "modda": "VMQ 708 (28.10.2024), ilova, 23-band",
+      "asos_matn": "аввалги рад этиш учун асосларда баён этилмаган сабаблар келтирилишига йўл қўйилмайди",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-148",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "oʻrta",
+      "savol": "Bankrotlik ishi tugab, halol qarzdor qarzlaridan ozod etildi. Qaysi majburiyati baribir saqlanib qoladi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Bank kreditining qolgan qismi"
+        },
+        {
+          "id": "b",
+          "matn": "Aliment toʻlash"
+        },
+        {
+          "id": "c",
+          "matn": "Tanishidan olingan qarz"
+        },
+        {
+          "id": "d",
+          "matn": "Doʻkondan olingan nasiya"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Bola oldidagi majburiyat bank oldidagi majburiyatdan farq qiladi.",
+      "izoh": "Aliment, sogʻliqqa yetkazilgan zarar, mehnat talablari va joriy toʻlovlar kuchida qoladi.",
+      "modda": "OʻRQ-763, 222-modda",
+      "asos_matn": "alimentlar undirish toʻgʻrisidagi talablar, shuningdek kreditorning shaxsi bilan chambarchas bogʻliq boʻlgan",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-149",
+      "bosqich": 2,
+      "mavzu": "Bitimlar va subsidiar javobgarlik",
+      "qiyinlik": "qiyin",
+      "savol": "Korxonani boshqargan uch kishining gʻayriqonuniy harakatlari kreditorlar talablarini toʻliq qanoatlantirishni imkonsiz qildi. Ular qanday javob beradi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Faqat lavozimi eng yuqorisi javob beradi"
+        },
+        {
+          "id": "b",
+          "matn": "Solidar tartibda subsidiar javobgar boʻladi"
+        },
+        {
+          "id": "c",
+          "matn": "Har biri faqat uchdan bir qismiga javob beradi"
+        },
+        {
+          "id": "d",
+          "matn": "Kreditorlar tanlagan bittasi javobgar, qolganlari ozod"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Kreditor butun summani istalganidan talab qila olishi kerak.",
+      "izoh": "Bir nechta shaxs aybdor boʻlsa, ular solidar tartibda subsidiar javobgar boʻladi.",
+      "modda": "OʻRQ-763, 70-modda",
+      "asos_matn": "bunday shaxslar solidar tartibda subsidiar javobgar boʻladi",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    },
+    {
+      "id": "SB-150",
+      "bosqich": 2,
+      "mavzu": "Jismoniy shaxslar",
+      "qiyinlik": "qiyin",
+      "savol": "Fuqaroning mol-mulki sotilib, hisob-kitob tugadi. Lekin u kreditni firibgarlik bilan olgani isbotlangan edi. U qolgan qarzlardan ozod etiladimi?",
+      "variantlar": [
+        {
+          "id": "a",
+          "matn": "Yoʻq, qarzdan hech kim ozod etilmaydi"
+        },
+        {
+          "id": "b",
+          "matn": "Yoʻq, insofsiz qarzdor ozod etilmaydi"
+        },
+        {
+          "id": "c",
+          "matn": "Ha, agar boshqa ish topsa"
+        },
+        {
+          "id": "d",
+          "matn": "Ha, hisob-kitob tugasa, barcha qarz kechiladi"
+        }
+      ],
+      "togri_javob": "b",
+      "maslahat": "Qonun halol qarzdorga yangi imkon beradi. Bu odam haqida ham shunday deyish mumkinmi?",
+      "izoh": "Umumiy qoidada toʻlanmay qolgan qarzlardan ozod etiladi. Firibgarlik, mulk yashirish yoki soxta maʼlumot isbotlansa, ozod etishga yoʻl qoʻyilmaydi.",
+      "modda": "OʻRQ-763, 222-modda",
+      "asos_matn": "shu jumladan firibgarlik, qarzlarni toʻlashdan asossiz ravishda boʻyin tovlash",
+      "holat": "mutaxassis tekshiruvi kutilmoqda"
+    }
+  ]
+}
