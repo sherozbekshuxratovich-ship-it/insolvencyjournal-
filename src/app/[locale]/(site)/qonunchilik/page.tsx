@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { getAllDocs } from "@/lib/legislation";
+import { getAlternates } from "@/lib/seo";
 
 import { LegislationClient } from "./legislation-client";
 
@@ -15,6 +16,7 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: t("metaTitle"),
     description: t("metaDescription"),
+    alternates: getAlternates(locale, "/qonunchilik"),
   };
 }
 

@@ -6,9 +6,10 @@ import { setRequestLocale } from "next-intl/server";
 import "../globals.css";
 import { geistSans, geistMono, serif } from "@/lib/fonts";
 import { routing } from "@/i18n/routing";
+import { SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://insolvencyjournal.uz"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Insolvency Journal",
     template: "%s · Insolvency Journal",

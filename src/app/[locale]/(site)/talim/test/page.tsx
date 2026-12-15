@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
 import { getQuestionBank } from "@/lib/savollar";
+import { getAlternates } from "@/lib/seo";
 
 import { QuizClient } from "./quiz-client";
 
@@ -13,7 +14,11 @@ export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "QuizPage" });
 
-  return { title: t("title"), description: t("subtitle") };
+  return {
+    title: t("title"),
+    description: t("subtitle"),
+    alternates: getAlternates(locale, "/talim/test"),
+  };
 }
 
 export default async function QuizPage({ params }: Props) {

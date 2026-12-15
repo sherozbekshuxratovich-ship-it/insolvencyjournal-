@@ -7,10 +7,17 @@ import {
   LatestArticles,
   StatisticsCard,
 } from "@/components/site/sections";
+import { getAlternates } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
 };
+
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+
+  return { alternates: getAlternates(locale, "") };
+}
 
 export default async function HomePage({ params }: Props) {
   const { locale } = await params;

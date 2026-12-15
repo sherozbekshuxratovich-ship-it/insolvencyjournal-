@@ -7,6 +7,7 @@ import {
   PenLine,
 } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getAlternates } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -35,6 +36,7 @@ export async function generateMetadata({ params }: Props) {
 
   return {
     title: t("title"),
+    alternates: getAlternates(locale, "/biz-haqimizda"),
   };
 }
 

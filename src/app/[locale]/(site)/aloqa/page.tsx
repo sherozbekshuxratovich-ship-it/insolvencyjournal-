@@ -2,6 +2,7 @@ import { Mail, Phone, Globe } from "lucide-react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { ContactForm } from "@/components/site/contact-form";
+import { getAlternates } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -11,7 +12,7 @@ export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "ContactPage" });
 
-  return { title: t("title") };
+  return { title: t("title"), alternates: getAlternates(locale, "/aloqa") };
 }
 
 export default async function AloqaPage({ params }: Props) {

@@ -52,6 +52,10 @@ Locales are `uz` (default), `en` and `ru`, always present in the URL.
 - Pages and layouts under `[locale]` call `setRequestLocale(locale)` before using translations.
 - Article text comes from the optional `translations.ru` / `translations.en` in its JSON. `localizeArticle` falls back to Uzbek field by field; `localizeCategory` translates category labels for display.
 
+### SEO
+
+Every public page sets `alternates: getAlternates(locale, path)` from `src/lib/seo.ts` in `generateMetadata` (canonical and hreflang; next-intl's own `Link` header is turned off). A new page also needs an entry in `src/app/sitemap.ts`; articles are added automatically. Articles without a translation show a notice on `ru`/`en` and point their canonical at the Uzbek page.
+
 ### Rendering and styling
 
 - `cacheComponents` is enabled in `next.config.ts`. Runtime data such as `params` on non-prerendered routes must be awaited inside `<Suspense>`; see `src/app/admin/articles/[slug]/page.tsx`.

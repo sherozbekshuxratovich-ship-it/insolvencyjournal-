@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getTalimItems, formatTalimDate } from "@/lib/talim";
 import { getAllArticles, localizeArticle } from "@/lib/articles";
+import { getAlternates } from "@/lib/seo";
 
 type SearchParams = Promise<{ type?: string }>;
 
@@ -29,6 +30,7 @@ export async function generateMetadata({
 
   return {
     title: t("title"),
+    alternates: getAlternates(locale, "/talim"),
   };
 }
 

@@ -12,6 +12,7 @@ import {
 } from "@/lib/articles";
 import { localizeCategory } from "@/lib/article-types";
 import { formatDate } from "@/lib/format";
+import { getAlternates } from "@/lib/seo";
 
 interface PageProps {
   params: Promise<{ locale: string; slug: string }>;
@@ -36,6 +37,9 @@ export async function generateMetadata({ params }: PageProps) {
       ? article.title
       : t("notFound"),
     description: article?.subtitle,
+    alternates:
+      found &&
+      getAlternates(locale, `/articles/${slug}`, getArticleLocales(found)),
   };
 }
 

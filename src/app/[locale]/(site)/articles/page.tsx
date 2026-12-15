@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { formatDate } from "@/lib/format";
 import { getGeneralArticles, localizeArticle } from "@/lib/articles";
 import { localizeCategory } from "@/lib/article-types";
+import { getAlternates } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -16,6 +17,7 @@ export async function generateMetadata({ params }: Props) {
 
   return {
     title: t("title"),
+    alternates: getAlternates(locale, "/articles"),
   };
 }
 
