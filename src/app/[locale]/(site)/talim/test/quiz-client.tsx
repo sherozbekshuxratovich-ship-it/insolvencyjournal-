@@ -5,22 +5,18 @@ import { useTranslations } from "next-intl";
 import { Check, Clock, Lightbulb, X } from "lucide-react";
 
 import {
-  FILTER_KEYS,
   PASS_PERCENT,
   SECONDS_PER_QUESTION,
   TEST_SIZE,
   countCorrect,
   createTest,
-  filterQuestions,
   isPassed,
-  type QuizFilters,
   type QuizQuestion,
 } from "@/lib/quiz";
 
 type Answers = Record<string, string>;
 type Phase = "setup" | "test" | "result";
 
-const NO_FILTERS: QuizFilters = { bosqich: "", mavzu: "", qiyinlik: "" };
 const LETTERS = "ABCDEFGH";
 
 const CARD = "rounded-2xl border border-[#e5eaf0] bg-white p-5 md:p-7";
@@ -29,9 +25,6 @@ const PRIMARY =
 const SECONDARY =
   "rounded-lg border border-[#e5eaf0] bg-white px-5 py-3 text-sm font-semibold text-[#0b1930] hover:bg-[#f8fafc] disabled:opacity-40";
 
-const capitalize = (text: string) =>
-  text.charAt(0).toUpperCase() + text.slice(1);
-
 function formatTime(seconds: number) {
   const minutes = Math.floor(seconds / 60);
   return `${minutes}:${String(seconds % 60).padStart(2, "0")}`;
@@ -39,7 +32,6 @@ function formatTime(seconds: number) {
 
 export function QuizClient({ questions }: { questions: QuizQuestion[] }) {
   const [phase, setPhase] = useState<Phase>("setup");
-  const [filters, setFilters] = useState(NO_FILTERS);
   const [test, setTest] = useState<QuizQuestion[]>([]);
   const [answers, setAnswers] = useState<Answers>({});
   const [deadline, setDeadline] = useState(0);
@@ -50,7 +42,7 @@ export function QuizClient({ questions }: { questions: QuizQuestion[] }) {
   };
 
   const start = () => {
-    const next = createTest(filterQuestions(questions, filters));
+    const next = createTest(questions);
 
     setTest(next);
     setAnswers({});
@@ -73,108 +65,51 @@ export function QuizClient({ questions }: { questions: QuizQuestion[] }) {
   }
 
   if (phase === "result") {
-    return (
-      <Result
-        test={test}
-        answers={answers}
-        onRestart={start}
-        onSetup={() => show("setup")}
-      />
-    );
+    return <Result test={test} answers={answers} onRestart={start} />;
   }
 
-  return (
-    <Setup
-      questions={questions}
-      filters={filters}
-      onChange={setFilters}
-      onStart={start}
-    />
-  );
+  return <Setup total={questions.length} onStart={start} />;
 }
 
-function Setup({
-  questions,
-  filters,
-  onChange,
-  onStart,
-}: {
-  questions: QuizQuestion[];
-  filters: QuizFilters;
-  onChange: (filters: QuizFilters) => void;
-  onStart: () => void;
-}) {
+function Setup({ total, onStart }: { total: number; onStart: () => void }) {
   const t = useTranslations("QuizPage");
-  const available = filterQuestions(questions, filters).length;
-  const size = Math.min(available, TEST_SIZE);
+  const size = Math.min(total, TEST_SIZE);
+  const facts = [
+    { label: t("factQuestions"), value: size },
+    {
+      label: t("factTime"),
+      value: t("minutes", {
+        count: Math.ceil((size * SECONDS_PER_QUESTION) / 60),
+      }),
+    },
+    { label: t("factPass"), value: `${PASS_PERCENT}%` },
+  ];
 
   return (
     <section className={`mt-8 ${CARD}`}>
-      <h2 className="text-lg font-bold text-[#0b1930]">{t("setupTitle")}</h2>
+      <dl className="grid gap-5 sm:grid-cols-3">
+        {facts.map(({ label, value }) => (
+          <div key={label}>
+            <dt className="text-sm text-[#52627a]">{label}</dt>
+            <dd className="mt-1 text-2xl font-bold text-[#0b1930]">{value}</dd>
+          </div>
+        ))}
+      </dl>
 
-      <div className="mt-5 grid gap-4 md:grid-cols-3">
-        {FILTER_KEYS.map((key) => {
-          // Har bir variant yonidagi son qolgan ikki filtrni hisobga oladi.
-          const pool = filterQuestions(questions, { ...filters, [key]: "" });
-          const values = [...new Set(questions.map((q) => String(q[key])))];
+      <h2 className="mt-7 border-t border-[#e5eaf0] pt-6 text-lg font-bold text-[#0b1930]">
+        {t("rulesTitle")}
+      </h2>
+      <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#0b1930] marker:text-[#ff6b00]">
+        <li>{t("rules.random", { total, count: size })}</li>
+        <li>
+          {t("rules.pass", { count: Math.ceil((size * PASS_PERCENT) / 100) })}
+        </li>
+        <li>{t("rules.navigation")}</li>
+        <li>{t("rules.time")}</li>
+        <li>{t("rules.result")}</li>
+      </ul>
 
-          return (
-            <label
-              key={key}
-              className="block text-sm font-medium text-[#0b1930]"
-            >
-              {t(`filters.${key}`)}
-              <select
-                value={filters[key]}
-                onChange={(event) =>
-                  onChange({ ...filters, [key]: event.target.value })
-                }
-                className="mt-2 w-full rounded-lg border border-[#e5eaf0] bg-white px-3 py-3 text-sm outline-none focus:border-[#ff6b00]"
-              >
-                <option value="">
-                  {t("all")} ({pool.length})
-                </option>
-                {values.map((value) => {
-                  const count = pool.filter(
-                    (q) => String(q[key]) === value
-                  ).length;
-
-                  return (
-                    <option
-                      key={value}
-                      value={value}
-                      disabled={count === 0 && filters[key] !== value}
-                    >
-                      {key === "bosqich"
-                        ? t("stage", { number: value })
-                        : capitalize(value)}{" "}
-                      ({count})
-                    </option>
-                  );
-                })}
-              </select>
-            </label>
-          );
-        })}
-      </div>
-
-      <p className="mt-5 text-sm text-[#52627a]" aria-live="polite">
-        {size === 0
-          ? t("noQuestions")
-          : t("summary", {
-              count: size,
-              available,
-              minutes: Math.ceil((size * SECONDS_PER_QUESTION) / 60),
-              percent: PASS_PERCENT,
-            })}
-      </p>
-
-      <button
-        type="button"
-        disabled={size === 0}
-        onClick={onStart}
-        className={`mt-5 ${PRIMARY}`}
-      >
+      <button type="button" onClick={onStart} className={`mt-7 ${PRIMARY}`}>
         {t("start")}
       </button>
     </section>
@@ -378,12 +313,10 @@ function Result({
   test,
   answers,
   onRestart,
-  onSetup,
 }: {
   test: QuizQuestion[];
   answers: Answers;
   onRestart: () => void;
-  onSetup: () => void;
 }) {
   const t = useTranslations("QuizPage");
   const [onlyMistakes, setOnlyMistakes] = useState(true);
@@ -424,14 +357,13 @@ function Result({
           })}
         </p>
 
-        <div className="mt-6 flex flex-wrap gap-3">
-          <button type="button" onClick={onRestart} className={PRIMARY}>
-            {t("restart")}
-          </button>
-          <button type="button" onClick={onSetup} className={SECONDARY}>
-            {t("changeFilters")}
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={onRestart}
+          className={`mt-6 ${PRIMARY}`}
+        >
+          {t("restart")}
+        </button>
       </div>
 
       <label className="mt-6 flex items-center gap-2 text-sm text-[#0b1930]">

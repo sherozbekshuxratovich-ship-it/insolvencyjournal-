@@ -9,7 +9,6 @@ const BANK_FILE = path.join(process.cwd(), "content", "savollar_banki.json");
 const TEXT_FIELDS = [
   "id",
   "mavzu",
-  "qiyinlik",
   "savol",
   "togri_javob",
   "maslahat",
@@ -32,7 +31,6 @@ function validate(questions: QuizQuestion[]) {
         fail(`"${field}" maydoni bo‘sh`);
       }
     }
-    if (typeof question.bosqich !== "number") fail("bosqich noto‘g‘ri");
     if (seen.has(question.id)) fail("id takrorlangan");
     seen.add(question.id);
 
@@ -61,9 +59,7 @@ export function getQuestionBank(): QuizQuestion[] {
   // Sahifaga faqat kerakli maydonlar yuboriladi.
   return bank.savollar.map((question) => ({
     id: question.id,
-    bosqich: question.bosqich,
     mavzu: question.mavzu,
-    qiyinlik: question.qiyinlik,
     savol: question.savol,
     variantlar: question.variantlar,
     togri_javob: question.togri_javob,

@@ -7,9 +7,7 @@ export interface QuizOption {
 
 export interface QuizQuestion {
   id: string;
-  bosqich: number;
   mavzu: string;
-  qiyinlik: string;
   savol: string;
   variantlar: QuizOption[];
   togri_javob: string;
@@ -19,26 +17,10 @@ export interface QuizQuestion {
   asos_matn: string;
 }
 
-export const FILTER_KEYS = ["bosqich", "mavzu", "qiyinlik"] as const;
-export type FilterKey = (typeof FILTER_KEYS)[number];
-/** Bo‘sh qiymat — filtr tanlanmagan. */
-export type QuizFilters = Record<FilterKey, string>;
-
 /** Rasmiy imtihon shartlari: 50 savol, 1 soat, 70 foiz (VMQ 838, 4-ilova). */
 export const TEST_SIZE = 50;
 export const SECONDS_PER_QUESTION = 72;
 export const PASS_PERCENT = 70;
-
-export function filterQuestions(
-  questions: QuizQuestion[],
-  filters: QuizFilters
-): QuizQuestion[] {
-  return questions.filter((question) =>
-    FILTER_KEYS.every(
-      (key) => !filters[key] || String(question[key]) === filters[key]
-    )
-  );
-}
 
 export function shuffle<T>(items: readonly T[]): T[] {
   const result = [...items];
