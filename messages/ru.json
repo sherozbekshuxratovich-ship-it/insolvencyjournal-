@@ -161,11 +161,12 @@
     "failed": "{percent}% верно. Проходной порог: {pass}%.",
     "restart": "Новый тест",
     "changeFilters": "Изменить выбор",
-    "onlyMistakes": "Только ошибки и вопросы без ответа",
-    "noMistakes": "Все ответы верны!",
+    "onlyMistakes": "Только ошибки",
+    "noMistakes": "В ваших ответах нет ошибок!",
     "correctAnswer": "Правильный ответ",
     "yourAnswer": "Ваш ответ",
-    "notAnswered": "Ответ не дан."
+    "noAnswers": "Вы не ответили ни на один вопрос.",
+    "breakdown": "Дано ответов: {answered}. Верно: {correct}, ошибок: {wrong}."
   },
   "AboutPage": {
     "title": "О нас",

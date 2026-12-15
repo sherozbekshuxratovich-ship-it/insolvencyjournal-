@@ -161,11 +161,12 @@
     "failed": "{percent}% to‘g‘ri. O‘tish chegarasi {pass}%.",
     "restart": "Yangi test",
     "changeFilters": "Tanlovni o‘zgartirish",
-    "onlyMistakes": "Faqat xato va javobsiz savollar",
-    "noMistakes": "Barcha javoblar to‘g‘ri!",
+    "onlyMistakes": "Faqat xato javoblar",
+    "noMistakes": "Javob bergan savollaringizda xato yo‘q!",
     "correctAnswer": "To‘g‘ri javob",
     "yourAnswer": "Sizning javobingiz",
-    "notAnswered": "Javob berilmagan."
+    "noAnswers": "Hech bir savolga javob berilmagan.",
+    "breakdown": "Javob berilgan: {answered}. To‘g‘ri: {correct}, xato: {wrong}."
   },
   "AboutPage": {
     "title": "Biz haqimizda",

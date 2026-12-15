@@ -390,12 +390,14 @@ function Result({
 
   const correct = countCorrect(test, answers);
   const passed = isPassed(correct, test.length);
-  const shown = test
+  // Javob berilmagan savollar natijada ko‘rsatilmaydi.
+  const answered = test
     .map((question, i) => ({ question, number: i + 1 }))
-    .filter(
-      ({ question }) =>
-        !onlyMistakes || answers[question.id] !== question.togri_javob
-    );
+    .filter(({ question }) => answers[question.id]);
+  const shown = answered.filter(
+    ({ question }) =>
+      !onlyMistakes || answers[question.id] !== question.togri_javob
+  );
 
   return (
     <section className="mt-8">
@@ -412,6 +414,13 @@ function Result({
           {t(passed ? "passed" : "failed", {
             percent: Math.floor((correct * 100) / test.length),
             pass: PASS_PERCENT,
+          })}
+        </p>
+        <p className="mt-2 text-sm text-[#52627a]">
+          {t("breakdown", {
+            answered: answered.length,
+            correct,
+            wrong: answered.length - correct,
           })}
         </p>
 
@@ -436,7 +445,9 @@ function Result({
       </label>
 
       {shown.length === 0 && (
-        <p className="mt-4 text-sm text-[#52627a]">{t("noMistakes")}</p>
+        <p className="mt-4 text-sm text-[#52627a]">
+          {t(answered.length === 0 ? "noAnswers" : "noMistakes")}
+        </p>
       )}
 
       <ol className="mt-4 space-y-4">
@@ -488,10 +499,6 @@ function Result({
                   );
                 })}
               </ul>
-
-              {!answer && (
-                <p className="mt-3 text-sm text-red-700">{t("notAnswered")}</p>
-              )}
 
               <div className="mt-4 border-t border-[#e5eaf0] pt-4 text-sm leading-relaxed text-[#0b1930]">
                 <p>{question.izoh}</p>

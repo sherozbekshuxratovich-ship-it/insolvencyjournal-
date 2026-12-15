@@ -161,11 +161,12 @@
     "failed": "{percent}% correct. The pass mark is {pass}%.",
     "restart": "New test",
     "changeFilters": "Change selection",
-    "onlyMistakes": "Only mistakes and unanswered questions",
-    "noMistakes": "All answers are correct!",
+    "onlyMistakes": "Only mistakes",
+    "noMistakes": "There are no mistakes in your answers!",
     "correctAnswer": "Correct answer",
     "yourAnswer": "Your answer",
-    "notAnswered": "Not answered."
+    "noAnswers": "You did not answer any questions.",
+    "breakdown": "Answered: {answered}. Correct: {correct}, mistakes: {wrong}."
   },
   "AboutPage": {
     "title": "About us",
