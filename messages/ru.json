@@ -92,18 +92,19 @@
   "LegislationPage": {
     "metaTitle": "Законодательство",
     "metaDescription": "Нормативно-правовые акты в сфере несостоятельности.",
-    "typesTitle": "Виды",
-    "searchPlaceholder": "Поиск по названию, номеру документа или ключевому слову",
     "notFound": "Документ не найден.",
-    "mainFile": "Основной файл",
+    "searchPlaceholder": "Поиск по номеру или названию",
+    "mainLaw": "Основной закон отрасли",
+    "readOnLex": "Читать на Lex.uz",
+    "downloadPdf": "Скачать PDF",
     "types": {
       "all": "Все",
-      "law": "Закон",
-      "presidential": "Акт Президента",
-      "cabinet": "Постановление КМ",
-      "ministry": "Акт министерства",
-      "agency": "Акт агентства",
-      "departmental": "Ведомственный акт"
+      "law": "Законы",
+      "presidential": "Акты Президента",
+      "cabinet": "Постановления Кабинета Министров",
+      "ministry": "Акты министерств",
+      "agency": "Акты агентств",
+      "departmental": "Ведомственные акты"
     }
   },
   "CourtPracticePage": {

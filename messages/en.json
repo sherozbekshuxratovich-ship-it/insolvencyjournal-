@@ -92,18 +92,19 @@
   "LegislationPage": {
     "metaTitle": "Legislation",
     "metaDescription": "Regulatory legal acts in the field of insolvency.",
-    "typesTitle": "Types",
-    "searchPlaceholder": "Search by document name, number or keyword",
     "notFound": "Document not found.",
-    "mainFile": "Main file",
+    "searchPlaceholder": "Search by number or title",
+    "mainLaw": "The main law of the field",
+    "readOnLex": "Read on Lex.uz",
+    "downloadPdf": "Download PDF",
     "types": {
       "all": "All",
-      "law": "Law",
-      "presidential": "Presidential act",
-      "cabinet": "Cabinet resolution",
-      "ministry": "Ministry act",
-      "agency": "Agency act",
-      "departmental": "Departmental act"
+      "law": "Laws",
+      "presidential": "Presidential acts",
+      "cabinet": "Cabinet of Ministers resolutions",
+      "ministry": "Ministry acts",
+      "agency": "Agency acts",
+      "departmental": "Departmental acts"
     }
   },
   "CourtPracticePage": {

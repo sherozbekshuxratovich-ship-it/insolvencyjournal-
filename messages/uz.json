@@ -92,18 +92,19 @@
   "LegislationPage": {
     "metaTitle": "Qonunchilik",
     "metaDescription": "To‘lovga qobiliyatsizlik sohasidagi normativ-huquqiy hujjatlar.",
-    "typesTitle": "Turlari",
-    "searchPlaceholder": "Hujjat nomi, raqami yoki kalit so‘z bo‘yicha qidirish",
     "notFound": "Hujjat topilmadi.",
-    "mainFile": "Asosiy fayl",
+    "searchPlaceholder": "Raqami yoki nomi bo‘yicha qidirish",
+    "mainLaw": "Sohaning asosiy qonuni",
+    "readOnLex": "Lex.uz’da o‘qish",
+    "downloadPdf": "PDF yuklab olish",
     "types": {
       "all": "Barchasi",
-      "law": "Qonun",
-      "presidential": "Prezident hujjati",
-      "cabinet": "VM qarori",
-      "ministry": "Vazirlik hujjati",
-      "agency": "Agentlik hujjati",
-      "departmental": "Idoraviy hujjat"
+      "law": "Qonunlar",
+      "presidential": "Prezident hujjatlari",
+      "cabinet": "Vazirlar Mahkamasi qarorlari",
+      "ministry": "Vazirlik hujjatlari",
+      "agency": "Agentlik hujjatlari",
+      "departmental": "Idoraviy hujjatlar"
     }
   },
   "CourtPracticePage": {
