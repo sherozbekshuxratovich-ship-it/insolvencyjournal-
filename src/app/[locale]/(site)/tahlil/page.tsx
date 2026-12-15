@@ -9,8 +9,6 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
-const CARD_KEYS = ["cases", "rehabilitated", "liquidated"] as const;
-
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "AnalyticsPage" });
@@ -38,13 +36,13 @@ export default async function AnalyticsPage({ params }: Props) {
       </p>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
-        {statCards.map((card, i) => (
+        {statCards.map((card) => (
           <div
-            key={CARD_KEYS[i] ?? card.label}
+            key={card.key}
             className="rounded-xl border border-slate-200 bg-white p-6"
           >
             <div className="text-sm text-slate-500">
-              {CARD_KEYS[i] ? t(`columns.${CARD_KEYS[i]}`) : card.label}
+              {t(`columns.${card.key}`)}
             </div>
             <div className="mt-3 text-3xl font-bold">{card.value}</div>
             <div className="mt-2 text-xs text-slate-400">

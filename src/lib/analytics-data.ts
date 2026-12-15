@@ -1,4 +1,5 @@
 export type StatCard = {
+  key: "cases" | "rehabilitated" | "liquidated";
   label: string;
   value: string;
   note: string;
@@ -14,9 +15,9 @@ export type YearRow = {
 export const ANALYTICS_UPDATED = "2026";
 
 export const statCards: StatCard[] = [
-  { label: "Jarayondagi ishlar", value: "7 283", note: "" },
-  { label: "Sog‘lomlashtirilgan", value: "346", note: "" },
-  { label: "Tugatilgan", value: "3 505", note: "" },
+  { key: "cases", label: "Jarayondagi ishlar", value: "7 283", note: "" },
+  { key: "rehabilitated", label: "Sog‘lomlashtirilgan", value: "346", note: "" },
+  { key: "liquidated", label: "Tugatilgan", value: "3 505", note: "" },
 ];
 
 export const yearRows: YearRow[] = [

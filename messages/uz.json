@@ -39,9 +39,12 @@
     "mainStats": "Asosiy statistika",
     "statsCaption": "{year}-yil, O‘zbekiston",
     "stats": {
-      "bankruptcy": "Bankrotlik ishlari",
-      "restructuring": "Restrukturizatsiya",
-      "investor": "Investor ishtiroki"
+      "bankruptcy": "Bankrotlik ishi",
+      "restructuring": "Qayta tashkil etish",
+      "investor": "Investor ishtiroki",
+      "cases": "Jarayondagi ishlar",
+      "rehabilitated": "Sog‘lomlashtirilgan",
+      "liquidated": "Tugatilgan"
     },
     "quick": {
       "legislation": { "title": "Qonunchilik", "desc": "120+ hujjat" },
@@ -59,11 +62,18 @@
     "empty": "Hozircha maqolalar yo‘q.",
     "readingTime": "{minutes} daqiqa o‘qish"
   },
+  "ArticlePage": {
+    "notFound": "Maqola topilmadi",
+    "backToList": "Maqolalar",
+    "readingTime": "{minutes} daqiqa o‘qish",
+    "author": "Muallif",
+    "allArticles": "Barcha maqolalar"
+  },
   "LegislationPage": {
     "metaTitle": "Qonunchilik",
     "metaDescription": "To‘lovga qobiliyatsizlik sohasidagi normativ-huquqiy hujjatlar.",
     "typesTitle": "Turlari",
-    "searchPlaceholder": "Hujjat nomi, raqami yoki kalit so'z bo'yicha qidirish",
+    "searchPlaceholder": "Hujjat nomi, raqami yoki kalit so‘z bo‘yicha qidirish",
     "notFound": "Hujjat topilmadi.",
     "mainFile": "Asosiy fayl",
     "types": {
