@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DeleteArticleButton } from "./DeleteArticleButton";
 import { LogoutButton } from "./LogoutButton";
 
 import { getAllArticles } from "@/lib/articles";
@@ -15,7 +16,6 @@ const menu = [
 
 export default function AdminPage() {
   const articles = getAllArticles();
-  const recentArticles = articles.slice(0, 8);
 
   const draftCount = articles.filter(
     (a) => (a as { status?: string }).status === "draft"
@@ -187,9 +187,9 @@ export default function AdminPage() {
               <div className="overflow-hidden rounded-xl border border-slate-200 bg-white">
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 p-6">
                   <div>
-                    <h3 className="font-bold">So‘nggi maqolalar</h3>
+                    <h3 className="font-bold">Maqolalar</h3>
                     <p className="mt-1 text-xs text-slate-400">
-                      Platformadagi oxirgi materiallar
+                      Platformadagi barcha materiallar
                     </p>
                   </div>
 
@@ -211,7 +211,7 @@ export default function AdminPage() {
                       </tr>
                     </thead>
                     <tbody>
-                      {recentArticles.map((article) => (
+                      {articles.map((article) => (
                         <tr
                           key={article.slug}
                           className="border-t border-slate-100"
@@ -237,6 +237,10 @@ export default function AdminPage() {
                             >
                               Tahrirlash
                             </Link>
+                            <DeleteArticleButton
+                              slug={article.slug}
+                              title={article.title}
+                            />
                           </td>
                         </tr>
                       ))}

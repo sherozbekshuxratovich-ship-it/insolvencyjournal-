@@ -14,6 +14,15 @@ function config() {
   return { token, repo, branch };
 }
 
+class GitHubError extends Error {
+  constructor(
+    readonly status: number,
+    message: string
+  ) {
+    super(message);
+  }
+}
+
 async function gh<T>(path: string, init?: RequestInit): Promise<T> {
   const { token, repo } = config();
 
@@ -31,7 +40,10 @@ async function gh<T>(path: string, init?: RequestInit): Promise<T> {
 
   if (!response.ok) {
     const text = await response.text().catch(() => "");
-    throw new Error(`GitHub xatosi (${response.status}): ${text.slice(0, 200)}`);
+    throw new GitHubError(
+      response.status,
+      `GitHub xatosi (${response.status}): ${text.slice(0, 200)}`
+    );
   }
 
   return (await response.json()) as T;
@@ -52,9 +64,29 @@ export async function createBlob(data: Buffer): Promise<string> {
 
 export type CommitFile =
   | { path: string; text: string }
-  | { path: string; blobSha: string };
+  | { path: string; blobSha: string }
+  | { path: string; remove: true };
 
-/** Bir nechta faylni BITTA commit bilan yozadi (bitta deploy ishga tushadi). */
+/** Papkadagi fayllar yo‘llari; papka yoki fayl topilmasa bo‘sh ro‘yxat. */
+export async function listFiles(path: string): Promise<string[]> {
+  const { branch } = config();
+
+  try {
+    const found = await gh<
+      { path: string; type: string } | { path: string; type: string }[]
+    >(`/contents/${path}?ref=${encodeURIComponent(branch)}`);
+
+    return [found]
+      .flat()
+      .filter((item) => item.type === "file")
+      .map((item) => item.path);
+  } catch (problem) {
+    if (problem instanceof GitHubError && problem.status === 404) return [];
+    throw problem;
+  }
+}
+
+/** Bir nechta faylni BITTA commit bilan yozadi yoki o‘chiradi (bitta deploy ishga tushadi). */
 export async function commitFiles(
   files: CommitFile[],
   message: string
@@ -84,7 +116,8 @@ export async function commitFiles(
               path: file.path,
               mode: "100644",
               type: "blob",
-              sha: file.blobSha,
+              // sha: null faylni o‘chiradi.
+              sha: "remove" in file ? null : file.blobSha,
             }
       ),
     }),

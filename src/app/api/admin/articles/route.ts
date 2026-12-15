@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 import { CATEGORIES, countReadingMinutes } from "@/lib/article-types";
-import { commitFiles, type CommitFile } from "@/lib/github";
+import { commitFiles, listFiles, type CommitFile } from "@/lib/github";
 
 interface Body {
   slug?: unknown;
@@ -102,6 +102,46 @@ export async function POST(request: Request) {
       {
         error:
           problem instanceof Error ? problem.message : "Saqlashda xatolik.",
+      },
+      { status: 500 }
+    );
+  }
+}
+
+export async function DELETE(request: Request) {
+  const body = (await request.json().catch(() => null)) as {
+    slug?: unknown;
+  } | null;
+  const slug = str(body?.slug);
+
+  if (!SLUG.test(slug) || slug.length > 100) {
+    return NextResponse.json({ error: "Slug noto‘g‘ri." }, { status: 400 });
+  }
+
+  try {
+    const [article, images] = await Promise.all([
+      listFiles(`content/articles/${slug}.json`),
+      listFiles(`public/articles/${slug}`),
+    ]);
+
+    if (article.length === 0) {
+      return NextResponse.json(
+        { error: "Maqola topilmadi yoki allaqachon o‘chirilgan." },
+        { status: 404 }
+      );
+    }
+
+    await commitFiles(
+      [...article, ...images].map((path) => ({ path, remove: true as const })),
+      `Maqola o‘chirildi: ${slug}`
+    );
+
+    return NextResponse.json({ ok: true });
+  } catch (problem) {
+    return NextResponse.json(
+      {
+        error:
+          problem instanceof Error ? problem.message : "O‘chirishda xatolik.",
       },
       { status: 500 }
     );
