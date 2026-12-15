@@ -63,6 +63,7 @@
     "readingTime": "{minutes} мин чтения"
   },
   "ArticlePage": {
+    "uzbekOnly": "Текст статьи доступен только на узбекском языке.",
     "notFound": "Статья не найдена",
     "backToList": "Статьи",
     "readingTime": "{minutes} мин чтения",

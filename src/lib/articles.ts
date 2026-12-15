@@ -62,6 +62,16 @@ export function getGeneralArticles() {
   );
 }
 
+/** Maqola matni haqiqatda mavjud bo‘lgan tillar; o‘zbekcha doim bor. */
+export function getArticleLocales(article: Article): ("uz" | "ru" | "en")[] {
+  return [
+    "uz",
+    ...(["en", "ru"] as const).filter(
+      (locale) => article.translations?.[locale]?.content
+    ),
+  ];
+}
+
 export function localizeArticle(article: Article, locale: string): Article {
   if (locale !== "ru" && locale !== "en") {
     return article;

@@ -63,6 +63,7 @@
     "readingTime": "{minutes} daqiqa o‘qish"
   },
   "ArticlePage": {
+    "uzbekOnly": "Maqola matni o‘zbek tilida.",
     "notFound": "Maqola topilmadi",
     "backToList": "Maqolalar",
     "readingTime": "{minutes} daqiqa o‘qish",

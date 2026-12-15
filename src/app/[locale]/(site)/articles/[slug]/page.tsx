@@ -7,6 +7,7 @@ import { routing } from "@/i18n/routing";
 import {
   getArticleBySlug,
   getAllArticles,
+  getArticleLocales,
   localizeArticle,
 } from "@/lib/articles";
 import { localizeCategory } from "@/lib/article-types";
@@ -50,6 +51,7 @@ export default async function ArticlePage({ params }: PageProps) {
   }
 
   const article = localizeArticle(found, locale);
+  const translated = getArticleLocales(found).some((l) => l === locale);
 
   return (
     <article className="bg-white">
@@ -89,6 +91,17 @@ export default async function ArticlePage({ params }: PageProps) {
         </div>
       </header>
 
+      {!translated && (
+        <div className="mx-auto max-w-4xl px-5 pt-8">
+          <p
+            role="note"
+            className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900"
+          >
+            {t("uzbekOnly")}
+          </p>
+        </div>
+      )}
+
       {/* COVER */}
       <div className="mx-auto max-w-4xl px-5 pt-10">
         <div className="relative aspect-[16/9] overflow-hidden border border-[#d9d4ca]">
@@ -106,6 +119,7 @@ export default async function ArticlePage({ params }: PageProps) {
       <div className="mx-auto max-w-3xl px-5 py-12">
         <div
           className="article-body"
+          lang={translated ? undefined : "uz"}
           dangerouslySetInnerHTML={{ __html: article.content }}
         />
 

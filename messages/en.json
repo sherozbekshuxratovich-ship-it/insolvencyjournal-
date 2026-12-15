@@ -63,6 +63,7 @@
     "readingTime": "{minutes} min read"
   },
   "ArticlePage": {
+    "uzbekOnly": "This article is available in Uzbek only.",
     "notFound": "Article not found",
     "backToList": "Articles",
     "readingTime": "{minutes} min read",
