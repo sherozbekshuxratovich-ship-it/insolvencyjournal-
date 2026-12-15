@@ -47,8 +47,8 @@
       "liquidated": "Liquidated"
     },
     "quick": {
-      "legislation": { "title": "Legislation", "desc": "120+ documents" },
-      "courtPractice": { "title": "Court practice", "desc": "85+ cases" },
+      "legislation": { "title": "Legislation", "desc": "Laws and resolutions" },
+      "courtPractice": { "title": "Court practice", "desc": "Court decisions and analysis" },
       "analysis": { "title": "Analysis and statistics", "desc": "Data and analysis" },
       "education": { "title": "Education", "desc": "Courses and materials" },
       "articles": { "title": "Articles", "desc": "Expert opinions" },
@@ -68,6 +68,25 @@
     "readingTime": "{minutes} min read",
     "author": "Author",
     "allArticles": "All articles"
+  },
+  "ContactPage": {
+    "title": "Contact",
+    "subtitle": "Send us your feedback, suggestions or questions.",
+    "form": {
+      "name": "Your name",
+      "email": "Your email",
+      "subject": "Subject (optional)",
+      "message": "Your feedback or question...",
+      "submit": "Send",
+      "sending": "Sending...",
+      "success": "Thank you! Your message has been sent."
+    },
+    "errors": {
+      "name": "Please enter a valid name.",
+      "email": "Invalid email address.",
+      "message": "The message must be between 10 and 5000 characters.",
+      "generic": "Could not send the message. Please try again later."
+    }
   },
   "LegislationPage": {
     "metaTitle": "Legislation",

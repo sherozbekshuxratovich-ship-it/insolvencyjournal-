@@ -6,8 +6,8 @@ import { Link } from "@/i18n/navigation";
 import {
   getArticlesByCategory,
   localizeArticle,
-  localizeCategory,
 } from "@/lib/articles";
+import { localizeCategory } from "@/lib/article-types";
 import { formatDate } from "@/lib/format";
 
 type Props = {
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "NewsPage" });
 
   return {
-    title: `${t("title")} · Insolvency Journal`,
+    title: t("title"),
   };
 }
 

@@ -25,17 +25,3 @@ export const yearRows: YearRow[] = [
   { year: "2025", cases: "—", rehabilitated: "—", liquidated: "—" },
   { year: "2026", cases: "7 283", rehabilitated: "346", liquidated: "3 505" },
 ];
-
-export type HomeStat = {
-  key: "bankruptcy" | "restructuring" | "investor";
-  value: string;
-  label: string;
-};
-
-export const homeStats: HomeStat[] = [
-  { key: "bankruptcy", value: "—", label: "Bankrotlik ishi" },
-  { key: "restructuring", value: "—", label: "Qayta tashkil etish" },
-  { key: "investor", value: "—", label: "Investor ishtiroki" },
-];
-
-export const homeStatsCaption = "2026 yil, O‘zbekiston";

@@ -47,8 +47,8 @@
       "liquidated": "Tugatilgan"
     },
     "quick": {
-      "legislation": { "title": "Qonunchilik", "desc": "120+ hujjat" },
-      "courtPractice": { "title": "Sud amaliyoti", "desc": "85+ ish" },
+      "legislation": { "title": "Qonunchilik", "desc": "Qonunlar va qarorlar" },
+      "courtPractice": { "title": "Sud amaliyoti", "desc": "Sud qarorlari va tahlil" },
       "analysis": { "title": "Tahlil va statistika", "desc": "Ma’lumotlar va tahlil" },
       "education": { "title": "Ta’lim", "desc": "Kurslar va materiallar" },
       "articles": { "title": "Maqolalar", "desc": "Ekspert fikrlari" },
@@ -68,6 +68,25 @@
     "readingTime": "{minutes} daqiqa o‘qish",
     "author": "Muallif",
     "allArticles": "Barcha maqolalar"
+  },
+  "ContactPage": {
+    "title": "Aloqa",
+    "subtitle": "Fikr-mulohaza, taklif yoki savollaringizni yuboring.",
+    "form": {
+      "name": "Ismingiz",
+      "email": "Email manzilingiz",
+      "subject": "Mavzu (ixtiyoriy)",
+      "message": "Fikr-mulohazangiz yoki savolingiz...",
+      "submit": "Yuborish",
+      "sending": "Yuborilmoqda...",
+      "success": "Rahmat! Arizangiz yuborildi."
+    },
+    "errors": {
+      "name": "Ismni to‘g‘ri kiriting.",
+      "email": "Email noto‘g‘ri.",
+      "message": "Xabar 10 dan 5000 belgigacha bo‘lishi kerak.",
+      "generic": "Yuborib bo‘lmadi. Keyinroq qayta urinib ko‘ring."
+    }
   },
   "LegislationPage": {
     "metaTitle": "Qonunchilik",

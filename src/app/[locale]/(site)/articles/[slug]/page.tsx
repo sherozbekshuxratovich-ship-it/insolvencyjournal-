@@ -9,6 +9,7 @@ import {
   getAllArticles,
   localizeArticle,
 } from "@/lib/articles";
+import { localizeCategory } from "@/lib/article-types";
 import { formatDate } from "@/lib/format";
 
 interface PageProps {
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: PageProps) {
 
   return {
     title: article
-      ? `${article.title} · Insolvency Journal`
+      ? article.title
       : t("notFound"),
     description: article?.subtitle,
   };
@@ -63,7 +64,7 @@ export default async function ArticlePage({ params }: PageProps) {
           </Link>
 
           <span className="mt-6 block text-[11px] font-bold uppercase tracking-wider text-[#c49a5a]">
-            {article.category}
+            {localizeCategory(article.category, locale)}
           </span>
 
           <h1 className="mt-4 max-w-3xl font-[family-name:var(--font-serif)] text-3xl font-bold leading-tight md:text-5xl">

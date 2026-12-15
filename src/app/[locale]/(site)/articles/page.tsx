@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { formatDate } from "@/lib/format";
 import { getGeneralArticles, localizeArticle } from "@/lib/articles";
+import { localizeCategory } from "@/lib/article-types";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "ArticlesPage" });
 
   return {
-    title: `${t("title")} · Insolvency Journal`,
+    title: t("title"),
   };
 }
 
@@ -62,7 +63,7 @@ export default async function ArticlesPage({ params }: Props) {
 
               <div className="flex flex-1 flex-col p-6">
                 <span className="text-[11px] font-bold uppercase tracking-wider text-[#99743c]">
-                  {article.category}
+                  {localizeCategory(article.category, locale)}
                 </span>
 
                 <h2 className="mt-3 font-[family-name:var(--font-serif)] text-xl font-bold leading-snug text-[#10243b] transition group-hover:text-[#99743c]">

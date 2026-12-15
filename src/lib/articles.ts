@@ -81,15 +81,3 @@ export function localizeArticle(article: Article, locale: string): Article {
     content: tr.content || article.content,
   };
 }
-const CATEGORY_LABELS: Record<string, { ru: string; en: string }> = {
-  Yangiliklar: { ru: "Новости", en: "News" },
-  "Ekspert tahlili": { ru: "Экспертный анализ", en: "Expert analysis" },
-};
-
-export function localizeCategory(category: string, locale: string): string {
-  if (locale !== "ru" && locale !== "en") {
-    return category;
-  }
-
-  return CATEGORY_LABELS[category]?.[locale] ?? category;
-}

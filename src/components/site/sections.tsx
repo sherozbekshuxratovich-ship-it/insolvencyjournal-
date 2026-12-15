@@ -6,26 +6,24 @@ import {
   BarChart3,
   GraduationCap,
   FileText,
-  FolderOpen,
-  Landmark,
+  Scale,
   RefreshCw,
-  Handshake,
+  Archive,
   Eye,
   User,
 } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
-import { ANALYTICS_UPDATED, homeStats } from "@/lib/analytics-data";
+import { ANALYTICS_UPDATED, statCards } from "@/lib/analytics-data";
 import type { Article } from "@/lib/articles";
 import { formatDate } from "@/lib/format";
 
 const QUICK_ACCESS = [
-  { icon: BookOpen, key: "legislation", href: "#" },
-  { icon: Gavel, key: "courtPractice", href: "#" },
+  { icon: BookOpen, key: "legislation", href: "/qonunchilik" },
+  { icon: Gavel, key: "courtPractice", href: "/sud-amaliyoti" },
   { icon: BarChart3, key: "analysis", href: "/tahlil" },
-  { icon: GraduationCap, key: "education", href: "#" },
+  { icon: GraduationCap, key: "education", href: "/talim" },
   { icon: FileText, key: "articles", href: "/articles" },
-  { icon: FolderOpen, key: "resources", href: "#" },
 ] as const;
 
 export function QuickAccess() {
@@ -33,7 +31,7 @@ export function QuickAccess() {
 
   return (
     <section className="mx-auto max-w-[1536px] px-4 py-8 md:px-8">
-      <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-6">
+      <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-5">
         {QUICK_ACCESS.map((item) => {
           const Icon = item.icon;
           return (
@@ -122,15 +120,15 @@ export function LatestArticles({ articles }: { articles: Article[] }) {
 }
 
 const ICONS = {
-  bankruptcy: Landmark,
-  restructuring: RefreshCw,
-  investor: Handshake,
+  cases: Scale,
+  rehabilitated: RefreshCw,
+  liquidated: Archive,
 } as const;
 
 export function StatisticsCard() {
   const t = useTranslations("Home");
 
-  const stats = homeStats.map((s) => ({
+  const stats = statCards.map((s) => ({
     ...s,
     icon: ICONS[s.key],
   }));

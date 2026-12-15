@@ -1,14 +1,30 @@
 import { Mail, Phone, Globe } from "lucide-react";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+
 import { ContactForm } from "@/components/site/contact-form";
 
-export const metadata = { title: "Aloqa | Insolvency Journal" };
+type Props = {
+  params: Promise<{ locale: string }>;
+};
 
-export default function AloqaPage() {
+export async function generateMetadata({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "ContactPage" });
+
+  return { title: t("title") };
+}
+
+export default async function AloqaPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  const t = await getTranslations({ locale, namespace: "ContactPage" });
+
   return (
     <div className="mx-auto max-w-[1000px] px-4 py-10 md:px-8">
-      <h1 className="text-3xl font-bold text-[#0b1930]">Aloqa</h1>
+      <h1 className="text-3xl font-bold text-[#0b1930]">{t("title")}</h1>
       <p className="mt-2 text-sm text-[#52627a]">
-        Fikr-mulohaza, taklif yoki savollaringizni yuboring.
+        {t("subtitle")}
       </p>
 
       <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1.5fr]">

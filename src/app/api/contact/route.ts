@@ -20,12 +20,12 @@ export async function POST(req: Request) {
   if (website) return NextResponse.json({ ok: true });
 
   if (name.length < 2 || name.length > 100)
-    return NextResponse.json({ error: "Ismni to‘g‘ri kiriting" }, { status: 400 });
+    return NextResponse.json({ error: "Ismni to‘g‘ri kiriting", code: "name" }, { status: 400 });
   if (!EMAIL_RE.test(email) || email.length > 200)
-    return NextResponse.json({ error: "Email noto‘g‘ri" }, { status: 400 });
+    return NextResponse.json({ error: "Email noto‘g‘ri", code: "email" }, { status: 400 });
   if (message.length < 10 || message.length > 5000)
     return NextResponse.json(
-      { error: "Xabar 10 dan 5000 belgigacha bo‘lishi kerak" },
+      { error: "Xabar 10 dan 5000 belgigacha bo‘lishi kerak", code: "message" },
       { status: 400 }
     );
 

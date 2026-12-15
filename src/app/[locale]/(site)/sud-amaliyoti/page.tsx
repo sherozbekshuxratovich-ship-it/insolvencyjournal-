@@ -9,7 +9,7 @@ export async function generateMetadata({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "CourtPracticePage" });
 
   return {
-    title: `${t("title")} | Insolvency Journal`,
+    title: t("title"),
   };
 }
 

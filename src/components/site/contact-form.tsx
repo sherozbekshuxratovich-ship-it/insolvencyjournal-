@@ -1,15 +1,19 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
+
+const FIELD_ERRORS = ["name", "email", "message"] as const;
+type ErrorKey = (typeof FIELD_ERRORS)[number] | "generic";
 
 export function ContactForm() {
+  const t = useTranslations("ContactPage");
   const [status, setStatus] = useState<"idle" | "loading" | "ok" | "error">("idle");
-  const [error, setError] = useState("");
+  const [error, setError] = useState<ErrorKey>("generic");
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setStatus("loading");
-    setError("");
 
     const form = e.currentTarget;
     const data = Object.fromEntries(new FormData(form).entries());
@@ -20,13 +24,17 @@ export function ContactForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
       });
-      const json = await res.json();
-      if (!res.ok) throw new Error(json.error || "Xatolik");
+      if (!res.ok) {
+        const json = (await res.json().catch(() => ({}))) as { code?: string };
+        setError(FIELD_ERRORS.find((key) => key === json.code) ?? "generic");
+        setStatus("error");
+        return;
+      }
       setStatus("ok");
       form.reset();
-    } catch (err) {
+    } catch {
+      setError("generic");
       setStatus("error");
-      setError(err instanceof Error ? err.message : "Xatolik");
     }
   }
 
@@ -45,23 +53,23 @@ export function ContactForm() {
       />
 
       <div className="grid gap-4 md:grid-cols-2">
-        <input name="name" required placeholder="Ismingiz" className={input} />
+        <input name="name" required placeholder={t("form.name")} className={input} />
         <input
           name="email"
           type="email"
           required
-          placeholder="Email manzilingiz"
+          placeholder={t("form.email")}
           className={input}
         />
       </div>
 
-      <input name="subject" placeholder="Mavzu (ixtiyoriy)" className={input} />
+      <input name="subject" placeholder={t("form.subject")} className={input} />
 
       <textarea
         name="message"
         required
         rows={6}
-        placeholder="Fikr-mulohazangiz yoki savolingiz..."
+        placeholder={t("form.message")}
         className={input}
       />
 
@@ -70,13 +78,13 @@ export function ContactForm() {
         disabled={status === "loading"}
         className="rounded-lg bg-[#ff6b00] px-6 py-3 text-sm font-semibold text-white hover:bg-[#e55f00] disabled:opacity-60"
       >
-        {status === "loading" ? "Yuborilmoqda..." : "Yuborish"}
+        {status === "loading" ? t("form.sending") : t("form.submit")}
       </button>
 
       {status === "ok" && (
-        <p className="text-sm text-green-600">Rahmat! Arizangiz yuborildi.</p>
+        <p className="text-sm text-green-600">{t("form.success")}</p>
       )}
-      {status === "error" && <p className="text-sm text-red-600">{error}</p>}
+      {status === "error" && <p className="text-sm text-red-600">{t(`errors.${error}`)}</p>}
     </form>
   );
 }

@@ -7,6 +7,7 @@ import { Calendar, ChevronLeft, ChevronRight, Clock } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 import type { Article } from "@/lib/articles";
+import { localizeCategory } from "@/lib/article-types";
 import { formatDate } from "@/lib/format";
 
 export function HeroSection({ articles }: { articles: Article[] }) {
@@ -44,7 +45,7 @@ export function HeroSection({ articles }: { articles: Article[] }) {
 
           <div className="absolute bottom-0 left-0 p-5 md:p-7">
             <span className="inline-block rounded-md bg-[#ff6b00] px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white">
-              {article.category}
+              {localizeCategory(article.category, locale)}
             </span>
 
             <Link href={`/articles/${article.slug}`}>

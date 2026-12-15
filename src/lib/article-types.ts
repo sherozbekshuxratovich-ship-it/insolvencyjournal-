@@ -9,6 +9,26 @@ export const CATEGORIES = [
 
 export type Category = (typeof CATEGORIES)[number];
 
+const CATEGORY_LABELS: Record<Category, { ru: string; en: string }> = {
+  Qonunchilik: { ru: "Законодательство", en: "Legislation" },
+  "Sud amaliyoti": { ru: "Судебная практика", en: "Court practice" },
+  "Ekspert tahlili": { ru: "Экспертный анализ", en: "Expert analysis" },
+  "Moliyaviy sog‘lomlashtirish": {
+    ru: "Финансовое оздоровление",
+    en: "Financial rehabilitation",
+  },
+  Yangiliklar: { ru: "Новости", en: "News" },
+  "Ta’lim": { ru: "Обучение", en: "Education" },
+};
+
+export function localizeCategory(category: string, locale: string): string {
+  if (locale !== "ru" && locale !== "en") {
+    return category;
+  }
+
+  return CATEGORY_LABELS[category as Category]?.[locale] ?? category;
+}
+
 export type ArticleStatus = "draft" | "published";
 
 export interface ArticleMeta {

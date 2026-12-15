@@ -28,7 +28,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "EducationPage" });
 
   return {
-    title: `${t("title")} | Insolvency Journal`,
+    title: t("title"),
   };
 }
 

@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "AboutPage" });
 
   return {
-    title: `${t("title")} | Insolvency Journal`,
+    title: t("title"),
   };
 }
 
