@@ -30,16 +30,6 @@ export default async function AloqaPage({ params }: Props) {
       <div className="mt-8 rounded-2xl border border-[#e5eaf0] bg-white p-5 md:p-8">
         <ContactForm />
       </div>
-
-      <p className="mt-6 text-sm text-[#52627a]">
-        {t("orEmail")}{" "}
-        <a
-          href="mailto:insolvencyjournal.uz@gmail.com"
-          className="font-semibold text-[#0b1930] hover:text-[#ff6b00]"
-        >
-          insolvencyjournal.uz@gmail.com
-        </a>
-      </p>
     </div>
   );
 }

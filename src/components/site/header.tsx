@@ -189,12 +189,9 @@ export function Footer() {
             {t("contact")}
           </div>
           <div className="mt-4 flex flex-col gap-2 text-sm">
-            <a href="mailto:insolvencyjournal.uz@gmail.com" className="hover:text-white">
-              insolvencyjournal.uz@gmail.com
-            </a>
             <Link
               href="/aloqa"
-              className="mt-2 inline-block w-fit rounded-lg bg-[#ff6b00] px-4 py-2 font-semibold text-white hover:bg-[#e55f00]"
+              className="inline-block w-fit rounded-lg bg-[#ff6b00] px-4 py-2 font-semibold text-white hover:bg-[#e55f00]"
             >
               {t("feedback")}
             </Link>

@@ -73,7 +73,6 @@
   "ContactPage": {
     "title": "Biz bilan bog‘laning",
     "subtitle": "Savol, taklif yoki fikringizni yozib qoldiring. Siz bilan o‘zimiz bog‘lanamiz.",
-    "orEmail": "Yoki elektron pochtaga yozing:",
     "form": {
       "name": "Ismingiz",
       "phone": "Telefon raqamingiz",
