@@ -192,9 +192,6 @@ export function Footer() {
             <a href="mailto:insolvencyjournal.uz@gmail.com" className="hover:text-white">
               insolvencyjournal.uz@gmail.com
             </a>
-            <a href="tel:+998975029007" className="hover:text-white">
-              +998 97 502 90 07
-            </a>
             <Link
               href="/aloqa"
               className="mt-2 inline-block w-fit rounded-lg bg-[#ff6b00] px-4 py-2 font-semibold text-white hover:bg-[#e55f00]"

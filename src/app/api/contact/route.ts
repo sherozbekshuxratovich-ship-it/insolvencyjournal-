@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+/** Raqam, bo‘shliq, qavs va chiziqcha; jami 7–15 ta raqam. */
+const PHONE_RE = /^\+?(?:[\s()-]*\d){7,15}[\s()-]*$/;
 
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
@@ -12,6 +14,7 @@ export async function POST(req: Request) {
   }
 
   const name = String(body.name ?? "").trim();
+  const phone = String(body.phone ?? "").trim();
   const email = String(body.email ?? "").trim();
   const subject = String(body.subject ?? "").trim();
   const message = String(body.message ?? "").trim();
@@ -21,8 +24,12 @@ export async function POST(req: Request) {
 
   if (name.length < 2 || name.length > 100)
     return NextResponse.json({ error: "Ismni to‘g‘ri kiriting", code: "name" }, { status: 400 });
+  if (phone.length > 30 || !PHONE_RE.test(phone))
+    return NextResponse.json({ error: "Telefon raqami noto‘g‘ri", code: "phone" }, { status: 400 });
   if (!EMAIL_RE.test(email) || email.length > 200)
     return NextResponse.json({ error: "Email noto‘g‘ri", code: "email" }, { status: 400 });
+  if (!subject || subject.length > 200)
+    return NextResponse.json({ error: "Mavzuni kiriting", code: "subject" }, { status: 400 });
   if (message.length < 10 || message.length > 5000)
     return NextResponse.json(
       { error: "Xabar 10 dan 5000 belgigacha bo‘lishi kerak", code: "message" },
@@ -49,8 +56,8 @@ export async function POST(req: Request) {
       from: `"Insolvency Journal sayti" <${user}>`,
       to,
       replyTo: `"${name.replace(/"/g, "")}" <${email}>`,
-      subject: `Sayt arizasi: ${subject || "Mavzusiz"}`,
-      text: `Ism: ${name}\nEmail: ${email}\nMavzu: ${subject || "-"}\n\n${message}`,
+      subject: `Sayt arizasi: ${subject}`,
+      text: `Ism: ${name}\nTelefon: ${phone}\nEmail: ${email}\nMavzu: ${subject}\n\n${message}`,
     });
     return NextResponse.json({ ok: true });
   } catch (e) {

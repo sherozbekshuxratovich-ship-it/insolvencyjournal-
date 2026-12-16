@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 
-const FIELD_ERRORS = ["name", "email", "message"] as const;
+const FIELD_ERRORS = ["name", "phone", "email", "subject", "message"] as const;
 type ErrorKey = (typeof FIELD_ERRORS)[number] | "generic";
 
 export function ContactForm() {
@@ -39,10 +39,11 @@ export function ContactForm() {
   }
 
   const input =
-    "w-full rounded-lg border border-[#e5eaf0] bg-white px-4 py-3 text-sm text-[#0b1930] outline-none focus:border-[#ff6b00]";
+    "w-full rounded-lg border border-[#d5dde7] bg-white px-4 py-3 text-base font-normal text-[#0b1930] outline-none focus:border-[#ff6b00] md:text-sm";
+  const label = "flex flex-col gap-2 text-sm font-semibold text-[#0b1930]";
 
   return (
-    <form onSubmit={onSubmit} className="space-y-4">
+    <form onSubmit={onSubmit} className="space-y-5">
       <input
         type="text"
         name="website"
@@ -52,26 +53,60 @@ export function ContactForm() {
         aria-hidden
       />
 
-      <div className="grid gap-4 md:grid-cols-2">
-        <input name="name" required placeholder={t("form.name")} className={input} />
+      <label className={label}>
+        <span>{t("form.name")}</span>
         <input
-          name="email"
-          type="email"
+          name="name"
           required
-          placeholder={t("form.email")}
+          minLength={2}
+          maxLength={100}
+          autoComplete="name"
           className={input}
         />
+      </label>
+
+      <div className="grid gap-5 md:grid-cols-2">
+        <label className={label}>
+          <span>{t("form.phone")}</span>
+          <input
+            name="phone"
+            type="tel"
+            required
+            maxLength={30}
+            autoComplete="tel"
+            placeholder="+998"
+            className={input}
+          />
+        </label>
+        <label className={label}>
+          <span>{t("form.email")}</span>
+          <input
+            name="email"
+            type="email"
+            required
+            maxLength={200}
+            autoComplete="email"
+            className={input}
+          />
+        </label>
       </div>
 
-      <input name="subject" placeholder={t("form.subject")} className={input} />
+      <label className={label}>
+        <span>{t("form.subject")}</span>
+        <input name="subject" required maxLength={200} className={input} />
+      </label>
 
-      <textarea
-        name="message"
-        required
-        rows={6}
-        placeholder={t("form.message")}
-        className={input}
-      />
+      <label className={label}>
+        <span>{t("form.message")}</span>
+        <textarea
+          name="message"
+          required
+          minLength={10}
+          maxLength={5000}
+          rows={6}
+          className={input}
+        />
+      </label>
 
       <button
         type="submit"
@@ -82,9 +117,9 @@ export function ContactForm() {
       </button>
 
       {status === "ok" && (
-        <p className="text-sm text-green-600">{t("form.success")}</p>
+        <p role="status" className="text-sm text-green-700">{t("form.success")}</p>
       )}
-      {status === "error" && <p className="text-sm text-red-600">{t(`errors.${error}`)}</p>}
+      {status === "error" && <p role="alert" className="text-sm text-red-600">{t(`errors.${error}`)}</p>}
     </form>
   );
 }

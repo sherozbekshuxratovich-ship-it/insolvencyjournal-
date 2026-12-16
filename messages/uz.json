@@ -18,8 +18,8 @@
   "Footer": {
     "tagline": "To‘lovga qobiliyatsizlik, restrukturizatsiya va bankrotlik bo‘yicha professional jurnal.",
     "sections": "Bo‘limlar",
-    "contact": "Aloqa",
-    "feedback": "Fikr bildirish",
+    "contact": "Biz bilan bog‘laning",
+    "feedback": "Xabar yuborish",
     "rights": "© 2026 Insolvency Journal. Barcha huquqlar himoyalangan."
   },
   "Hero": {
@@ -71,20 +71,24 @@
     "allArticles": "Barcha maqolalar"
   },
   "ContactPage": {
-    "title": "Aloqa",
-    "subtitle": "Fikr-mulohaza, taklif yoki savollaringizni yuboring.",
+    "title": "Biz bilan bog‘laning",
+    "subtitle": "Savol, taklif yoki fikringizni yozib qoldiring. Siz bilan o‘zimiz bog‘lanamiz.",
+    "orEmail": "Yoki elektron pochtaga yozing:",
     "form": {
       "name": "Ismingiz",
-      "email": "Email manzilingiz",
-      "subject": "Mavzu (ixtiyoriy)",
-      "message": "Fikr-mulohazangiz yoki savolingiz...",
-      "submit": "Yuborish",
+      "phone": "Telefon raqamingiz",
+      "email": "Elektron pochtangiz",
+      "subject": "Mavzu",
+      "message": "Xabaringiz",
+      "submit": "Xabar yuborish",
       "sending": "Yuborilmoqda...",
-      "success": "Rahmat! Arizangiz yuborildi."
+      "success": "Rahmat! Xabaringiz yuborildi."
     },
     "errors": {
       "name": "Ismni to‘g‘ri kiriting.",
-      "email": "Email noto‘g‘ri.",
+      "phone": "Telefon raqamini to‘g‘ri kiriting, masalan: +998 90 123 45 67.",
+      "email": "Elektron pochta manzili noto‘g‘ri.",
+      "subject": "Mavzuni kiriting (200 belgigacha).",
       "message": "Xabar 10 dan 5000 belgigacha bo‘lishi kerak.",
       "generic": "Yuborib bo‘lmadi. Keyinroq qayta urinib ko‘ring."
     }

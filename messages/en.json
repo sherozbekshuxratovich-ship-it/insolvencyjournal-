@@ -18,8 +18,8 @@
   "Footer": {
     "tagline": "A professional journal on insolvency, restructuring and bankruptcy.",
     "sections": "Sections",
-    "contact": "Contact",
-    "feedback": "Feedback",
+    "contact": "Contact us",
+    "feedback": "Send a message",
     "rights": "© 2026 Insolvency Journal. All rights reserved."
   },
   "Hero": {
@@ -71,20 +71,24 @@
     "allArticles": "All articles"
   },
   "ContactPage": {
-    "title": "Contact",
-    "subtitle": "Send us your feedback, suggestions or questions.",
+    "title": "Contact us",
+    "subtitle": "Leave your question, suggestion or feedback. We will get back to you.",
+    "orEmail": "Or write to us by email:",
     "form": {
       "name": "Your name",
+      "phone": "Your phone number",
       "email": "Your email",
-      "subject": "Subject (optional)",
-      "message": "Your feedback or question...",
-      "submit": "Send",
+      "subject": "Subject",
+      "message": "Your message",
+      "submit": "Send message",
       "sending": "Sending...",
       "success": "Thank you! Your message has been sent."
     },
     "errors": {
       "name": "Please enter a valid name.",
+      "phone": "Please enter a valid phone number, for example: +998 90 123 45 67.",
       "email": "Invalid email address.",
+      "subject": "Please enter a subject (up to 200 characters).",
       "message": "The message must be between 10 and 5000 characters.",
       "generic": "Could not send the message. Please try again later."
     }
