@@ -237,7 +237,7 @@
     "title": "Analysis and statistics",
     "subtitle": "Data updated as of {year}.",
     "cardNote": { "date": "as of {date}" },
-    "source": "Source: Insolvency Cases Agency portal (portal.insolvency.uz), as of December 12, 2026",
+    "source": "Source: Insolvency Cases Agency portal (platforma.insolvency.uz), as of December 12, 2026",
     "expertAnalyses": "Expert analyses",
     "empty": "No expert analyses yet.",
     "columns": {
