@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 
 import { Link, usePathname, useRouter } from "@/i18n/navigation";
+import { InstagramLink } from "@/components/site/instagram-link";
 import { routing } from "@/i18n/routing";
 
 const NAV = [
@@ -195,6 +196,7 @@ export function Footer() {
             >
               {t("feedback")}
             </Link>
+            <InstagramLink className="mt-3 hover:text-white" />
           </div>
         </div>
       </div>
