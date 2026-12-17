@@ -1,7 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { ContactForm } from "@/components/site/contact-form";
-import { InstagramLink } from "@/components/site/instagram-link";
+import { SocialLinks } from "@/components/site/social-links";
 import { getAlternates } from "@/lib/seo";
 
 type Props = {
@@ -32,7 +32,10 @@ export default async function AloqaPage({ params }: Props) {
         <ContactForm />
       </div>
 
-      <InstagramLink className="mt-6 text-sm font-semibold text-[#0b1930] hover:text-[#ff6b00]" />
+      <SocialLinks
+        className="mt-6 text-sm font-semibold text-[#0b1930]"
+        linkClassName="hover:text-[#ff6b00]"
+      />
     </div>
   );
 }
