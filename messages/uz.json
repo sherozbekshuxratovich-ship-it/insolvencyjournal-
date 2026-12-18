@@ -59,10 +59,9 @@
   "ArticlePage": {
     "uzbekOnly": "Maqola matni o‘zbek tilida.",
     "notFound": "Maqola topilmadi",
-    "backToList": "Maqolalar",
     "readingTime": "{minutes} daqiqa o‘qish",
     "author": "Muallif",
-    "allArticles": "Barcha maqolalar"
+    "more": "Boshqa materiallar"
   },
   "ContactPage": {
     "title": "Biz bilan bog‘laning",

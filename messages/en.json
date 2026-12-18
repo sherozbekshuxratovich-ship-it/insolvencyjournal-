@@ -59,10 +59,9 @@
   "ArticlePage": {
     "uzbekOnly": "This article is available in Uzbek only.",
     "notFound": "Article not found",
-    "backToList": "Articles",
     "readingTime": "{minutes} min read",
     "author": "Author",
-    "allArticles": "All articles"
+    "more": "More to read"
   },
   "ContactPage": {
     "title": "Contact us",
