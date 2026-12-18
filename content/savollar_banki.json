@@ -1402,7 +1402,7 @@
     {
       "id": "SB-046",
       "bosqich": 1,
-      "mavzu": "Sudgacha sanatsiya",
+      "mavzu": "Jismoniy shaxslar",
       "qiyinlik": "oson",
       "savol": "Jismoniy shaxsning ishida qaysi tartib-taomil qoʻllanilishi mumkin?",
       "variantlar": [
@@ -1433,7 +1433,7 @@
     {
       "id": "SB-047",
       "bosqich": 1,
-      "mavzu": "Sudgacha sanatsiya",
+      "mavzu": "YTT",
       "qiyinlik": "oson",
       "savol": "Yakka tartibdagi tadbirkorning ishida qaysi tartib-taomil qoʻllaniladi?",
       "variantlar": [
@@ -1621,7 +1621,7 @@
       "bosqich": 2,
       "mavzu": "Kreditorlar",
       "qiyinlik": "oʻrta",
-      "savol": "Sud arizani ish yuritishga qabul qildi. Bank qarzdor rahbaridan faqat oʻzining qarzini toʻlashni talab qilmoqda. Bu toʻgʻrimi?",
+      "savol": "Sud korxona boʻyicha toʻlovga qobiliyatsizlik arizasini ish yuritishga qabul qildi. Shundan keyin bank korxona rahbaridan faqat bankdan olingan kreditni qaytarishni talab qildi. Bu toʻgʻrimi?",
       "variantlar": [
         {
           "id": "a",
@@ -1681,7 +1681,7 @@
     {
       "id": "SB-055",
       "bosqich": 2,
-      "mavzu": "Kreditorlar",
+      "mavzu": "Sud boshqaruvchisi",
       "qiyinlik": "qiyin",
       "savol": "Sud boshqaruvchiligiga nomzod 8 oy oldin shu korxonada bosh buxgalter boʻlib ishlagan va ish qoʻzgʻatilishidan oldin ishdan boʻshagan. Uni tayinlash mumkinmi?",
       "variantlar": [
@@ -2551,7 +2551,7 @@
       "bosqich": 2,
       "mavzu": "Kuzatuv",
       "qiyinlik": "oʻrta",
-      "savol": "Kuzatuv joriy etildi. Ungacha kuchga kirgan sud hujjatlari asosidagi qaysi undiruv davom etadi?",
+      "savol": "Korxonada kuzatuv joriy etildi. Quyidagi qarzlarning barchasi boʻyicha sud hujjatlari kuzatuvgacha kuchga kirgan. Qaysi birini undirish davom etadi?",
       "variantlar": [
         {
           "id": "a",
@@ -2574,7 +2574,7 @@
       "maslahat": "Odamning kundalik hayotiga bevosita bogʻliq toʻlovni toping.",
       "izoh": "Mulkiy undiruvlar toʻxtatiladi. Ish haqi, mualliflik haqi, aliment va sogʻliqqa yetkazilgan zarar boʻyicha undiruvlar bundan mustasno.",
       "modda": "OʻRQ-763, 79-modda",
-      "asos_matn": "mulkiy undiruvlar boʻyicha ijro hujjatlarini ijro etish toʻxtatib turiladi",
+      "asos_matn": "mulkiy undiruvlar boʻyicha ijro hujjatlarini ijro etish toʻxtatib turiladi, bundan ish haqi boʻyicha, mualliflik shartnomalari boʻyicha haqlarni, alimentlarni toʻlash boʻyicha qarzdorlikni undirish haqidagi",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
     },
     {
@@ -3318,7 +3318,7 @@
       "maslahat": "Sudgacha bosqichda sud boshqaruvchisi tayinlanganmi?",
       "izoh": "Davlat yordam beradi, lekin tadbirlarni bajarishga korxona rahbari va uning boshqaruv organlari masʼul.",
       "modda": "VMQ 708 (28.10.2024), ilova, 28-band",
-      "asos_matn": "молиявий соғломлаштиришга қаратилган чора-тадбирларни бажаришга масъул",
+      "asos_matn": "moliyaviy sogʻlomlashtirishga qaratilgan chora-tadbirlarni bajarishga masʼul",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
     },
     {
@@ -3497,7 +3497,7 @@
         },
         {
           "id": "d",
-          "matn": "Qarzni butunlay kechib yuboradi"
+          "matn": "Qarzdorni qarzdan butunlay ozod qiladi"
         }
       ],
       "togri_javob": "a",
@@ -3853,19 +3853,19 @@
       "bosqich": 2,
       "mavzu": "Kelishuv bitimi",
       "qiyinlik": "qiyin",
-      "savol": "Kreditor kelishuv bitimida 100 mln soʻmlik qarzini 70 mln ga tushirgan edi. Qarzdor bitimni bajarmadi. Kreditor qancha talab qila oladi?",
+      "savol": "Qarzdor kreditorga 100 mln soʻm toʻlashi kerak edi. Kelishuv bitimida kreditor bu summani 70 mln soʻmga tushirishga rozi boʻldi. Qarzdor bitimni bajarmadi. Kreditor qancha talab qila oladi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "30 mln, faqat chegirma qilingan qismi"
+          "matn": "30 mln soʻm, faqat chegirilgan qismini"
         },
         {
           "id": "b",
-          "matn": "100 mln, dastlabki qarz oʻz-oʻzidan tiklanadi"
+          "matn": "100 mln soʻm, dastlabki qarz oʻz-oʻzidan tiklanadi"
         },
         {
           "id": "c",
-          "matn": "70 mln, bitimda nazarda tutilgan hajmda"
+          "matn": "70 mln soʻm, bitimda nazarda tutilgan hajmda"
         },
         {
           "id": "d",
@@ -3938,7 +3938,7 @@
       "maslahat": "Yordam ishonchli maʼlumot asosida beriladi.",
       "izoh": "Yolgʻon yoki qalbaki maʼlumot aniqlanishi murojaatni qaytarish asosi hisoblanadi.",
       "modda": "VMQ 708 (28.10.2024), ilova, 22-band",
-      "asos_matn": "ҳужжатларда ёлғон ёки қалбаки маълумотлар кўрсатилгани аниқланганда",
+      "asos_matn": "hujjatlarda yolgʻon yoki qalbaki maʼlumotlar koʻrsatilgani aniqlanganda",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
     },
     {
@@ -4152,7 +4152,7 @@
         }
       ],
       "togri_javob": "b",
-      "maslahat": "Korxona ishlashda davom etadi, uni kim bilan ishlatiladi?",
+      "maslahat": "Korxona yangi egada ham ishlashda davom etadi. Xodimlarsiz bu mumkinmi?",
       "izoh": "Sotuv paytida amalda boʻlgan barcha mehnat shartnomalari saqlanadi. Ish beruvchining huquq va majburiyatlari sotib oluvchiga oʻtadi.",
       "modda": "OʻRQ-763, 126-modda",
       "asos_matn": "barcha mehnat shartnomalari oʻz kuchini saqlab qoladi",
@@ -4248,7 +4248,7 @@
       "maslahat": "Qiyin ahvoldagi korxonaga qoʻshimcha yuk kerakmi?",
       "izoh": "Nizomga koʻra bu davlat xizmati uchun yigʻim undirilmaydi.",
       "modda": "VMQ 708 (28.10.2024), ilova, 17-band",
-      "asos_matn": "йиғим ундирилмайди",
+      "asos_matn": "yigʻim undirilmaydi",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
     },
     {
@@ -4276,7 +4276,7 @@
         }
       ],
       "togri_javob": "a",
-      "maslahat": "Chorani koʻrishdan maqsad kreditorlarga nima toʻlash?",
+      "maslahat": "Kreditorlar bilan hisob-kitob qilish uchun korxonaga nima kerak: uskunami yoki pulmi?",
       "izoh": "Joylashtirishdan maqsad kreditorlar uchun pul yigʻish, shuning uchun haq faqat pul mablagʻlari bilan toʻlanadi.",
       "modda": "OʻRQ-763, 130-modda",
       "asos_matn": "haqini faqat pul mablagʻlari bilan toʻlagan holda",
@@ -4403,7 +4403,7 @@
       "maslahat": "Maxsus soha uchun maxsus tartib boʻlishi mumkin.",
       "izoh": "Qishloq xoʻjaligi korxonalarini sudgacha sanatsiya qilish ularni sanatsiyalash haqidagi alohida qonun boʻyicha amalga oshiriladi.",
       "modda": "VMQ 708 (28.10.2024), ilova, 1-band",
-      "asos_matn": "қишлоқ хўжалиги корхоналарини судгача санация қилишга татбиқ этилмайди",
+      "asos_matn": "qishloq xoʻjaligi korxonalarini sudgacha sanatsiya qilishga tatbiq etilmaydi",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
     },
     {
@@ -4558,7 +4558,7 @@
       "maslahat": "Arizachini cheksiz aylantirib yurishdan himoya qiluvchi qoida.",
       "izoh": "Takroriy koʻrishda avval bayon etilmagan sabablarni keltirishga yoʻl qoʻyilmaydi. Tuzatilgan kamchilikni tasdiqlovchi maʼlumotlar bilan bogʻliq sabablar bundan mustasno.",
       "modda": "VMQ 708 (28.10.2024), ilova, 23-band",
-      "asos_matn": "аввалги рад этиш учун асосларда баён этилмаган сабаблар келтирилишига йўл қўйилмайди",
+      "asos_matn": "avvalgi rad etish uchun asoslarda bayon etilmagan sabablar keltirilishiga yoʻl qoʻyilmaydi",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
     },
     {
@@ -4690,7 +4690,7 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "qiyin",
-      "savol": "MChJ direktori muassislarning qarorisiz, oʻzi xohlab, korxonaga nisbatan ish qoʻzgʻatish haqida ariza tayyorladi. Ariza hujjatlari orasida nima yetishmaydi?",
+      "savol": "MChJ direktori muassislarning qarorisiz, oʻz tashabbusi bilan korxonaga nisbatan toʻlovga qobiliyatsizlik ishini qoʻzgʻatish haqida ariza tayyorladi. Ariza hujjatlari orasida nima yetishmaydi?",
       "variantlar": [
         {
           "id": "a",
@@ -4938,7 +4938,7 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "oʻrta",
-      "savol": "Qarzdor oʻziga nisbatan ish qoʻzgʻatish haqida sudga ariza berdi, ammo kreditorlarga hech narsa aytmadi. U qaysi majburiyatini bajarmadi?",
+      "savol": "Qarzdor korxona oʻziga nisbatan ish qoʻzgʻatish haqida sudga ariza berdi, lekin kreditorlarga bu haqda xabar bermadi. U qaysi majburiyatini bajarmadi?",
       "variantlar": [
         {
           "id": "a",
@@ -5031,28 +5031,28 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "qiyin",
-      "savol": "Qarzdorda tez sotiladigan yetarli mol-mulk borligi dalillar bilan isbotlandi va u vaqt soʻradi. Sud nima qilishga haqli?",
+      "savol": "Sudda korxonani bankrot deb topish masalasi koʻrilmoqda. Korxona tez sotiladigan mol-mulki qarzlarini toʻlashga yetishini isbotladi va suddan vaqt soʻradi. Sud nima qilishga haqli?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Ishni keyinga qoldirib, talablarni toʻlashni taklif etishga"
+          "matn": "Ishni keyinga qoldirib, qarzlarni belgilangan muddatda toʻlashni taklif etishga"
         },
         {
           "id": "b",
-          "matn": "Ishni qarzdor oʻzi xohlagan muddatgacha toʻxtatib qoʻyishga"
+          "matn": "Ishni qarzdor oʻzi soʻragan muddatga, cheklovsiz toʻxtatib qoʻyishga"
         },
         {
           "id": "c",
-          "matn": "Qarzning yarmini kechib yuborishga"
+          "matn": "Kreditorlarning roziligisiz qarzning bir qismini bekor qilishga"
         },
         {
           "id": "d",
-          "matn": "Mol-mulkni sudsiz musodara qilishga"
+          "matn": "Mol-mulkni oʻzi sotib, pulini kreditorlarga boʻlib berishga"
         }
       ],
       "togri_javob": "a",
-      "maslahat": "Mulki yetarli korxonani darhol bankrot qilish shartmi?",
-      "izoh": "Sud ishni koʻrishni keyinga qoldirib, belgilangan muddatda talablarni qanoatlantirishni taklif etishi mumkin. Bu muddat 30 kundan oshmaydi.",
+      "maslahat": "Mol-mulki qarzlariga yetadigan korxonani darhol bankrot deb topish shartmi?",
+      "izoh": "Qarzdorning iltimosnomasiga koʻra sud ishni koʻrishni keyinga qoldirib, qarzlarni u belgilagan muddatda toʻlashni taklif etishi mumkin. Bu muddat 30 kundan oshmaydi.",
       "modda": "OʻRQ-763, 55-modda",
       "asos_matn": "qarzdorga kreditorlarning talablarini sud tomonidan belgilangan muddatda qanoatlantirishni taklif etishga haqli",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
@@ -5062,28 +5062,28 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "qiyin",
-      "savol": "Sud hujjatlari haqida eʼlon berish kerak, ammo qarzdorning puli yoʻq. Umumiy qoidaga koʻra xarajatni kim qoplaydi?",
+      "savol": "Sud korxonada kuzatuv joriy etdi. Bu haqda ommaviy axborot vositasida eʼlon berish kerak, lekin korxonaning puli yoʻq. Umumiy qoidaga koʻra eʼlon haqini kim toʻlaydi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Davlat ijrochisi ijro puli hisobidan"
+          "matn": "Davlat ijrochisi, ijro yigʻimi hisobidan"
         },
         {
           "id": "b",
-          "matn": "Arizachi, keyin qarzdor mulki hisobidan qaytariladi"
+          "matn": "Sudga ariza bergan shaxs, keyin bu pul qarzdor mulki hisobidan qoplanadi"
         },
         {
           "id": "c",
-          "matn": "Sud boshqaruvchisi oʻz haqi hisobidan, bu pul qaytarilmaydi"
+          "matn": "Sud boshqaruvchisi oʻz haqi hisobidan, bu pul unga qaytarilmaydi"
         },
         {
           "id": "d",
-          "matn": "Gazeta bepul chop etishi shart"
+          "matn": "Hech kim, eʼlon bepul chiqariladi"
         }
       ],
       "togri_javob": "b",
-      "maslahat": "Ishni kim boshlagan boʻlsa, vaqtincha oʻsha toʻlaydi.",
-      "izoh": "Qarzdorda pul boʻlmasa, sudga murojaat etgan arizachi toʻlaydi. Bu mablagʻ keyinchalik qarzdorning mol-mulki hisobidan qoplanadi.",
+      "maslahat": "Ishni sudga kim olib kelgan boʻlsa, eʼlon haqini ham dastlab oʻsha toʻlaydi.",
+      "izoh": "Qarzdorda pul boʻlmasa, eʼlon haqini ish qoʻzgʻatishni soʻrab ariza bergan shaxs toʻlaydi. Keyin bu pul qarzdorning mol-mulki hisobidan qoplanadi. Mol-mulk yetmasa, xarajat arizachining zimmasida qoladi.",
       "modda": "OʻRQ-763, 53-modda",
       "asos_matn": "bu mablagʻlarning oʻrni keyinchalik qarzdorning mol-mulki hisobidan qoplanadi",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
@@ -5341,27 +5341,27 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "qiyin",
-      "savol": "Yetkazib beruvchining qarzdordan olacagi bor, lekin u hali qonunda belgilangan tartibda talab taqdim etmagan. U toʻlovga qobiliyatsizlik ishida ishtirok etuvchi shaxs hisoblanadimi?",
+      "savol": "Korxona yetkazib beruvchidan tovar olgan, lekin pulini toʻlamagan. Korxonaga nisbatan toʻlovga qobiliyatsizlik ishi qoʻzgʻatildi. Yetkazib beruvchi hali qonunda belgilangan tartibda talab taqdim etmagan. U ishda ishtirok etuvchi shaxs hisoblanadimi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Ha, shartnoma tuzgan kunidan hisoblanadi"
+          "matn": "Ha, shartnoma tuzilgan kundan boshlab"
         },
         {
           "id": "b",
-          "matn": "Ha, qarz paydo boʻlgan kundan hisoblanadi"
+          "matn": "Ha, qarz paydo boʻlgan kundan boshlab"
         },
         {
           "id": "c",
-          "matn": "Yoʻq, kreditorlar ishtirokchi hisoblanmaydi"
+          "matn": "Yoʻq, kreditorlar bunday ishda ishtirok etmaydi"
         },
         {
           "id": "d",
-          "matn": "Yoʻq, talabini taqdim etgan paytdan boshlab hisoblanadi"
+          "matn": "Yoʻq, talab taqdim etgan paytdan boshlab hisoblanadi"
         }
       ],
       "togri_javob": "d",
-      "maslahat": "Huquq avtomatik paydo boʻladimi yoki harakat kerakmi?",
+      "maslahat": "Qarz borligining oʻzi yetarlimi yoki kreditor biror harakat qilishi kerakmi?",
       "izoh": "Kreditor qarzdorga qonunda belgilangan tartibda talab taqdim etgan paytdan eʼtiboran ishda ishtirok etuvchi shaxs boʻladi.",
       "modda": "OʻRQ-763, 38-modda",
       "asos_matn": "kreditorlar, ular tomonidan qarzdorga ushbu Qonunda belgilangan tartibda talablar taqdim etilgan paytdan eʼtiboran",
@@ -5372,11 +5372,11 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "oʻrta",
-      "savol": "Sud toʻlovga qobiliyatsizlik ishini qoʻzgʻatishni rad etdi. Kuzatuv joriy etilishi bilan paydo boʻlgan cheklovlar nima boʻladi?",
+      "savol": "Sud arizani qabul qilib, korxonada kuzatuv joriy etdi va korxona uchun cheklovlar kuchga kirdi. Keyin sud toʻlovga qobiliyatsizlik ishini qoʻzgʻatishni rad etdi. Cheklovlar nima boʻladi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Umrbod saqlanadi"
+          "matn": "Bir yil davomida saqlanadi"
         },
         {
           "id": "b",
@@ -5388,11 +5388,11 @@
         },
         {
           "id": "d",
-          "matn": "Kreditorlar yigʻilishigacha saqlanadi"
+          "matn": "Kreditorlar yigʻilishi oʻtgunicha saqlanadi"
         }
       ],
       "togri_javob": "c",
-      "maslahat": "Asos yoʻqolsa, uning oqibatlari qoladimi?",
+      "maslahat": "Ish qoʻzgʻatilmagan boʻlsa, uning uchun qoʻyilgan cheklovlarga asos qoladimi?",
       "izoh": "Rad etish haqidagi qaror ariza qabul qilinishi va kuzatuv oqibatidagi barcha cheklovlarning tugatilishiga asos boʻladi.",
       "modda": "OʻRQ-763, 56-modda",
       "asos_matn": "boʻlgan barcha cheklovlarning amal qilishi tugatilishi uchun asos boʻladi",
@@ -5597,11 +5597,11 @@
         },
         {
           "id": "b",
-          "matn": "Hujjat dalil sifatida unutiladi"
+          "matn": "Hujjat dalillar qatoridan chiqariladi"
         },
         {
           "id": "c",
-          "matn": "Hujjat oʻziga qarshi deb taxmin qilinadi"
+          "matn": "Undagi maʼlumotlar javobgarga qarshi deb taxmin qilinadi"
         },
         {
           "id": "d",
@@ -5620,23 +5620,23 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "oʻrta",
-      "savol": "Sud hali qaror qabul qilmagan edi, qarzdor kreditorlarning bildirilgan talablarini toʻliq toʻlab berdi. Bankrotlik soʻralgan edi. Sudning qarori qanday boʻladi?",
+      "savol": "Kreditorlar korxonani bankrot deb topishni soʻradi. Sud qaror qabul qilishidan oldin korxona ularning bildirilgan talablarini toʻliq toʻladi. Sud qanday qaror qabul qiladi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Bankrot deb topishni rad etish"
+          "matn": "Bankrot deb topishni rad etadi"
         },
         {
           "id": "b",
-          "matn": "Ishni soliq organiga oʻtkazish"
+          "matn": "Ishni soliq organiga oʻtkazadi"
         },
         {
           "id": "c",
-          "matn": "Baribir bankrot deb topish"
+          "matn": "Baribir bankrot deb topadi"
         },
         {
           "id": "d",
-          "matn": "Toʻlovlarni haqiqiy emas deb topish"
+          "matn": "Toʻlovlarni haqiqiy emas deb topadi"
         }
       ],
       "togri_javob": "a",
@@ -5682,11 +5682,11 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "qiyin",
-      "savol": "Kreditorning qoʻlida quyidagilar bor. Qaysi biri uning talabi asosliligini tasdiqlash uchun qonunda bevosita koʻrsatilgan?",
+      "savol": "Kreditor sudga ariza bermoqda va korxona undan qarzdor ekanini isbotlashi kerak. Quyidagilardan qaysi biri qonunda bunday dalil sifatida nomma-nom koʻrsatilgan?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Ijtimoiy tarmoqdagi shikoyat"
+          "matn": "Kreditorning oʻzi bir tomonlama tuzgan hisob-kitob"
         },
         {
           "id": "b",
@@ -5694,16 +5694,16 @@
         },
         {
           "id": "c",
-          "matn": "Kreditorning oʻz kundaligidagi yozuv"
+          "matn": "Kreditor buxgalterining yozma tushuntirishi"
         },
         {
           "id": "d",
-          "matn": "Qoʻshni firma direktorining ogʻzaki gapi"
+          "matn": "Korxona qarzdorligi haqidagi gazeta maqolasi"
         }
       ],
       "togri_javob": "b",
-      "maslahat": "Rasmiy kuchga ega hujjatni tanlang.",
-      "izoh": "Qonun uch xil dalilni sanaydi: kuchga kirgan sud qarori, qarzdor talabni tan olganini tasdiqlovchi dalillar va notariusning ijro xati.",
+      "maslahat": "Mansabdor shaxs rasmiylashtirgan hujjatni tanlang.",
+      "izoh": "Qonunda dalillar qatorida kuchga kirgan sud qarori, qarzdor talabni tan olganini tasdiqlovchi dalillar va notariusning ijro xati koʻrsatilgan. Bu roʻyxat yopiq emas, boshqa dalillar ham berilishi mumkin.",
       "modda": "OʻRQ-763, 41-modda",
       "asos_matn": "mazkur talablar qarzdor tomonidan tan olinganligini tasdiqlovchi dalillar, notariusning ijro xati",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
@@ -5744,27 +5744,27 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "qiyin",
-      "savol": "Sud korxonani bankrot deb topdi va qarorda ishga jalb etilmagan firmaning huquqlari haqida ham hukm chiqardi. Bu firma qaror ustidan shikoyat bera oladimi?",
+      "savol": "Sud A korxonani bankrot deb topdi. Shu qarorda B firmaning huquq va majburiyatlari ham hal qilingan, lekin B firma ishga jalb etilmagan edi. B firma qaror ustidan shikoyat bera oladimi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Yoʻq, faqat ishda ishtirok etganlar bera oladi"
+          "matn": "Yoʻq, faqat ishda ishtirok etganlar shikoyat bera oladi"
         },
         {
           "id": "b",
-          "matn": "Ha, lekin faqat prokuror orqali"
+          "matn": "Yoʻq, uning nomidan faqat prokuror murojaat qiladi"
         },
         {
           "id": "c",
-          "matn": "Ha, huquqlari haqida qaror qabul qilingani uchun"
+          "matn": "Ha, chunki qaror uning huquqlariga ham taalluqli"
         },
         {
           "id": "d",
-          "matn": "Yoʻq, bunday qaror ustidan shikoyat berilmaydi"
+          "matn": "Yoʻq, bunday qaror ustidan umuman shikoyat berilmaydi"
         }
       ],
       "togri_javob": "c",
-      "maslahat": "Huquqingizga tegilgan boʻlsa-yu, sizni chaqirishmagan boʻlsa?",
+      "maslahat": "Sud huquqingizni hal qilgan, lekin sizni ishga chaqirmagan boʻlsa, himoyalanish imkoni boʻlishi kerakmi?",
       "izoh": "Ishda ishtirok etuvchi har qanday shaxs, shuningdek ishga jalb etilmagan, lekin huquq va majburiyatlari haqida qaror qabul qilingan shaxs shikoyat bera oladi.",
       "modda": "OʻRQ-763, 52-modda",
       "asos_matn": "ishda ishtirok etishga jalb etilmagan, huquqlari va majburiyatlari haqida sud qaror qabul qilgan shaxslar tomonidan shikoyat berilishi",
@@ -5806,15 +5806,15 @@
       "bosqich": 2,
       "mavzu": "Ishni sudda koʻrish",
       "qiyinlik": "oʻrta",
-      "savol": "Uchta kichik firmaning bitta korxonadan olacagi bor. Ular xarajatni kamaytirish uchun sudga birgalikda murojaat qilmoqchi. Bu mumkinmi?",
+      "savol": "Bitta korxona uchta kichik firmadan qarz boʻlib, hech biriga toʻlamayapti. Firmalar korxonaga nisbatan toʻlovga qobiliyatsizlik ishini qoʻzgʻatish uchun sudga birgalikda murojaat qilmoqchi. Bu mumkinmi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Ha, talablarini birlashtirib, bitta ariza beradi"
+          "matn": "Ha, talablarini birlashtirib, bitta ariza berishi mumkin"
         },
         {
           "id": "b",
-          "matn": "Yoʻq, avval ular bitta firmaga birlashishi kerak"
+          "matn": "Yoʻq, avval uchala firma qoʻshilib, bitta firmaga aylanishi kerak"
         },
         {
           "id": "c",
@@ -5822,11 +5822,11 @@
         },
         {
           "id": "d",
-          "matn": "Ha, lekin faqat bittasi nomidan"
+          "matn": "Ha, lekin arizani faqat bittasi imzolaydi"
         }
       ],
       "togri_javob": "a",
-      "maslahat": "Qonun ortiqcha ishlarni koʻpaytirishni talab qiladimi?",
+      "maslahat": "Bir xil qarzdorga qarshi uchta alohida ariza yozish shartmi?",
       "izoh": "Kreditorlar talablarini birlashtirib, bitta ariza bilan murojaat qilishga haqli. Arizani barchasi imzolaydi.",
       "modda": "OʻRQ-763, 42-modda",
       "asos_matn": "oʻz talablarini birlashtirishga hamda iqtisodiy sudga bitta ariza bilan murojaat etishga haqli",
@@ -6457,7 +6457,7 @@
       "bosqich": 2,
       "mavzu": "Kreditorlar",
       "qiyinlik": "qiyin",
-      "savol": "Yigʻilish qarori qonunga zid qabul qilindi. Kreditor A uni yoqlab ovoz bergan, B qarshi ovoz bergan. Kreditorning arizasi boʻyicha qarorni bekor qildirish yoʻlidan kim foydalana oladi?",
+      "savol": "Kreditorlar yigʻilishi qonunga zid qaror qabul qildi. A kreditor uni yoqlab, B kreditor qarshi ovoz bergan. Qarorni haqiqiy emas deb topishni soʻrab sudga ariza berishga ulardan kim haqli?",
       "variantlar": [
         {
           "id": "a",
@@ -6465,7 +6465,7 @@
         },
         {
           "id": "b",
-          "matn": "Ikkalasi ham bir xil huquqqa ega"
+          "matn": "Ikkalasi ham bir xil haqli"
         },
         {
           "id": "c",
@@ -6473,7 +6473,7 @@
         },
         {
           "id": "d",
-          "matn": "A, chunki u ovoz berishda qatnashgan"
+          "matn": "A, chunki u qarorni yoqlab ovoz bergan"
         }
       ],
       "togri_javob": "a",
@@ -6858,7 +6858,7 @@
     {
       "id": "SB-222",
       "bosqich": 2,
-      "mavzu": "Kreditorlar",
+      "mavzu": "Sud boshqaruvchisi",
       "qiyinlik": "qiyin",
       "savol": "Qarzdor yakka tartibdagi tadbirkor. Sud boshqaruvchiligiga uning xotinining akasi taklif qilindi. U manfaatdor shaxs hisoblanadimi?",
       "variantlar": [
@@ -6922,7 +6922,7 @@
       "bosqich": 2,
       "mavzu": "Kuzatuv",
       "qiyinlik": "qiyin",
-      "savol": "Firma qarzdorga 100 mln qarz. U qarzdor qiyin ahvoldaligini bila turib, boshqa kreditorning 100 mln lik talabini 10 mln ga sotib oldi va oʻz qarzini shu bilan yopmoqchi. Bu mumkinmi?",
+      "savol": "A firma qarzdor korxonaga 100 mln soʻm toʻlashi kerak. Korxona ham boshqa bir kreditordan 100 mln soʻm qarz. A firma korxona toʻlovga qobiliyatsiz ekanini bila turib, ish qoʻzgʻatilishidan oldin shu kreditorning talabini 10 mln soʻmga sotib oldi. Endi u oʻz qarzini shu talab bilan hisobga olib yopmoqchi. Bu mumkinmi?",
       "variantlar": [
         {
           "id": "a",
@@ -6942,8 +6942,8 @@
         }
       ],
       "togri_javob": "c",
-      "maslahat": "Bunday hiyla boshqa kreditorlarga nima qoldiradi?",
-      "izoh": "Alomatlarni bilgan holda olingan talab insofsizlik bilan olingan deb taxmin qilinadi va uni hisobga olishga yoʻl qoʻyilmaydi. Halol talablarni esa shartlar bajarilsa hisobga olish mumkin.",
+      "maslahat": "A firma 100 mln oʻrniga 10 mln sarflasa, boshqa kreditorlarga nima qoladi?",
+      "izoh": "Qarzdorning ahvolini bilgan holda olingan talab insofsizlik bilan olingan deb taxmin qilinadi va uni hisobga olishga yoʻl qoʻyilmaydi. Halol olingan talabni esa qonundagi shartlar bajarilsa hisobga olish mumkin.",
       "modda": "OʻRQ-763, 80-modda",
       "asos_matn": "toʻlovga qobiliyatsizlik toʻgʻrisida ish qoʻzgʻatilguniga qadar insofsizlik bilan olingan boʻlsa",
       "holat": "mutaxassis tekshiruvi kutilmoqda"
@@ -7341,7 +7341,7 @@
         },
         {
           "id": "d",
-          "matn": "Qarzni kechib yuborish"
+          "matn": "Davlat nomidan qarzdan voz kechish"
         }
       ],
       "togri_javob": "a",
@@ -7496,7 +7496,7 @@
         },
         {
           "id": "d",
-          "matn": "Kreditorlarga uni haydashni buyuradi"
+          "matn": "Kreditorlarga uni almashtirishni buyuradi"
         }
       ],
       "togri_javob": "c",
@@ -8937,27 +8937,27 @@
       "bosqich": 2,
       "mavzu": "Tashqi boshqaruv",
       "qiyinlik": "oʻrta",
-      "savol": "Qarzdorga boshqa firma 600 mln soʻm qarz. Tashqi boshqaruvchi shu talabni sotmoqchi, rejada alohida qoida yoʻq. Sotuv qanday oʻtadi?",
+      "savol": "Korxonada tashqi boshqaruv joriy etilgan. B firma shu korxonadan 600 mln soʻm qarz. Tashqi boshqaruvchi B firmadan pulni talab qilish huquqini boshqaga sotmoqchi, rejada bu haqda alohida qoida yoʻq. Sotuv qanday oʻtkaziladi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Faqat oʻsha qarzdor firmaning oʻziga"
+          "matn": "Faqat B firmaning oʻziga sotiladi"
         },
         {
           "id": "b",
-          "matn": "Kreditorlar roziligi bilan, onlayn-auksionda"
+          "matn": "Kreditorlar roziligi bilan, onlayn-auksionda sotiladi"
         },
         {
           "id": "c",
-          "matn": "Boshqaruvchi tanlagan xaridorga, savdosiz"
+          "matn": "Boshqaruvchi tanlagan xaridorga savdosiz sotiladi"
         },
         {
           "id": "d",
-          "matn": "Talab qilish huquqini sotib boʻlmaydi"
+          "matn": "Sotilmaydi, talab qilish huquqini sotib boʻlmaydi"
         }
       ],
       "togri_javob": "b",
-      "maslahat": "Talab huquqi ham mol-mulkning bir turi.",
+      "maslahat": "Qarzni talab qilish huquqi ham korxona mol-mulkining bir turi.",
       "izoh": "Rejada boshqacha yozilmagan boʻlsa, talab huquqi yigʻilish yoki qoʻmita roziligi bilan elektron onlayn-auksionda sotiladi.",
       "modda": "OʻRQ-763, 128-modda",
       "asos_matn": "roziligi bilan elektron onlayn-auksion shaklidagi kimoshdi savdosida sotish orqali",
@@ -9588,27 +9588,27 @@
       "bosqich": 2,
       "mavzu": "Bitimlar va subsidiar javobgarlik",
       "qiyinlik": "qiyin",
-      "savol": "Sud arizani qabul qilgandan keyin qarzdor bir bankning eski, kafolatsiz qarziga oʻz binosini garovga qoʻydi. Boshqa kreditorlar uchun bu bitimda qanday muammo bor?",
+      "savol": "Korxona bankdan avval garovsiz kredit olgan. Sud toʻlovga qobiliyatsizlik arizasini qabul qilgandan keyin korxona shu eski kredit uchun bankka binosini garovga qoʻydi. Boshqa kreditorlar nuqtai nazaridan bu bitimda qanday muammo bor?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Bitta kreditorga afzallik berilgan"
+          "matn": "Bitta kreditorga boshqalardan ustunlik berilgan"
         },
         {
           "id": "b",
-          "matn": "Muammo faqat bino bahosi past boʻlsa bor"
+          "matn": "Muammo faqat bino arzon baholangan boʻlsa bor"
         },
         {
           "id": "c",
-          "matn": "Bino garovga faqat ikki bankka birga qoʻyiladi"
+          "matn": "Bino kamida ikki bankka birga garovga qoʻyilishi kerak edi"
         },
         {
           "id": "d",
-          "matn": "Garov shartnomasi umuman muammo tugʻdirmaydi"
+          "matn": "Hech qanday muammo yoʻq, garov har doim mumkin"
         }
       ],
       "togri_javob": "a",
-      "maslahat": "Bank bu bitimdan keyin navbatda qayerga oʻtib oladi?",
+      "maslahat": "Garov olgan bank boshqa kreditorlarga nisbatan qanday ahvolga oʻtadi?",
       "izoh": "Muayyan kreditor oldidagi avvalgi majburiyatni taʼminlashga qaratilgan va unga ustunlik beradigan bitim haqiqiy emas deb topilishi mumkin.",
       "modda": "OʻRQ-763, 65-modda",
       "asos_matn": "muayyan kreditor oldidagi majburiyatlari bajarilishini bitim bajarilguniga qadar taʼminlashga qaratilgan boʻlsa",
@@ -10301,7 +10301,7 @@
       "bosqich": 2,
       "mavzu": "Bitimlar va subsidiar javobgarlik",
       "qiyinlik": "qiyin",
-      "savol": "Qarzdor manfaatdor firma bilan bitim tuzdi. Zarar hali yetmagan, lekin bitim bajarilsa, kreditorlar zarar koʻrishi aniq. Bitimni bekor qildirish uchun zarar yetishini kutish shartmi?",
+      "savol": "Qarzdor manfaatdor firma bilan bitim tuzdi. Kreditorlar hali zarar koʻrmagan, lekin bitim bajarilsa, zarar koʻrishi aniq. Bitimni haqiqiy emas deb topish uchun zarar yetishini kutish shartmi?",
       "variantlar": [
         {
           "id": "a",
@@ -10309,7 +10309,7 @@
         },
         {
           "id": "b",
-          "matn": "Yoʻq, manfaatdor shaxs bilan har qanday bitim oʻzi bekor"
+          "matn": "Yoʻq, manfaatdor shaxs bilan har qanday bitim oʻz-oʻzidan haqiqiy emas"
         },
         {
           "id": "c",
@@ -11235,23 +11235,23 @@
       "variantlar": [
         {
           "id": "a",
-          "matn": "Yoʻq, mulkdor, kreditor yoki boshqa shaxs ham"
+          "matn": "Yoʻq, buni mulk egasi, kreditor yoki boshqa shaxs ham sodir etishi mumkin"
         },
         {
           "id": "b",
-          "matn": "Yoʻq, rahbardan tashqari faqat davlat organi ham"
+          "matn": "Yoʻq, buni rahbardan tashqari faqat davlat organi sodir etishi mumkin"
         },
         {
           "id": "c",
-          "matn": "Yoʻq, rahbardan tashqari faqat bosh buxgalter ham"
+          "matn": "Yoʻq, buni rahbardan tashqari faqat bosh buxgalter sodir etishi mumkin"
         },
         {
           "id": "d",
-          "matn": "Ha, faqat rahbar javobgar hisoblanadi"
+          "matn": "Ha, buni faqat korxona rahbari sodir etadi"
         }
       ],
       "togri_javob": "a",
-      "maslahat": "Bankrotlikdan manfaatdor boʻlishi mumkin boʻlganlarni sanab koʻring.",
+      "maslahat": "Korxonaning bankrot boʻlishidan kimlar manfaat koʻrishi mumkin?",
       "izoh": "Mansabdor shaxslar, mol-mulk egasi, kreditorlar va boshqa shaxslarning qasddan qilgan harakatlari ham shu jumlaga kiradi.",
       "modda": "OʻRQ-763, 243-modda",
       "asos_matn": "mulki egasining yoxud kreditorlarning yoki boshqa shaxslarning qasddan qilgan harakatlari",
@@ -12347,15 +12347,15 @@
       "bosqich": 2,
       "mavzu": "Soliq kodeksi",
       "qiyinlik": "qiyin",
-      "savol": "Korxona soliqni kechiktirib olgan, bunga hamkor firma kafil boʻlgan. Korxona toʻlamadi. Kafil va korxona soliq organi oldida qanday javob beradi?",
+      "savol": "Korxonaga soliqni kechiktirib toʻlashga ruxsat berildi, bunga hamkor firma kafil boʻldi. Korxona soliqni muddatida toʻlamadi. Soliq organi oldida kim javob beradi?",
       "variantlar": [
         {
           "id": "a",
-          "matn": "Har biri aynan yarmini toʻlaydi"
+          "matn": "Korxona va kafil, har biri faqat yarmiga"
         },
         {
           "id": "b",
-          "matn": "Ikkalasi solidar javobgar boʻladi"
+          "matn": "Korxona va kafil solidar javob beradi"
         },
         {
           "id": "c",
@@ -12363,12 +12363,12 @@
         },
         {
           "id": "d",
-          "matn": "Kafil faqat korxona tugatilgandan keyin"
+          "matn": "Kafil, lekin faqat korxona tugatilgandan keyin"
         }
       ],
       "togri_javob": "b",
       "maslahat": "Soliq organi qarzni istalgan biridan toʻliq soʻray oladimi?",
-      "izoh": "Kafillik bilan taʼminlangan soliq toʻlanmasa, kafil va soliq toʻlovchi solidar javobgar boʻladi. Toʻlagan kafil keyin qarzdordan talab qila oladi.",
+      "izoh": "Kafillik bilan taʼminlangan soliq toʻlanmasa, kafil va soliq toʻlovchi solidar javobgar boʻladi: qarzni istalgan biridan toʻliq talab qilish mumkin. Toʻlagan kafil keyin korxonadan talab qila oladi.",
       "modda": "Soliq kodeksi, 108-modda",
       "asos_matn": "kafil va soliq toʻlovchi solidar javobgar boʻladilar",
       "holat": "mutaxassis tekshiruvi kutilmoqda"

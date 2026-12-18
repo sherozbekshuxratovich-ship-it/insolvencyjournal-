@@ -155,7 +155,6 @@
     "start": "Начать тест",
     "progress": "Вопрос {current} / {total}",
     "timeLeft": "Оставшееся время",
-    "hint": "Подсказка",
     "previous": "Назад",
     "next": "Далее",
     "finish": "Завершить",

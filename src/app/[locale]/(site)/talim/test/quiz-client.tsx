@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Check, Clock, Lightbulb, X } from "lucide-react";
+import { Check, Clock, X } from "lucide-react";
 
 import {
   PASS_PERCENT,
@@ -131,7 +131,6 @@ function Test({
 }) {
   const t = useTranslations("QuizPage");
   const [index, setIndex] = useState(0);
-  const [hintFor, setHintFor] = useState("");
   const [confirming, setConfirming] = useState(false);
   const [remaining, setRemaining] = useState(
     test.length * SECONDS_PER_QUESTION
@@ -218,20 +217,6 @@ function Test({
             })}
           </div>
         </fieldset>
-
-        {hintFor === question.id ? (
-          <p className="mt-5 rounded-lg bg-[#f1f5f9] p-4 text-sm text-[#0b1930]">
-            {question.maslahat}
-          </p>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setHintFor(question.id)}
-            className="mt-5 flex items-center gap-2 text-sm font-medium text-[#52627a] hover:text-[#ff6b00]"
-          >
-            <Lightbulb size={16} /> {t("hint")}
-          </button>
-        )}
 
         <div className="mt-6 flex flex-wrap gap-3">
           <button

@@ -155,7 +155,6 @@
     "start": "Testni boshlash",
     "progress": "Savol {current} / {total}",
     "timeLeft": "Qolgan vaqt",
-    "hint": "Maslahat",
     "previous": "Oldingi",
     "next": "Keyingi",
     "finish": "Yakunlash",

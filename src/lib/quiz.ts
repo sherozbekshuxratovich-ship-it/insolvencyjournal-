@@ -11,7 +11,6 @@ export interface QuizQuestion {
   savol: string;
   variantlar: QuizOption[];
   togri_javob: string;
-  maslahat: string;
   izoh: string;
   modda: string;
   asos_matn: string;

@@ -155,7 +155,6 @@
     "start": "Start the test",
     "progress": "Question {current} / {total}",
     "timeLeft": "Time left",
-    "hint": "Hint",
     "previous": "Previous",
     "next": "Next",
     "finish": "Finish",
