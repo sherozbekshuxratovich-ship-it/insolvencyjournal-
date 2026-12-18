@@ -22,37 +22,26 @@
     "feedback": "Send a message",
     "rights": "© 2026 Insolvency Journal. All rights reserved."
   },
-  "Hero": {
+  "Home": {
     "empty": "No materials yet.",
     "readingTime": "{minutes} min read",
-    "slide": "Slide {number}",
-    "previous": "Previous",
-    "next": "Next",
-    "latest": "Latest news",
-    "all": "All"
-  },
-  "Home": {
-    "latestArticles": "Latest articles",
-    "all": "All",
-    "noArticles": "No articles yet.",
-    "minutes": "{minutes} min",
+    "latest": "Latest",
+    "allArticles": "All articles",
+    "test": {
+      "title": "Try one question now",
+      "text": "It comes from a bank of {total} questions, in Uzbek, for insolvency administrator candidates. The full test gives you {count} questions and {minutes} minutes, and cites the article of law for every mistake.",
+      "start": "Start the full test",
+      "another": "Another question",
+      "correct": "Correct.",
+      "wrong": "Incorrect. The right answer is shown in green."
+    },
+    "docs": "New legal documents",
+    "allDocs": "All documents",
     "mainStats": "Key statistics",
-    "statsCaption": "{year}, Uzbekistan",
     "stats": {
-      "bankruptcy": "Bankruptcy cases",
-      "restructuring": "Restructuring",
-      "investor": "Investor participation",
       "cases": "Cases in progress",
       "rehabilitated": "Rehabilitated",
       "liquidated": "Liquidated"
-    },
-    "quick": {
-      "legislation": { "title": "Legislation", "desc": "Laws and resolutions" },
-      "courtPractice": { "title": "Court practice", "desc": "Court decisions and analysis" },
-      "analysis": { "title": "Analysis and statistics", "desc": "Data and analysis" },
-      "education": { "title": "Education", "desc": "Courses and materials" },
-      "articles": { "title": "Articles", "desc": "Expert opinions" },
-      "resources": { "title": "Resources", "desc": "Templates and guides" }
     }
   },
   "ArticlesPage": {

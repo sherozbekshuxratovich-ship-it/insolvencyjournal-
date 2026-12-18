@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Download, ExternalLink, Search } from "lucide-react";
 
 import { formatDate } from "@/lib/format";
+import { shortNumber, typographic } from "@/lib/legal-doc-format";
 import type { LegalDoc } from "@/lib/legislation";
 
 /** Filtr tanlanmaganda sahifa tepasida alohida ko‘rsatiladigan qonun. */
@@ -19,13 +20,6 @@ const TYPES = [
   { value: "Agentlik hujjati", key: "agency" },
   { value: "Idoraviy hujjat", key: "departmental" },
 ] as const;
-
-/** To‘g‘ri apostroflarni imlo belgilariga almashtiradi. */
-const typographic = (text: string) =>
-  text.replace(/([og])'/gi, "$1‘").replace(/'/g, "’");
-
-const shortNumber = (doc: LegalDoc) =>
-  typographic(doc.number.replace(/-son$/, ""));
 
 /** Qidiruvda apostrof va chiziqchalar farqi hisobga olinmaydi. */
 const searchable = (text: string) =>

@@ -46,8 +46,9 @@ export function Header() {
         <div className="mx-auto flex h-[88px] max-w-[1536px] items-center gap-4 px-4 md:px-8">
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="flex h-10 w-10 items-center justify-center rounded-lg text-[#0b1930] hover:bg-[#f8fafc] md:hidden"
+            className="flex h-10 w-10 items-center justify-center rounded-lg text-[#0b1930] hover:bg-[#f8fafc] xl:hidden"
             aria-label={t("menu")}
+            aria-expanded={mobileOpen}
           >
             {mobileOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
@@ -102,7 +103,7 @@ export function Header() {
         </div>
       </div>
 
-      <nav className="hidden bg-[#071d33] md:block">
+      <nav className="hidden bg-[#071d33] xl:block">
         <div className="mx-auto flex max-w-[1536px] items-center gap-1 px-4 md:px-8">
           {NAV.map((item) => {
             const active = pathname === item.href;
@@ -127,7 +128,7 @@ export function Header() {
       </nav>
 
       {mobileOpen && (
-        <nav className="border-b border-[#e5eaf0] bg-[#071d33] md:hidden">
+        <nav className="border-b border-[#e5eaf0] bg-[#071d33] xl:hidden">
           <div className="px-4 py-2">
             {NAV.map((item) => {
               const Icon = item.icon;

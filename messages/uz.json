@@ -22,37 +22,26 @@
     "feedback": "Xabar yuborish",
     "rights": "© 2026 Insolvency Journal. Barcha huquqlar himoyalangan."
   },
-  "Hero": {
+  "Home": {
     "empty": "Hozircha materiallar yo‘q.",
     "readingTime": "{minutes} daqiqa o‘qish",
-    "slide": "Slayd {number}",
-    "previous": "Oldingi",
-    "next": "Keyingi",
-    "latest": "So‘nggi yangiliklar",
-    "all": "Barchasi"
-  },
-  "Home": {
-    "latestArticles": "So‘nggi maqolalar",
-    "all": "Barchasi",
-    "noArticles": "Hozircha maqolalar yo‘q.",
-    "minutes": "{minutes} daqiqa",
+    "latest": "So‘nggi materiallar",
+    "allArticles": "Barcha maqolalar",
+    "test": {
+      "title": "Bitta savolni hozir yechib ko‘ring",
+      "text": "U sud boshqaruvchiligiga nomzodlar uchun {total} ta savoldan iborat bazadan olingan. To‘liq testda {count} ta savol va {minutes} daqiqa beriladi, har bir xatoga qonun moddasi ko‘rsatiladi.",
+      "start": "To‘liq testni boshlash",
+      "another": "Boshqa savol",
+      "correct": "To‘g‘ri javob berdingiz.",
+      "wrong": "Noto‘g‘ri. To‘g‘ri javob yashil rangda."
+    },
+    "docs": "Sohaning yangi hujjatlari",
+    "allDocs": "Barcha hujjatlar",
     "mainStats": "Asosiy statistika",
-    "statsCaption": "{year}-yil, O‘zbekiston",
     "stats": {
-      "bankruptcy": "Bankrotlik ishi",
-      "restructuring": "Qayta tashkil etish",
-      "investor": "Investor ishtiroki",
       "cases": "Jarayondagi ishlar",
       "rehabilitated": "Sog‘lomlashtirilgan",
       "liquidated": "Tugatilgan"
-    },
-    "quick": {
-      "legislation": { "title": "Qonunchilik", "desc": "Qonunlar va qarorlar" },
-      "courtPractice": { "title": "Sud amaliyoti", "desc": "Sud qarorlari va tahlil" },
-      "analysis": { "title": "Tahlil va statistika", "desc": "Ma’lumotlar va tahlil" },
-      "education": { "title": "Ta’lim", "desc": "Kurslar va materiallar" },
-      "articles": { "title": "Maqolalar", "desc": "Ekspert fikrlari" },
-      "resources": { "title": "Resurslar", "desc": "Namunalar va qo‘llanmalar" }
     }
   },
   "ArticlesPage": {

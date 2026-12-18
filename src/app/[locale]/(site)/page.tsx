@@ -3,10 +3,13 @@ import { setRequestLocale } from "next-intl/server";
 import { getAllArticles, localizeArticle } from "@/lib/articles";
 import { HeroSection } from "@/components/site/hero";
 import {
-  QuickAccess,
-  LatestArticles,
-  StatisticsCard,
+  LatestDocs,
+  Statistics,
+  TestSection,
 } from "@/components/site/sections";
+import { getAllDocs } from "@/lib/legislation";
+import { pickSampleQuestions } from "@/lib/quiz";
+import { getQuestionBank } from "@/lib/savollar";
 import { getAlternates } from "@/lib/seo";
 
 type Props = {
@@ -25,18 +28,18 @@ export default async function HomePage({ params }: Props) {
 
   const articles = getAllArticles().map((a) => localizeArticle(a, locale));
 
+  const bank = getQuestionBank();
+
   return (
-    <div className="pb-16">
-      <HeroSection articles={articles} />
+    <>
+      <HeroSection lead={articles[0]} latest={articles.slice(1, 5)} />
 
-      <QuickAccess />
+      <TestSection questions={pickSampleQuestions(bank)} total={bank.length} />
 
-      <section className="mx-auto max-w-[1536px] px-4 pb-4 md:px-8">
-        <div className="grid gap-6 lg:grid-cols-2">
-          <LatestArticles articles={articles.slice(3, 7)} />
-          <StatisticsCard />
-        </div>
+      <section className="mx-auto grid max-w-[1536px] gap-x-16 gap-y-14 px-4 py-12 md:px-8 md:py-16 lg:grid-cols-[1.7fr_1fr]">
+        <LatestDocs docs={getAllDocs().slice(0, 4)} />
+        <Statistics />
       </section>
-    </div>
+    </>
   );
 }

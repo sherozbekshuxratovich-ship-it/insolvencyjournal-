@@ -21,6 +21,35 @@ export const TEST_SIZE = 50;
 export const SECONDS_PER_QUESTION = 72;
 export const PASS_PERCENT = 70;
 
+/**
+ * Bosh sahifa uchun qisqa savollar. Natija har build’da bir xil bo‘ladi;
+ * to‘g‘ri javob doim bir o‘rinda turmasligi uchun variantlar suriladi.
+ */
+export function pickSampleQuestions(bank: QuizQuestion[], count = 6) {
+  const short = bank.filter(
+    (question) =>
+      question.savol.length <= 130 &&
+      question.izoh.length <= 190 &&
+      question.variantlar.every((option) => option.matn.length <= 60)
+  );
+  const step = Math.max(1, Math.floor(short.length / count));
+
+  return short
+    .filter((_, i) => i % step === 0)
+    .slice(0, count)
+    .map((question, i) => {
+      const shift = (i + 1) % question.variantlar.length;
+
+      return {
+        ...question,
+        variantlar: [
+          ...question.variantlar.slice(shift),
+          ...question.variantlar.slice(0, shift),
+        ],
+      };
+    });
+}
+
 export function shuffle<T>(items: readonly T[]): T[] {
   const result = [...items];
 
