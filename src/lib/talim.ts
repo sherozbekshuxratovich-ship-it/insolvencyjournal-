@@ -21,8 +21,3 @@ export function getTalimItems(): TalimItem[] {
     .map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf-8")) as TalimItem)
     .sort((a, b) => b.date.localeCompare(a.date));
 }
-
-export function formatTalimDate(iso: string) {
-  const [y, m, d] = iso.split("-");
-  return `${d}.${m}.${y}`;
-}

@@ -45,11 +45,16 @@
     }
   },
   "ArticlesPage": {
-    "eyebrow": "JOURNAL MATERIALS",
     "title": "Articles",
     "description": "Legislation, court practice and practical analysis in the field of insolvency, bankruptcy, financial rehabilitation and the preservation of enterprises.",
     "empty": "No articles yet.",
-    "readingTime": "{minutes} min read"
+    "readingTime": "{minutes} min read",
+    "searchPlaceholder": "Search articles",
+    "search": "Search",
+    "results": "Results for “{query}”",
+    "found": "{count, plural, one {# article} other {# articles}} found.",
+    "notFound": "Nothing found. Try a different word.",
+    "all": "All articles"
   },
   "ArticlePage": {
     "uzbekOnly": "This article is available in Uzbek only.",
@@ -107,9 +112,9 @@
   "EducationPage": {
     "title": "Education",
     "subtitle": "Announcements and guides for trustee candidates.",
-    "loading": "Loading...",
+    "testText": "The bank holds {total} questions, in Uzbek, for insolvency administrator candidates. Each test gives you {count} random questions and {minutes} minutes, and explains the answers with a reference to the law. Try one question here first.",
+    "materials": "Announcements and guides",
     "empty": "No data yet.",
-    "read": "Read",
     "download": "Download",
     "link": "Link",
     "tabs": {
@@ -127,7 +132,6 @@
     "subtitle": "A practice test for insolvency administrator candidates. Results are not saved anywhere.",
     "uzbekOnly": "The questions are available in Uzbek only.",
     "back": "Education",
-    "cardText": "Random questions, a timer, and an explanation of every answer with a reference to the law.",
     "cardAction": "Start the test",
     "factQuestions": "Questions",
     "factTime": "Time",
@@ -223,13 +227,12 @@
   },
   "AnalyticsPage": {
     "title": "Analysis and statistics",
-    "subtitle": "Data updated as of {year}.",
-    "cardNote": { "date": "as of {date}" },
+    "subtitle": "Insolvency cases in figures.",
     "source": "Source: Insolvency Cases Agency portal (platforma.insolvency.uz), as of December 12, 2026",
     "expertAnalyses": "Expert analyses",
-    "empty": "No expert analyses yet.",
+    "latestArticles": "Latest articles",
+    "allArticles": "All articles",
     "columns": {
-      "year": "Year",
       "cases": "Cases in progress",
       "rehabilitated": "Rehabilitated",
       "liquidated": "Liquidated"

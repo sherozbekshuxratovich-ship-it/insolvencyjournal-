@@ -12,8 +12,6 @@ export type YearRow = {
   liquidated: string;
 };
 
-export const ANALYTICS_UPDATED = "2026";
-
 export const statCards: StatCard[] = [
   { key: "cases", label: "Jarayondagi ishlar", value: "7 283", note: "" },
   { key: "rehabilitated", label: "Sog‘lomlashtirilgan", value: "346", note: "" },

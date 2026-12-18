@@ -45,11 +45,16 @@
     }
   },
   "ArticlesPage": {
-    "eyebrow": "JURNAL MATERIALLARI",
     "title": "Maqolalar",
     "description": "To‘lovga qobiliyatsizlik, bankrotlik, moliyaviy sog‘lomlashtirish va korxonalarni saqlab qolish sohasidagi qonunchilik, sud amaliyoti va amaliy tahlil.",
     "empty": "Hozircha maqolalar yo‘q.",
-    "readingTime": "{minutes} daqiqa o‘qish"
+    "readingTime": "{minutes} daqiqa o‘qish",
+    "searchPlaceholder": "Maqolalardan qidirish",
+    "search": "Qidirish",
+    "results": "“{query}” bo‘yicha natijalar",
+    "found": "{count} ta maqola topildi.",
+    "notFound": "Hech narsa topilmadi. Boshqa so‘z bilan urinib ko‘ring.",
+    "all": "Barcha maqolalar"
   },
   "ArticlePage": {
     "uzbekOnly": "Maqola matni o‘zbek tilida.",
@@ -107,9 +112,9 @@
   "EducationPage": {
     "title": "Ta’lim",
     "subtitle": "Sud boshqaruvchiligiga nomzodlar uchun e’lonlar va qo‘llanmalar.",
-    "loading": "Yuklanmoqda...",
+    "testText": "Bazada sud boshqaruvchiligiga nomzodlar uchun {total} ta savol bor. Har bir testda {count} ta tasodifiy savol va {minutes} daqiqa beriladi, javoblar qonun moddasi bilan izohlanadi. Avval bitta savolni shu yerda yechib ko‘ring.",
+    "materials": "E’lonlar va qo‘llanmalar",
     "empty": "Hozircha ma’lumot yo‘q.",
-    "read": "O‘qish",
     "download": "Yuklab olish",
     "link": "Havola",
     "tabs": {
@@ -127,7 +132,6 @@
     "subtitle": "Sud boshqaruvchiligiga nomzodlar uchun mashq testi. Natija hech qayerda saqlanmaydi.",
     "uzbekOnly": "Savollar o‘zbek tilida.",
     "back": "Ta’lim",
-    "cardText": "Tasodifiy savollar, vaqt hisobi va har bir javobga qonun moddasi bilan izoh.",
     "cardAction": "Testni boshlash",
     "factQuestions": "Savollar soni",
     "factTime": "Vaqt",
@@ -223,13 +227,12 @@
   },
   "AnalyticsPage": {
     "title": "Tahlil va statistika",
-    "subtitle": "Ma’lumotlar {year} holatiga ko‘ra yangilangan.",
-    "cardNote": { "date": "{date} holatiga ko‘ra" },
+    "subtitle": "To‘lovga qobiliyatsizlik ishlari raqamlarda.",
     "source": "Manba: To‘lovga qobiliyatsizlik ishlari agentligi portali (platforma.insolvency.uz), 2026-yil 12-dekabr holatiga ko‘ra",
     "expertAnalyses": "Ekspert tahlillari",
-    "empty": "Hozircha ekspert tahlillari yo‘q.",
+    "latestArticles": "So‘nggi maqolalar",
+    "allArticles": "Barcha maqolalar",
     "columns": {
-      "year": "Yil",
       "cases": "Jarayondagi ishlar",
       "rehabilitated": "Sog‘lomlashtirilgan",
       "liquidated": "Tugatilgan"

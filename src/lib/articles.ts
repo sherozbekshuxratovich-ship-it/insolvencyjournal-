@@ -62,6 +62,30 @@ export function getGeneralArticles() {
   );
 }
 
+/** Qidiruvda apostrof va chiziqcha farqi hisobga olinmaydi. */
+const searchable = (text: string) =>
+  text.toLowerCase().replace(/['‘’ʻʼ`-]/g, "");
+
+/** Sarlavha, matn va muallif bo‘yicha barcha bo‘limlardagi maqolalardan qidiradi. */
+export function searchArticles(query: string, locale: string): Article[] {
+  const words = searchable(query).split(/\s+/).filter(Boolean);
+
+  return getAllArticles()
+    .map((article) => localizeArticle(article, locale))
+    .filter((article) => {
+      const text = searchable(
+        [
+          article.title,
+          article.subtitle,
+          article.authorName,
+          article.content.replace(/<[^>]*>|&nbsp;/g, " "),
+        ].join(" ")
+      );
+
+      return words.every((word) => text.includes(word));
+    });
+}
+
 /** Maqola matni haqiqatda mavjud bo‘lgan tillar; o‘zbekcha doim bor. */
 export function getArticleLocales(article: Article): ("uz" | "ru" | "en")[] {
   return [
